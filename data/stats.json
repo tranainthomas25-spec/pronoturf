@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1046,
+  "courses": 1047,
   "gagnant": 199,
   "place": 504,
   "dans3": 441
  },
  "disciplines": {
   "Plat": {
-   "courses": 424,
+   "courses": 425,
    "gagnant": 76,
    "place": 202
   },
@@ -222,7 +222,7 @@
   },
   "CHILE": {
    "pays": "CHL",
-   "courses": 16,
+   "courses": 17,
    "gagnant": 2,
    "place": 5,
    "dans3": 4
@@ -613,7 +613,7 @@
   },
   {
    "date": "2026-11-28",
-   "courses": 54,
+   "courses": 55,
    "gagnant": 7,
    "place": 30
   }
