@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1035,
-  "gagnant": 196,
-  "place": 497,
-  "dans3": 435
+  "courses": 1039,
+  "gagnant": 197,
+  "place": 499,
+  "dans3": 436
  },
  "disciplines": {
   "Plat": {
-   "courses": 415,
-   "gagnant": 73,
-   "place": 196
+   "courses": 417,
+   "gagnant": 74,
+   "place": 197
   },
   "Steeple-chase": {
    "courses": 46,
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 438,
+   "courses": 440,
    "gagnant": 84,
-   "place": 208
+   "place": 209
   },
   "Trot monté": {
    "courses": 66,
@@ -124,9 +124,9 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 115,
+   "courses": 116,
    "gagnant": 22,
-   "place": 58,
+   "place": 59,
    "dans3": 42
   },
   "AVENCHES": {
@@ -320,7 +320,7 @@
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
-   "courses": 15,
+   "courses": 16,
    "gagnant": 5,
    "place": 8,
    "dans3": 8
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 28,
-   "gagnant": 4,
-   "place": 11,
-   "dans3": 10
+   "courses": 30,
+   "gagnant": 5,
+   "place": 12,
+   "dans3": 11
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -613,9 +613,9 @@
   },
   {
    "date": "2026-11-28",
-   "courses": 43,
-   "gagnant": 4,
-   "place": 23
+   "courses": 47,
+   "gagnant": 5,
+   "place": 25
   }
  ]
 }
