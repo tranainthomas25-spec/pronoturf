@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1016,
-  "gagnant": 194,
-  "place": 485,
-  "dans3": 426
+  "courses": 1022,
+  "gagnant": 195,
+  "place": 489,
+  "dans3": 429
  },
  "disciplines": {
   "Plat": {
-   "courses": 410,
-   "gagnant": 72,
-   "place": 193
+   "courses": 412,
+   "gagnant": 73,
+   "place": 194
   },
   "Steeple-chase": {
    "courses": 44,
@@ -17,9 +17,9 @@
    "place": 28
   },
   "Haies": {
-   "courses": 62,
+   "courses": 63,
    "gagnant": 12,
-   "place": 31
+   "place": 32
   },
   "Cross": {
    "courses": 7,
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 429,
+   "courses": 432,
    "gagnant": 83,
-   "place": 202
+   "place": 204
   },
   "Trot monté": {
    "courses": 64,
@@ -124,9 +124,9 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 110,
+   "courses": 111,
    "gagnant": 22,
-   "place": 53,
+   "place": 54,
    "dans3": 40
   },
   "AVENCHES": {
@@ -320,10 +320,10 @@
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
-   "courses": 9,
+   "courses": 11,
    "gagnant": 4,
-   "place": 5,
-   "dans3": 4
+   "place": 6,
+   "dans3": 5
   },
   "NANTES": {
    "pays": "FRA",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 15,
-   "gagnant": 0,
-   "place": 6,
-   "dans3": 4
+   "courses": 16,
+   "gagnant": 1,
+   "place": 7,
+   "dans3": 5
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -425,7 +425,7 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 24,
+   "courses": 25,
    "gagnant": 4,
    "place": 9,
    "dans3": 10
@@ -502,10 +502,10 @@
   },
   "NEWBURY": {
    "pays": "GBR",
-   "courses": 4,
+   "courses": 5,
    "gagnant": 0,
-   "place": 2,
-   "dans3": 0
+   "place": 3,
+   "dans3": 1
   }
  },
  "jours": [
@@ -613,9 +613,9 @@
   },
   {
    "date": "2026-11-28",
-   "courses": 24,
-   "gagnant": 2,
-   "place": 11
+   "courses": 30,
+   "gagnant": 3,
+   "place": 15
   }
  ]
 }
