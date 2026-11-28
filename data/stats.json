@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1000,
-  "gagnant": 192,
-  "place": 478,
-  "dans3": 421
+  "courses": 1008,
+  "gagnant": 193,
+  "place": 480,
+  "dans3": 423
  },
  "disciplines": {
   "Plat": {
-   "courses": 403,
+   "courses": 408,
    "gagnant": 72,
    "place": 191
   },
@@ -17,9 +17,9 @@
    "place": 27
   },
   "Haies": {
-   "courses": 59,
+   "courses": 61,
    "gagnant": 12,
-   "place": 30
+   "place": 31
   },
   "Cross": {
    "courses": 7,
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 424,
-   "gagnant": 81,
-   "place": 199
+   "courses": 425,
+   "gagnant": 82,
+   "place": 200
   },
   "Trot monté": {
    "courses": 64,
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 107,
-   "gagnant": 21,
-   "place": 51,
-   "dans3": 38
+   "courses": 108,
+   "gagnant": 22,
+   "place": 52,
+   "dans3": 39
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -173,10 +173,10 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 20,
+   "courses": 23,
    "gagnant": 7,
    "place": 13,
-   "dans3": 10
+   "dans3": 11
   },
   "SAINT-CLOUD": {
    "pays": "FRA",
@@ -369,7 +369,7 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 12,
+   "courses": 14,
    "gagnant": 0,
    "place": 5,
    "dans3": 4
@@ -499,6 +499,13 @@
    "gagnant": 2,
    "place": 4,
    "dans3": 4
+  },
+  "NEWBURY": {
+   "pays": "GBR",
+   "courses": 2,
+   "gagnant": 0,
+   "place": 1,
+   "dans3": 0
   }
  },
  "jours": [
@@ -606,9 +613,9 @@
   },
   {
    "date": "2026-11-28",
-   "courses": 8,
-   "gagnant": 0,
-   "place": 4
+   "courses": 16,
+   "gagnant": 1,
+   "place": 6
   }
  ]
 }
