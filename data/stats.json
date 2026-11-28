@@ -1,18 +1,18 @@
 {
  "total": {
-  "courses": 1022,
-  "gagnant": 195,
-  "place": 489,
-  "dans3": 429
+  "courses": 1029,
+  "gagnant": 196,
+  "place": 494,
+  "dans3": 433
  },
  "disciplines": {
   "Plat": {
-   "courses": 412,
+   "courses": 413,
    "gagnant": 73,
-   "place": 194
+   "place": 195
   },
   "Steeple-chase": {
-   "courses": 44,
+   "courses": 46,
    "gagnant": 13,
    "place": 28
   },
@@ -27,14 +27,14 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 432,
-   "gagnant": 83,
-   "place": 204
+   "courses": 435,
+   "gagnant": 84,
+   "place": 207
   },
   "Trot monté": {
-   "courses": 64,
+   "courses": 65,
    "gagnant": 12,
-   "place": 27
+   "place": 28
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 111,
+   "courses": 113,
    "gagnant": 22,
-   "place": 54,
-   "dans3": 40
+   "place": 56,
+   "dans3": 41
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -320,10 +320,10 @@
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
-   "courses": 11,
-   "gagnant": 4,
-   "place": 6,
-   "dans3": 5
+   "courses": 13,
+   "gagnant": 5,
+   "place": 8,
+   "dans3": 7
   },
   "NANTES": {
    "pays": "FRA",
@@ -425,9 +425,9 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 25,
+   "courses": 26,
    "gagnant": 4,
-   "place": 9,
+   "place": 10,
    "dans3": 10
   },
   "HAYDOCK": {
@@ -502,10 +502,10 @@
   },
   "NEWBURY": {
    "pays": "GBR",
-   "courses": 5,
+   "courses": 7,
    "gagnant": 0,
    "place": 3,
-   "dans3": 1
+   "dans3": 2
   }
  },
  "jours": [
@@ -613,9 +613,9 @@
   },
   {
    "date": "2026-11-28",
-   "courses": 30,
-   "gagnant": 3,
-   "place": 15
+   "courses": 37,
+   "gagnant": 4,
+   "place": 20
   }
  ]
 }
