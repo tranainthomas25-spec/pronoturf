@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1076,
-  "gagnant": 202,
-  "place": 516,
-  "dans3": 448
+  "courses": 1089,
+  "gagnant": 206,
+  "place": 521,
+  "dans3": 456
  },
  "disciplines": {
   "Plat": {
-   "courses": 445,
-   "gagnant": 77,
-   "place": 208
+   "courses": 447,
+   "gagnant": 78,
+   "place": 210
   },
   "Steeple-chase": {
    "courses": 47,
@@ -17,9 +17,9 @@
    "place": 29
   },
   "Haies": {
-   "courses": 63,
-   "gagnant": 12,
-   "place": 32
+   "courses": 65,
+   "gagnant": 13,
+   "place": 33
   },
   "Cross": {
    "courses": 7,
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 446,
-   "gagnant": 86,
-   "place": 213
+   "courses": 455,
+   "gagnant": 88,
+   "place": 215
   },
   "Trot monté": {
    "courses": 68,
@@ -110,17 +110,17 @@
   },
   "CHATEAUBRIANT": {
    "pays": "FRA",
-   "courses": 11,
-   "gagnant": 2,
-   "place": 4,
-   "dans3": 2
+   "courses": 13,
+   "gagnant": 3,
+   "place": 5,
+   "dans3": 4
   },
   "GRAIGNES": {
    "pays": "FRA",
-   "courses": 24,
+   "courses": 26,
    "gagnant": 3,
    "place": 11,
-   "dans3": 10
+   "dans3": 11
   },
   "VINCENNES": {
    "pays": "FRA",
@@ -173,10 +173,10 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 25,
+   "courses": 27,
    "gagnant": 7,
    "place": 14,
-   "dans3": 12
+   "dans3": 13
   },
   "SAINT-CLOUD": {
    "pays": "FRA",
@@ -208,10 +208,10 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 26,
-   "gagnant": 6,
-   "place": 12,
-   "dans3": 14
+   "courses": 28,
+   "gagnant": 7,
+   "place": 13,
+   "dans3": 15
   },
   "PORNICHET": {
    "pays": "FRA",
@@ -264,7 +264,7 @@
   },
   "BEAUMONT DE LOMAGNE": {
    "pays": "FRA",
-   "courses": 12,
+   "courses": 14,
    "gagnant": 3,
    "place": 6,
    "dans3": 6
@@ -460,10 +460,10 @@
   },
   "SALON DE PROVENCE": {
    "pays": "FRA",
-   "courses": 7,
-   "gagnant": 1,
-   "place": 4,
-   "dans3": 2
+   "courses": 8,
+   "gagnant": 2,
+   "place": 5,
+   "dans3": 3
   },
   "CORDEMAIS": {
    "pays": "FRA",
@@ -516,10 +516,10 @@
   },
   "DORTMUND": {
    "pays": "DEU",
-   "courses": 4,
-   "gagnant": 0,
-   "place": 0,
-   "dans3": 1
+   "courses": 6,
+   "gagnant": 1,
+   "place": 2,
+   "dans3": 3
   }
  },
  "jours": [
@@ -633,9 +633,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 25,
-   "gagnant": 3,
-   "place": 11
+   "courses": 38,
+   "gagnant": 7,
+   "place": 16
   }
  ]
 }
