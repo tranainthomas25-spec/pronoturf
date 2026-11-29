@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1059,
+  "courses": 1063,
   "gagnant": 200,
-  "place": 509,
+  "place": 510,
   "dans3": 444
  },
  "disciplines": {
   "Plat": {
-   "courses": 437,
+   "courses": 441,
    "gagnant": 77,
-   "place": 207
+   "place": 208
   },
   "Steeple-chase": {
    "courses": 46,
@@ -194,9 +194,9 @@
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
-   "courses": 14,
+   "courses": 15,
    "gagnant": 2,
-   "place": 8,
+   "place": 9,
    "dans3": 7
   },
   "BORELY": {
@@ -453,7 +453,7 @@
   },
   "BUNBURY AUSTRALIE": {
    "pays": "AUS",
-   "courses": 6,
+   "courses": 8,
    "gagnant": 1,
    "place": 2,
    "dans3": 2
@@ -513,6 +513,13 @@
    "gagnant": 0,
    "place": 1,
    "dans3": 1
+  },
+  "DORTMUND": {
+   "pays": "DEU",
+   "courses": 1,
+   "gagnant": 0,
+   "place": 0,
+   "dans3": 0
   }
  },
  "jours": [
@@ -626,9 +633,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 8,
+   "courses": 12,
    "gagnant": 1,
-   "place": 4
+   "place": 5
   }
  ]
 }
