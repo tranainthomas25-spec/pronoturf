@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1101,
-  "gagnant": 209,
-  "place": 526,
-  "dans3": 461
+  "courses": 1111,
+  "gagnant": 211,
+  "place": 530,
+  "dans3": 466
  },
  "disciplines": {
   "Plat": {
-   "courses": 447,
-   "gagnant": 78,
-   "place": 210
+   "courses": 448,
+   "gagnant": 79,
+   "place": 211
   },
   "Steeple-chase": {
    "courses": 47,
@@ -17,7 +17,7 @@
    "place": 29
   },
   "Haies": {
-   "courses": 67,
+   "courses": 68,
    "gagnant": 13,
    "place": 35
   },
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 465,
-   "gagnant": 91,
-   "place": 218
+   "courses": 473,
+   "gagnant": 92,
+   "place": 221
   },
   "Trot monté": {
    "courses": 68,
@@ -40,10 +40,10 @@
  "hippodromes": {
   "LA CEPIERE": {
    "pays": "FRA",
-   "courses": 40,
-   "gagnant": 4,
-   "place": 18,
-   "dans3": 15
+   "courses": 41,
+   "gagnant": 5,
+   "place": 19,
+   "dans3": 16
   },
   "STRASBOURG": {
    "pays": "FRA",
@@ -110,14 +110,14 @@
   },
   "CHATEAUBRIANT": {
    "pays": "FRA",
-   "courses": 15,
+   "courses": 17,
    "gagnant": 5,
-   "place": 7,
-   "dans3": 6
+   "place": 8,
+   "dans3": 7
   },
   "GRAIGNES": {
    "pays": "FRA",
-   "courses": 28,
+   "courses": 30,
    "gagnant": 3,
    "place": 11,
    "dans3": 11
@@ -173,10 +173,10 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 29,
+   "courses": 31,
    "gagnant": 8,
    "place": 15,
-   "dans3": 15
+   "dans3": 16
   },
   "SAINT-CLOUD": {
    "pays": "FRA",
@@ -208,7 +208,7 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 30,
+   "courses": 31,
    "gagnant": 7,
    "place": 15,
    "dans3": 15
@@ -460,10 +460,10 @@
   },
   "SALON DE PROVENCE": {
    "pays": "FRA",
-   "courses": 10,
-   "gagnant": 2,
-   "place": 5,
-   "dans3": 3
+   "courses": 12,
+   "gagnant": 3,
+   "place": 7,
+   "dans3": 5
   },
   "CORDEMAIS": {
    "pays": "FRA",
@@ -633,9 +633,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 50,
-   "gagnant": 10,
-   "place": 21
+   "courses": 60,
+   "gagnant": 12,
+   "place": 25
   }
  ]
 }
