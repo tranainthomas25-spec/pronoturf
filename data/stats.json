@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 1089,
-  "gagnant": 206,
-  "place": 521,
-  "dans3": 456
+  "courses": 1101,
+  "gagnant": 209,
+  "place": 526,
+  "dans3": 461
  },
  "disciplines": {
   "Plat": {
@@ -17,9 +17,9 @@
    "place": 29
   },
   "Haies": {
-   "courses": 65,
+   "courses": 67,
    "gagnant": 13,
-   "place": 33
+   "place": 35
   },
   "Cross": {
    "courses": 7,
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 455,
-   "gagnant": 88,
-   "place": 215
+   "courses": 465,
+   "gagnant": 91,
+   "place": 218
   },
   "Trot monté": {
    "courses": 68,
@@ -110,14 +110,14 @@
   },
   "CHATEAUBRIANT": {
    "pays": "FRA",
-   "courses": 13,
-   "gagnant": 3,
-   "place": 5,
-   "dans3": 4
+   "courses": 15,
+   "gagnant": 5,
+   "place": 7,
+   "dans3": 6
   },
   "GRAIGNES": {
    "pays": "FRA",
-   "courses": 26,
+   "courses": 28,
    "gagnant": 3,
    "place": 11,
    "dans3": 11
@@ -173,10 +173,10 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 27,
-   "gagnant": 7,
-   "place": 14,
-   "dans3": 13
+   "courses": 29,
+   "gagnant": 8,
+   "place": 15,
+   "dans3": 15
   },
   "SAINT-CLOUD": {
    "pays": "FRA",
@@ -208,9 +208,9 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 28,
+   "courses": 30,
    "gagnant": 7,
-   "place": 13,
+   "place": 15,
    "dans3": 15
   },
   "PORNICHET": {
@@ -264,10 +264,10 @@
   },
   "BEAUMONT DE LOMAGNE": {
    "pays": "FRA",
-   "courses": 14,
+   "courses": 16,
    "gagnant": 3,
    "place": 6,
-   "dans3": 6
+   "dans3": 7
   },
   "LAVAL": {
    "pays": "FRA",
@@ -460,7 +460,7 @@
   },
   "SALON DE PROVENCE": {
    "pays": "FRA",
-   "courses": 8,
+   "courses": 10,
    "gagnant": 2,
    "place": 5,
    "dans3": 3
@@ -633,9 +633,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 38,
-   "gagnant": 7,
-   "place": 16
+   "courses": 50,
+   "gagnant": 10,
+   "place": 21
   }
  ]
 }
