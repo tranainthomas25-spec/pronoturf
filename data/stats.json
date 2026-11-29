@@ -1,23 +1,23 @@
 {
  "total": {
-  "courses": 1111,
-  "gagnant": 211,
-  "place": 530,
-  "dans3": 466
+  "courses": 1122,
+  "gagnant": 212,
+  "place": 535,
+  "dans3": 470
  },
  "disciplines": {
   "Plat": {
-   "courses": 448,
+   "courses": 449,
    "gagnant": 79,
    "place": 211
   },
   "Steeple-chase": {
-   "courses": 47,
+   "courses": 48,
    "gagnant": 13,
-   "place": 29
+   "place": 30
   },
   "Haies": {
-   "courses": 68,
+   "courses": 69,
    "gagnant": 13,
    "place": 35
   },
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 473,
-   "gagnant": 92,
-   "place": 221
+   "courses": 481,
+   "gagnant": 93,
+   "place": 225
   },
   "Trot monté": {
    "courses": 68,
@@ -40,7 +40,7 @@
  "hippodromes": {
   "LA CEPIERE": {
    "pays": "FRA",
-   "courses": 41,
+   "courses": 42,
    "gagnant": 5,
    "place": 19,
    "dans3": 16
@@ -110,17 +110,17 @@
   },
   "CHATEAUBRIANT": {
    "pays": "FRA",
-   "courses": 17,
+   "courses": 18,
    "gagnant": 5,
    "place": 8,
    "dans3": 7
   },
   "GRAIGNES": {
    "pays": "FRA",
-   "courses": 30,
+   "courses": 31,
    "gagnant": 3,
    "place": 11,
-   "dans3": 11
+   "dans3": 12
   },
   "VINCENNES": {
    "pays": "FRA",
@@ -173,10 +173,10 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 31,
+   "courses": 33,
    "gagnant": 8,
-   "place": 15,
-   "dans3": 16
+   "place": 16,
+   "dans3": 17
   },
   "SAINT-CLOUD": {
    "pays": "FRA",
@@ -208,10 +208,10 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 31,
+   "courses": 33,
    "gagnant": 7,
-   "place": 15,
-   "dans3": 15
+   "place": 16,
+   "dans3": 16
   },
   "PORNICHET": {
    "pays": "FRA",
@@ -460,9 +460,9 @@
   },
   "SALON DE PROVENCE": {
    "pays": "FRA",
-   "courses": 12,
+   "courses": 14,
    "gagnant": 3,
-   "place": 7,
+   "place": 9,
    "dans3": 5
   },
   "CORDEMAIS": {
@@ -520,6 +520,13 @@
    "gagnant": 1,
    "place": 2,
    "dans3": 3
+  },
+  "MUNICH-DAGLFING": {
+   "pays": "DEU",
+   "courses": 2,
+   "gagnant": 1,
+   "place": 1,
+   "dans3": 1
   }
  },
  "jours": [
@@ -633,9 +640,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 60,
-   "gagnant": 12,
-   "place": 25
+   "courses": 71,
+   "gagnant": 13,
+   "place": 30
   }
  ]
 }
