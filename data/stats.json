@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1136,
+  "courses": 1141,
   "gagnant": 214,
-  "place": 538,
-  "dans3": 476
+  "place": 542,
+  "dans3": 478
  },
  "disciplines": {
   "Plat": {
-   "courses": 455,
+   "courses": 457,
    "gagnant": 79,
-   "place": 212
+   "place": 213
   },
   "Steeple-chase": {
    "courses": 48,
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 489,
+   "courses": 492,
    "gagnant": 95,
-   "place": 227
+   "place": 230
   },
   "Trot monté": {
    "courses": 68,
@@ -334,10 +334,10 @@
   },
   "SANTIAGO": {
    "pays": "CHL",
-   "courses": 6,
+   "courses": 8,
    "gagnant": 1,
-   "place": 5,
-   "dans3": 1
+   "place": 6,
+   "dans3": 2
   },
   "PALERMO": {
    "pays": "ARG",
@@ -523,10 +523,10 @@
   },
   "MUNICH-DAGLFING": {
    "pays": "DEU",
-   "courses": 7,
+   "courses": 10,
    "gagnant": 2,
-   "place": 2,
-   "dans3": 4
+   "place": 5,
+   "dans3": 5
   }
  },
  "jours": [
@@ -640,9 +640,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 85,
+   "courses": 90,
    "gagnant": 15,
-   "place": 33
+   "place": 37
   }
  ]
 }
