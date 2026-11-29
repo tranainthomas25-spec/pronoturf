@@ -1,20 +1,20 @@
 {
  "total": {
-  "courses": 1069,
-  "gagnant": 201,
-  "place": 513,
-  "dans3": 445
+  "courses": 1076,
+  "gagnant": 202,
+  "place": 516,
+  "dans3": 448
  },
  "disciplines": {
   "Plat": {
-   "courses": 444,
+   "courses": 445,
    "gagnant": 77,
    "place": 208
   },
   "Steeple-chase": {
-   "courses": 46,
+   "courses": 47,
    "gagnant": 13,
-   "place": 28
+   "place": 29
   },
   "Haies": {
    "courses": 63,
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 442,
-   "gagnant": 85,
-   "place": 211
+   "courses": 446,
+   "gagnant": 86,
+   "place": 213
   },
   "Trot monté": {
-   "courses": 67,
+   "courses": 68,
    "gagnant": 12,
    "place": 30
   }
@@ -110,9 +110,9 @@
   },
   "CHATEAUBRIANT": {
    "pays": "FRA",
-   "courses": 9,
+   "courses": 11,
    "gagnant": 2,
-   "place": 3,
+   "place": 4,
    "dans3": 2
   },
   "GRAIGNES": {
@@ -173,7 +173,7 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 24,
+   "courses": 25,
    "gagnant": 7,
    "place": 14,
    "dans3": 12
@@ -208,10 +208,10 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 25,
+   "courses": 26,
    "gagnant": 6,
-   "place": 11,
-   "dans3": 13
+   "place": 12,
+   "dans3": 14
   },
   "PORNICHET": {
    "pays": "FRA",
@@ -264,10 +264,10 @@
   },
   "BEAUMONT DE LOMAGNE": {
    "pays": "FRA",
-   "courses": 10,
-   "gagnant": 2,
-   "place": 5,
-   "dans3": 5
+   "courses": 12,
+   "gagnant": 3,
+   "place": 6,
+   "dans3": 6
   },
   "LAVAL": {
    "pays": "FRA",
@@ -516,10 +516,10 @@
   },
   "DORTMUND": {
    "pays": "DEU",
-   "courses": 3,
+   "courses": 4,
    "gagnant": 0,
    "place": 0,
-   "dans3": 0
+   "dans3": 1
   }
  },
  "jours": [
@@ -633,9 +633,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 18,
-   "gagnant": 2,
-   "place": 8
+   "courses": 25,
+   "gagnant": 3,
+   "place": 11
   }
  ]
 }
