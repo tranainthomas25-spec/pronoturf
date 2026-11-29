@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1122,
-  "gagnant": 212,
-  "place": 535,
-  "dans3": 470
+  "courses": 1129,
+  "gagnant": 213,
+  "place": 536,
+  "dans3": 473
  },
  "disciplines": {
   "Plat": {
-   "courses": 449,
+   "courses": 451,
    "gagnant": 79,
    "place": 211
   },
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 481,
-   "gagnant": 93,
-   "place": 225
+   "courses": 486,
+   "gagnant": 94,
+   "place": 226
   },
   "Trot monté": {
    "courses": 68,
@@ -40,7 +40,7 @@
  "hippodromes": {
   "LA CEPIERE": {
    "pays": "FRA",
-   "courses": 42,
+   "courses": 44,
    "gagnant": 5,
    "place": 19,
    "dans3": 16
@@ -117,10 +117,10 @@
   },
   "GRAIGNES": {
    "pays": "FRA",
-   "courses": 31,
-   "gagnant": 3,
-   "place": 11,
-   "dans3": 12
+   "courses": 33,
+   "gagnant": 4,
+   "place": 12,
+   "dans3": 13
   },
   "VINCENNES": {
    "pays": "FRA",
@@ -460,7 +460,7 @@
   },
   "SALON DE PROVENCE": {
    "pays": "FRA",
-   "courses": 14,
+   "courses": 15,
    "gagnant": 3,
    "place": 9,
    "dans3": 5
@@ -523,10 +523,10 @@
   },
   "MUNICH-DAGLFING": {
    "pays": "DEU",
-   "courses": 2,
+   "courses": 4,
    "gagnant": 1,
    "place": 1,
-   "dans3": 1
+   "dans3": 3
   }
  },
  "jours": [
@@ -640,9 +640,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 71,
-   "gagnant": 13,
-   "place": 30
+   "courses": 78,
+   "gagnant": 14,
+   "place": 31
   }
  ]
 }
