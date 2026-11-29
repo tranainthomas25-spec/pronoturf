@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1129,
+  "courses": 1132,
   "gagnant": 213,
   "place": 536,
-  "dans3": 473
+  "dans3": 474
  },
  "disciplines": {
   "Plat": {
-   "courses": 451,
+   "courses": 453,
    "gagnant": 79,
    "place": 211
   },
@@ -27,7 +27,7 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 486,
+   "courses": 487,
    "gagnant": 94,
    "place": 226
   },
@@ -40,10 +40,10 @@
  "hippodromes": {
   "LA CEPIERE": {
    "pays": "FRA",
-   "courses": 44,
+   "courses": 46,
    "gagnant": 5,
    "place": 19,
-   "dans3": 16
+   "dans3": 17
   },
   "STRASBOURG": {
    "pays": "FRA",
@@ -523,7 +523,7 @@
   },
   "MUNICH-DAGLFING": {
    "pays": "DEU",
-   "courses": 4,
+   "courses": 5,
    "gagnant": 1,
    "place": 1,
    "dans3": 3
@@ -640,7 +640,7 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 78,
+   "courses": 81,
    "gagnant": 14,
    "place": 31
   }
