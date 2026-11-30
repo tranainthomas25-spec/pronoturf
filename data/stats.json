@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1177,
-  "gagnant": 223,
-  "place": 554,
-  "dans3": 497
+  "courses": 1181,
+  "gagnant": 225,
+  "place": 556,
+  "dans3": 500
  },
  "disciplines": {
   "Plat": {
-   "courses": 474,
-   "gagnant": 85,
-   "place": 220
+   "courses": 475,
+   "gagnant": 86,
+   "place": 221
   },
   "Steeple-chase": {
    "courses": 51,
@@ -17,7 +17,7 @@
    "place": 31
   },
   "Haies": {
-   "courses": 73,
+   "courses": 74,
    "gagnant": 14,
    "place": 37
   },
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 501,
-   "gagnant": 95,
-   "place": 231
+   "courses": 502,
+   "gagnant": 96,
+   "place": 232
   },
   "Trot monté": {
-   "courses": 71,
+   "courses": 72,
    "gagnant": 13,
    "place": 31
   }
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 120,
-   "gagnant": 22,
-   "place": 59,
-   "dans3": 43
+   "courses": 122,
+   "gagnant": 23,
+   "place": 60,
+   "dans3": 44
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -313,10 +313,10 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 22,
-   "gagnant": 7,
-   "place": 13,
-   "dans3": 12
+   "courses": 23,
+   "gagnant": 8,
+   "place": 14,
+   "dans3": 13
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
@@ -390,10 +390,10 @@
   },
   "FONTAINEBLEAU": {
    "pays": "FRA",
-   "courses": 22,
+   "courses": 23,
    "gagnant": 6,
    "place": 11,
-   "dans3": 10
+   "dans3": 11
   },
   "LE BOUSCAT": {
    "pays": "FRA",
@@ -646,9 +646,9 @@
   },
   {
    "date": "2026-11-30",
-   "courses": 26,
-   "gagnant": 5,
-   "place": 8
+   "courses": 30,
+   "gagnant": 7,
+   "place": 10
   }
  ]
 }
