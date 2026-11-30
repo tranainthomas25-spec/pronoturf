@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1181,
-  "gagnant": 225,
-  "place": 556,
-  "dans3": 500
+  "courses": 1190,
+  "gagnant": 228,
+  "place": 563,
+  "dans3": 505
  },
  "disciplines": {
   "Plat": {
-   "courses": 475,
-   "gagnant": 86,
-   "place": 221
+   "courses": 482,
+   "gagnant": 88,
+   "place": 227
   },
   "Steeple-chase": {
    "courses": 51,
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 502,
-   "gagnant": 96,
-   "place": 232
+   "courses": 504,
+   "gagnant": 97,
+   "place": 233
   },
   "Trot monté": {
    "courses": 72,
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 122,
-   "gagnant": 23,
-   "place": 60,
-   "dans3": 44
+   "courses": 124,
+   "gagnant": 24,
+   "place": 61,
+   "dans3": 45
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -313,10 +313,10 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 23,
-   "gagnant": 8,
-   "place": 14,
-   "dans3": 13
+   "courses": 27,
+   "gagnant": 9,
+   "place": 18,
+   "dans3": 16
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
@@ -481,10 +481,10 @@
   },
   "WOLVERHAMPTON": {
    "pays": "GBR",
-   "courses": 18,
-   "gagnant": 2,
-   "place": 8,
-   "dans3": 8
+   "courses": 21,
+   "gagnant": 3,
+   "place": 10,
+   "dans3": 9
   },
   "ABY GOTEBORG": {
    "pays": "SWE",
@@ -646,9 +646,9 @@
   },
   {
    "date": "2026-11-30",
-   "courses": 30,
-   "gagnant": 7,
-   "place": 10
+   "courses": 39,
+   "gagnant": 10,
+   "place": 17
   }
  ]
 }
