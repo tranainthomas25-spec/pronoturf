@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1148,
-  "gagnant": 217,
-  "place": 545,
-  "dans3": 483
+  "courses": 1151,
+  "gagnant": 218,
+  "place": 546,
+  "dans3": 484
  },
  "disciplines": {
   "Plat": {
-   "courses": 464,
-   "gagnant": 82,
-   "place": 216
+   "courses": 467,
+   "gagnant": 83,
+   "place": 217
   },
   "Steeple-chase": {
    "courses": 48,
@@ -285,10 +285,10 @@
   },
   "MARONAS": {
    "pays": "URY",
-   "courses": 9,
-   "gagnant": 1,
-   "place": 4,
-   "dans3": 3
+   "courses": 11,
+   "gagnant": 2,
+   "place": 5,
+   "dans3": 4
   },
   "CHARTRES": {
    "pays": "FRA",
@@ -334,7 +334,7 @@
   },
   "SANTIAGO": {
    "pays": "CHL",
-   "courses": 12,
+   "courses": 13,
    "gagnant": 3,
    "place": 8,
    "dans3": 5
@@ -640,9 +640,9 @@
   },
   {
    "date": "2026-11-29",
-   "courses": 97,
-   "gagnant": 18,
-   "place": 40
+   "courses": 100,
+   "gagnant": 19,
+   "place": 41
   }
  ]
 }
