@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 1166,
-  "gagnant": 222,
-  "place": 552,
-  "dans3": 492
+  "courses": 1177,
+  "gagnant": 223,
+  "place": 554,
+  "dans3": 497
  },
  "disciplines": {
   "Plat": {
-   "courses": 473,
+   "courses": 474,
    "gagnant": 85,
    "place": 220
   },
   "Steeple-chase": {
-   "courses": 50,
+   "courses": 51,
    "gagnant": 14,
    "place": 31
   },
   "Haies": {
-   "courses": 71,
-   "gagnant": 13,
-   "place": 36
+   "courses": 73,
+   "gagnant": 14,
+   "place": 37
   },
   "Cross": {
    "courses": 7,
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 496,
+   "courses": 501,
    "gagnant": 95,
-   "place": 230
+   "place": 231
   },
   "Trot monté": {
-   "courses": 69,
+   "courses": 71,
    "gagnant": 13,
    "place": 31
   }
@@ -68,10 +68,10 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 36,
+   "courses": 37,
    "gagnant": 14,
    "place": 22,
-   "dans3": 19
+   "dans3": 20
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 117,
+   "courses": 120,
    "gagnant": 22,
    "place": 59,
-   "dans3": 42
+   "dans3": 43
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -327,10 +327,10 @@
   },
   "NANTES": {
    "pays": "FRA",
-   "courses": 19,
+   "courses": 23,
    "gagnant": 5,
-   "place": 8,
-   "dans3": 8
+   "place": 9,
+   "dans3": 10
   },
   "SANTIAGO": {
    "pays": "CHL",
@@ -390,10 +390,10 @@
   },
   "FONTAINEBLEAU": {
    "pays": "FRA",
-   "courses": 19,
-   "gagnant": 5,
-   "place": 10,
-   "dans3": 9
+   "courses": 22,
+   "gagnant": 6,
+   "place": 11,
+   "dans3": 10
   },
   "LE BOUSCAT": {
    "pays": "FRA",
@@ -646,9 +646,9 @@
   },
   {
    "date": "2026-11-30",
-   "courses": 15,
-   "gagnant": 4,
-   "place": 6
+   "courses": 26,
+   "gagnant": 5,
+   "place": 8
   }
  ]
 }
