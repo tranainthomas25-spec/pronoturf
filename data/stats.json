@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1209,
-  "gagnant": 231,
-  "place": 570,
-  "dans3": 513
+  "courses": 1216,
+  "gagnant": 232,
+  "place": 571,
+  "dans3": 516
  },
  "disciplines": {
   "Plat": {
-   "courses": 501,
+   "courses": 504,
    "gagnant": 91,
    "place": 234
   },
@@ -27,9 +27,9 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 504,
-   "gagnant": 97,
-   "place": 233
+   "courses": 508,
+   "gagnant": 98,
+   "place": 234
   },
   "Trot monté": {
    "courses": 72,
@@ -61,10 +61,10 @@
   },
   "LYON LA SOIE": {
    "pays": "FRA",
-   "courses": 15,
+   "courses": 18,
    "gagnant": 2,
    "place": 7,
-   "dans3": 7
+   "dans3": 9
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
@@ -152,10 +152,10 @@
   },
   "SON PARDO": {
    "pays": "ESP",
-   "courses": 6,
-   "gagnant": 2,
-   "place": 4,
-   "dans3": 4
+   "courses": 10,
+   "gagnant": 3,
+   "place": 5,
+   "dans3": 5
   },
   "CONCEPCION": {
    "pays": "CHL",
@@ -649,6 +649,12 @@
    "courses": 58,
    "gagnant": 13,
    "place": 24
+  },
+  {
+   "date": "2026-12-01",
+   "courses": 7,
+   "gagnant": 1,
+   "place": 1
   }
  ]
 }
