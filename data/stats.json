@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1204,
-  "gagnant": 230,
-  "place": 567,
-  "dans3": 510
+  "courses": 1209,
+  "gagnant": 231,
+  "place": 570,
+  "dans3": 513
  },
  "disciplines": {
   "Plat": {
-   "courses": 496,
-   "gagnant": 90,
-   "place": 231
+   "courses": 501,
+   "gagnant": 91,
+   "place": 234
   },
   "Steeple-chase": {
    "courses": 51,
@@ -341,10 +341,10 @@
   },
   "PALERMO": {
    "pays": "ARG",
-   "courses": 12,
-   "gagnant": 1,
-   "place": 5,
-   "dans3": 3
+   "courses": 15,
+   "gagnant": 2,
+   "place": 8,
+   "dans3": 6
   },
   "AGEN LA GARENNE": {
    "pays": "FRA",
@@ -383,7 +383,7 @@
   },
   "VALPARAISO": {
    "pays": "CHL",
-   "courses": 20,
+   "courses": 22,
    "gagnant": 2,
    "place": 4,
    "dans3": 4
@@ -646,9 +646,9 @@
   },
   {
    "date": "2026-11-30",
-   "courses": 53,
-   "gagnant": 12,
-   "place": 21
+   "courses": 58,
+   "gagnant": 13,
+   "place": 24
   }
  ]
 }
