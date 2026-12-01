@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1216,
-  "gagnant": 232,
-  "place": 571,
-  "dans3": 516
+  "courses": 1226,
+  "gagnant": 233,
+  "place": 577,
+  "dans3": 519
  },
  "disciplines": {
   "Plat": {
-   "courses": 504,
-   "gagnant": 91,
-   "place": 234
+   "courses": 509,
+   "gagnant": 92,
+   "place": 237
   },
   "Steeple-chase": {
    "courses": 51,
@@ -27,14 +27,14 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 508,
+   "courses": 511,
    "gagnant": 98,
-   "place": 234
+   "place": 235
   },
   "Trot monté": {
-   "courses": 72,
+   "courses": 74,
    "gagnant": 13,
-   "place": 31
+   "place": 33
   }
  },
  "hippodromes": {
@@ -61,10 +61,10 @@
   },
   "LYON LA SOIE": {
    "pays": "FRA",
-   "courses": 18,
-   "gagnant": 2,
-   "place": 7,
-   "dans3": 9
+   "courses": 22,
+   "gagnant": 3,
+   "place": 9,
+   "dans3": 11
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 124,
+   "courses": 128,
    "gagnant": 24,
-   "place": 61,
-   "dans3": 45
+   "place": 64,
+   "dans3": 46
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -152,7 +152,7 @@
   },
   "SON PARDO": {
    "pays": "ESP",
-   "courses": 10,
+   "courses": 11,
    "gagnant": 3,
    "place": 5,
    "dans3": 5
@@ -425,9 +425,9 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 32,
+   "courses": 33,
    "gagnant": 5,
-   "place": 14,
+   "place": 15,
    "dans3": 12
   },
   "HAYDOCK": {
@@ -652,9 +652,9 @@
   },
   {
    "date": "2026-12-01",
-   "courses": 7,
-   "gagnant": 1,
-   "place": 1
+   "courses": 17,
+   "gagnant": 2,
+   "place": 7
   }
  ]
 }
