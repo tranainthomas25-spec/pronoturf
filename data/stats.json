@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1280,
-  "gagnant": 247,
-  "place": 605,
-  "dans3": 544
+  "courses": 1292,
+  "gagnant": 250,
+  "place": 611,
+  "dans3": 554
  },
  "disciplines": {
   "Plat": {
-   "courses": 538,
+   "courses": 539,
    "gagnant": 100,
    "place": 252
   },
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 527,
-   "gagnant": 100,
-   "place": 242
+   "courses": 537,
+   "gagnant": 103,
+   "place": 248
   },
   "Trot monté": {
-   "courses": 76,
+   "courses": 77,
    "gagnant": 14,
    "place": 35
   }
@@ -89,10 +89,10 @@
   },
   "SOLVALLA": {
    "pays": "SWE",
-   "courses": 30,
-   "gagnant": 7,
-   "place": 14,
-   "dans3": 15
+   "courses": 34,
+   "gagnant": 8,
+   "place": 16,
+   "dans3": 18
   },
   "SAN ISIDRO": {
    "pays": "ARG",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 136,
-   "gagnant": 27,
-   "place": 69,
-   "dans3": 50
+   "courses": 139,
+   "gagnant": 28,
+   "place": 70,
+   "dans3": 53
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 47,
+   "courses": 48,
    "gagnant": 8,
    "place": 23,
-   "dans3": 19
+   "dans3": 20
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -537,10 +537,10 @@
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
-   "courses": 1,
-   "gagnant": 0,
-   "place": 1,
-   "dans3": 0
+   "courses": 5,
+   "gagnant": 1,
+   "place": 4,
+   "dans3": 3
   }
  },
  "jours": [
@@ -672,9 +672,9 @@
   },
   {
    "date": "2026-12-02",
-   "courses": 28,
-   "gagnant": 7,
-   "place": 15
+   "courses": 40,
+   "gagnant": 10,
+   "place": 21
   }
  ]
 }
