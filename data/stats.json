@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1252,
-  "gagnant": 240,
-  "place": 590,
-  "dans3": 531
+  "courses": 1255,
+  "gagnant": 241,
+  "place": 591,
+  "dans3": 532
  },
  "disciplines": {
   "Plat": {
-   "courses": 522,
-   "gagnant": 97,
-   "place": 244
+   "courses": 524,
+   "gagnant": 98,
+   "place": 245
   },
   "Steeple-chase": {
    "courses": 51,
@@ -17,7 +17,7 @@
    "place": 31
   },
   "Haies": {
-   "courses": 74,
+   "courses": 75,
    "gagnant": 14,
    "place": 37
   },
@@ -82,10 +82,10 @@
   },
   "HAPPY VALLEY": {
    "pays": "HKG",
-   "courses": 27,
-   "gagnant": 6,
-   "place": 15,
-   "dans3": 12
+   "courses": 29,
+   "gagnant": 7,
+   "place": 16,
+   "dans3": 13
   },
   "SOLVALLA": {
    "pays": "SWE",
@@ -527,6 +527,13 @@
    "gagnant": 2,
    "place": 5,
    "dans3": 5
+  },
+  "CAGNES/MER": {
+   "pays": "FRA",
+   "courses": 1,
+   "gagnant": 0,
+   "place": 0,
+   "dans3": 0
   }
  },
  "jours": [
@@ -655,6 +662,12 @@
    "courses": 43,
    "gagnant": 9,
    "place": 20
+  },
+  {
+   "date": "2026-12-02",
+   "courses": 3,
+   "gagnant": 1,
+   "place": 1
   }
  ]
 }
