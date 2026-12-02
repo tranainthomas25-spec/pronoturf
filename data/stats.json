@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1292,
-  "gagnant": 250,
-  "place": 611,
-  "dans3": 554
+  "courses": 1303,
+  "gagnant": 252,
+  "place": 617,
+  "dans3": 562
  },
  "disciplines": {
   "Plat": {
-   "courses": 539,
+   "courses": 540,
    "gagnant": 100,
-   "place": 252
+   "place": 253
   },
   "Steeple-chase": {
    "courses": 54,
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 537,
-   "gagnant": 103,
-   "place": 248
+   "courses": 546,
+   "gagnant": 105,
+   "place": 253
   },
   "Trot monté": {
-   "courses": 77,
+   "courses": 78,
    "gagnant": 14,
    "place": 35
   }
@@ -89,10 +89,10 @@
   },
   "SOLVALLA": {
    "pays": "SWE",
-   "courses": 34,
-   "gagnant": 8,
-   "place": 16,
-   "dans3": 18
+   "courses": 40,
+   "gagnant": 10,
+   "place": 21,
+   "dans3": 22
   },
   "SAN ISIDRO": {
    "pays": "ARG",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 139,
+   "courses": 140,
    "gagnant": 28,
    "place": 70,
-   "dans3": 53
+   "dans3": 54
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -383,9 +383,9 @@
   },
   "VALPARAISO": {
    "pays": "CHL",
-   "courses": 22,
+   "courses": 23,
    "gagnant": 2,
-   "place": 4,
+   "place": 5,
    "dans3": 4
   },
   "FONTAINEBLEAU": {
@@ -537,10 +537,10 @@
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
-   "courses": 5,
+   "courses": 8,
    "gagnant": 1,
    "place": 4,
-   "dans3": 3
+   "dans3": 6
   }
  },
  "jours": [
@@ -672,9 +672,9 @@
   },
   {
    "date": "2026-12-02",
-   "courses": 40,
-   "gagnant": 10,
-   "place": 21
+   "courses": 51,
+   "gagnant": 12,
+   "place": 27
   }
  ]
 }
