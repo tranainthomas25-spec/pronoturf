@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1267,
-  "gagnant": 245,
-  "place": 598,
-  "dans3": 538
+  "courses": 1280,
+  "gagnant": 247,
+  "place": 605,
+  "dans3": 544
  },
  "disciplines": {
   "Plat": {
-   "courses": 531,
-   "gagnant": 99,
-   "place": 248
+   "courses": 538,
+   "gagnant": 100,
+   "place": 252
   },
   "Steeple-chase": {
    "courses": 54,
@@ -17,7 +17,7 @@
    "place": 33
   },
   "Haies": {
-   "courses": 77,
+   "courses": 78,
    "gagnant": 15,
    "place": 39
   },
@@ -27,14 +27,14 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 523,
-   "gagnant": 99,
-   "place": 240
+   "courses": 527,
+   "gagnant": 100,
+   "place": 242
   },
   "Trot monté": {
-   "courses": 75,
+   "courses": 76,
    "gagnant": 14,
-   "place": 34
+   "place": 35
   }
  },
  "hippodromes": {
@@ -82,10 +82,10 @@
   },
   "HAPPY VALLEY": {
    "pays": "HKG",
-   "courses": 34,
-   "gagnant": 8,
-   "place": 18,
-   "dans3": 15
+   "courses": 36,
+   "gagnant": 9,
+   "place": 20,
+   "dans3": 16
   },
   "SOLVALLA": {
    "pays": "SWE",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 132,
-   "gagnant": 26,
-   "place": 67,
-   "dans3": 48
+   "courses": 136,
+   "gagnant": 27,
+   "place": 69,
+   "dans3": 50
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 42,
+   "courses": 47,
    "gagnant": 8,
-   "place": 21,
-   "dans3": 16
+   "place": 23,
+   "dans3": 19
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -530,10 +530,17 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 6,
+   "courses": 7,
    "gagnant": 3,
    "place": 4,
    "dans3": 4
+  },
+  "GELSENKIRCHEN": {
+   "pays": "DEU",
+   "courses": 1,
+   "gagnant": 0,
+   "place": 1,
+   "dans3": 0
   }
  },
  "jours": [
@@ -665,9 +672,9 @@
   },
   {
    "date": "2026-12-02",
-   "courses": 15,
-   "gagnant": 5,
-   "place": 8
+   "courses": 28,
+   "gagnant": 7,
+   "place": 15
   }
  ]
 }
