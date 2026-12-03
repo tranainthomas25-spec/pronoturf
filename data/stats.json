@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 1318,
+  "courses": 1332,
   "gagnant": 255,
-  "place": 625,
-  "dans3": 569
+  "place": 630,
+  "dans3": 574
  },
  "disciplines": {
   "Plat": {
-   "courses": 551,
+   "courses": 556,
    "gagnant": 102,
-   "place": 260
+   "place": 261
   },
   "Steeple-chase": {
-   "courses": 55,
+   "courses": 57,
    "gagnant": 16,
-   "place": 33
+   "place": 34
   },
   "Haies": {
-   "courses": 81,
+   "courses": 83,
    "gagnant": 16,
-   "place": 40
+   "place": 41
   },
   "Cross": {
    "courses": 7,
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 546,
+   "courses": 550,
    "gagnant": 105,
-   "place": 253
+   "place": 255
   },
   "Trot monté": {
-   "courses": 78,
+   "courses": 79,
    "gagnant": 14,
    "place": 35
   }
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 140,
+   "courses": 145,
    "gagnant": 28,
-   "place": 70,
-   "dans3": 54
+   "place": 72,
+   "dans3": 55
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -138,10 +138,10 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 43,
+   "courses": 48,
    "gagnant": 4,
-   "place": 18,
-   "dans3": 12
+   "place": 19,
+   "dans3": 15
   },
   "AMIENS": {
    "pays": "FRA",
@@ -355,10 +355,10 @@
   },
   "ANGERS": {
    "pays": "FRA",
-   "courses": 21,
+   "courses": 25,
    "gagnant": 3,
-   "place": 9,
-   "dans3": 7
+   "place": 11,
+   "dans3": 8
   },
   "MAUQUENCHY": {
    "pays": "FRA",
@@ -678,9 +678,9 @@
   },
   {
    "date": "2026-12-03",
-   "courses": 7,
+   "courses": 21,
    "gagnant": 1,
-   "place": 3
+   "place": 8
   }
  ]
 }
