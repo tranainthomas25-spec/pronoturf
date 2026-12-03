@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 1311,
-  "gagnant": 254,
-  "place": 622,
-  "dans3": 567
+  "courses": 1318,
+  "gagnant": 255,
+  "place": 625,
+  "dans3": 569
  },
  "disciplines": {
   "Plat": {
-   "courses": 548,
+   "courses": 551,
    "gagnant": 102,
-   "place": 258
+   "place": 260
   },
   "Steeple-chase": {
-   "courses": 54,
+   "courses": 55,
    "gagnant": 16,
    "place": 33
   },
   "Haies": {
-   "courses": 78,
-   "gagnant": 15,
-   "place": 39
+   "courses": 81,
+   "gagnant": 16,
+   "place": 40
   },
   "Cross": {
    "courses": 7,
@@ -138,9 +138,9 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 40,
+   "courses": 43,
    "gagnant": 4,
-   "place": 16,
+   "place": 18,
    "dans3": 12
   },
   "AMIENS": {
@@ -355,10 +355,10 @@
   },
   "ANGERS": {
    "pays": "FRA",
-   "courses": 17,
-   "gagnant": 2,
-   "place": 8,
-   "dans3": 5
+   "courses": 21,
+   "gagnant": 3,
+   "place": 9,
+   "dans3": 7
   },
   "MAUQUENCHY": {
    "pays": "FRA",
@@ -675,6 +675,12 @@
    "courses": 59,
    "gagnant": 14,
    "place": 32
+  },
+  {
+   "date": "2026-12-03",
+   "courses": 7,
+   "gagnant": 1,
+   "place": 3
   }
  ]
 }
