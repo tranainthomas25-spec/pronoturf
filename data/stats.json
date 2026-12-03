@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1332,
-  "gagnant": 255,
-  "place": 630,
-  "dans3": 574
+  "courses": 1343,
+  "gagnant": 259,
+  "place": 636,
+  "dans3": 580
  },
  "disciplines": {
   "Plat": {
-   "courses": 556,
+   "courses": 559,
    "gagnant": 102,
-   "place": 261
+   "place": 262
   },
   "Steeple-chase": {
    "courses": 57,
@@ -27,14 +27,14 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 550,
-   "gagnant": 105,
-   "place": 255
+   "courses": 557,
+   "gagnant": 108,
+   "place": 259
   },
   "Trot monté": {
-   "courses": 79,
-   "gagnant": 14,
-   "place": 35
+   "courses": 80,
+   "gagnant": 15,
+   "place": 36
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 145,
-   "gagnant": 28,
-   "place": 72,
-   "dans3": 55
+   "courses": 148,
+   "gagnant": 29,
+   "place": 73,
+   "dans3": 56
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -313,10 +313,10 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 30,
-   "gagnant": 10,
-   "place": 20,
-   "dans3": 19
+   "courses": 35,
+   "gagnant": 13,
+   "place": 24,
+   "dans3": 22
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
@@ -541,6 +541,13 @@
    "gagnant": 1,
    "place": 4,
    "dans3": 6
+  },
+  "SOUTHWELL": {
+   "pays": "GBR",
+   "courses": 3,
+   "gagnant": 0,
+   "place": 1,
+   "dans3": 2
   }
  },
  "jours": [
@@ -678,9 +685,9 @@
   },
   {
    "date": "2026-12-03",
-   "courses": 21,
-   "gagnant": 1,
-   "place": 8
+   "courses": 32,
+   "gagnant": 5,
+   "place": 14
   }
  ]
 }
