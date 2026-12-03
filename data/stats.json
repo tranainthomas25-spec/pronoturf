@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1343,
+  "courses": 1350,
   "gagnant": 259,
-  "place": 636,
-  "dans3": 580
+  "place": 638,
+  "dans3": 583
  },
  "disciplines": {
   "Plat": {
-   "courses": 559,
+   "courses": 563,
    "gagnant": 102,
-   "place": 262
+   "place": 263
   },
   "Steeple-chase": {
    "courses": 57,
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 557,
+   "courses": 559,
    "gagnant": 108,
-   "place": 259
+   "place": 260
   },
   "Trot monté": {
-   "courses": 80,
+   "courses": 81,
    "gagnant": 15,
    "place": 36
   }
@@ -313,10 +313,10 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 35,
+   "courses": 38,
    "gagnant": 13,
-   "place": 24,
-   "dans3": 22
+   "place": 25,
+   "dans3": 23
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
@@ -544,10 +544,10 @@
   },
   "SOUTHWELL": {
    "pays": "GBR",
-   "courses": 3,
+   "courses": 7,
    "gagnant": 0,
-   "place": 1,
-   "dans3": 2
+   "place": 2,
+   "dans3": 4
   }
  },
  "jours": [
@@ -685,9 +685,9 @@
   },
   {
    "date": "2026-12-03",
-   "courses": 32,
+   "courses": 39,
    "gagnant": 5,
-   "place": 14
+   "place": 16
   }
  ]
 }
