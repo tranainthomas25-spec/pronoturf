@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1350,
+  "courses": 1352,
   "gagnant": 259,
-  "place": 638,
+  "place": 639,
   "dans3": 583
  },
  "disciplines": {
   "Plat": {
-   "courses": 563,
+   "courses": 565,
    "gagnant": 102,
-   "place": 263
+   "place": 264
   },
   "Steeple-chase": {
    "courses": 57,
@@ -544,9 +544,9 @@
   },
   "SOUTHWELL": {
    "pays": "GBR",
-   "courses": 7,
+   "courses": 9,
    "gagnant": 0,
-   "place": 2,
+   "place": 3,
    "dans3": 4
   }
  },
@@ -685,9 +685,9 @@
   },
   {
    "date": "2026-12-03",
-   "courses": 39,
+   "courses": 41,
    "gagnant": 5,
-   "place": 16
+   "place": 17
   }
  ]
 }
