@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1374,
+  "courses": 1380,
   "gagnant": 262,
-  "place": 646,
-  "dans3": 593
+  "place": 647,
+  "dans3": 594
  },
  "disciplines": {
   "Plat": {
-   "courses": 578,
+   "courses": 582,
    "gagnant": 104,
-   "place": 269
+   "place": 270
   },
   "Steeple-chase": {
    "courses": 57,
@@ -27,7 +27,7 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 567,
+   "courses": 569,
    "gagnant": 109,
    "place": 262
   },
@@ -362,17 +362,17 @@
   },
   "MAUQUENCHY": {
    "pays": "FRA",
-   "courses": 17,
+   "courses": 19,
    "gagnant": 1,
    "place": 7,
    "dans3": 10
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 22,
+   "courses": 24,
    "gagnant": 3,
    "place": 11,
-   "dans3": 9
+   "dans3": 10
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -411,9 +411,9 @@
   },
   "MEYDAN (E.A.U)": {
    "pays": "ARE",
-   "courses": 10,
+   "courses": 12,
    "gagnant": 2,
-   "place": 6,
+   "place": 7,
    "dans3": 5
   },
   "REIMS": {
@@ -691,9 +691,9 @@
   },
   {
    "date": "2026-12-04",
-   "courses": 22,
+   "courses": 28,
    "gagnant": 3,
-   "place": 7
+   "place": 8
   }
  ]
 }
