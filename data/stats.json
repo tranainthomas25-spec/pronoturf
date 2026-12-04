@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1385,
+  "courses": 1395,
   "gagnant": 263,
   "place": 649,
-  "dans3": 596
+  "dans3": 603
  },
  "disciplines": {
   "Plat": {
-   "courses": 584,
+   "courses": 585,
    "gagnant": 104,
    "place": 271
   },
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 572,
+   "courses": 579,
    "gagnant": 110,
    "place": 263
   },
   "Trot monté": {
-   "courses": 82,
+   "courses": 84,
    "gagnant": 15,
    "place": 36
   }
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 148,
+   "courses": 151,
    "gagnant": 29,
    "place": 73,
-   "dans3": 56
+   "dans3": 57
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -187,10 +187,10 @@
   },
   "WOLVEGA": {
    "pays": "NLD",
-   "courses": 29,
+   "courses": 31,
    "gagnant": 8,
    "place": 13,
-   "dans3": 14
+   "dans3": 16
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
@@ -362,10 +362,10 @@
   },
   "MAUQUENCHY": {
    "pays": "FRA",
-   "courses": 20,
+   "courses": 24,
    "gagnant": 1,
    "place": 7,
-   "dans3": 10
+   "dans3": 13
   },
   "PAU": {
    "pays": "FRA",
@@ -411,10 +411,10 @@
   },
   "MEYDAN (E.A.U)": {
    "pays": "ARE",
-   "courses": 14,
+   "courses": 15,
    "gagnant": 2,
    "place": 8,
-   "dans3": 5
+   "dans3": 6
   },
   "REIMS": {
    "pays": "FRA",
@@ -691,7 +691,7 @@
   },
   {
    "date": "2026-12-04",
-   "courses": 33,
+   "courses": 43,
    "gagnant": 4,
    "place": 10
   }
