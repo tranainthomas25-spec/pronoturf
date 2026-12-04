@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 1395,
-  "gagnant": 263,
-  "place": 649,
-  "dans3": 603
+  "courses": 1400,
+  "gagnant": 265,
+  "place": 651,
+  "dans3": 606
  },
  "disciplines": {
   "Plat": {
@@ -27,14 +27,14 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 579,
-   "gagnant": 110,
-   "place": 263
+   "courses": 583,
+   "gagnant": 111,
+   "place": 264
   },
   "Trot monté": {
-   "courses": 84,
-   "gagnant": 15,
-   "place": 36
+   "courses": 85,
+   "gagnant": 16,
+   "place": 37
   }
  },
  "hippodromes": {
@@ -124,7 +124,7 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 151,
+   "courses": 153,
    "gagnant": 29,
    "place": 73,
    "dans3": 57
@@ -187,10 +187,10 @@
   },
   "WOLVEGA": {
    "pays": "NLD",
-   "courses": 31,
-   "gagnant": 8,
-   "place": 13,
-   "dans3": 16
+   "courses": 34,
+   "gagnant": 10,
+   "place": 15,
+   "dans3": 19
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
@@ -691,9 +691,9 @@
   },
   {
    "date": "2026-12-04",
-   "courses": 43,
-   "gagnant": 4,
-   "place": 10
+   "courses": 48,
+   "gagnant": 6,
+   "place": 12
   }
  ]
 }
