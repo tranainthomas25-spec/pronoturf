@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1361,
-  "gagnant": 259,
-  "place": 641,
-  "dans3": 585
+  "courses": 1365,
+  "gagnant": 261,
+  "place": 643,
+  "dans3": 588
  },
  "disciplines": {
   "Plat": {
-   "courses": 570,
-   "gagnant": 102,
-   "place": 265
+   "courses": 572,
+   "gagnant": 104,
+   "place": 267
   },
   "Steeple-chase": {
    "courses": 57,
@@ -27,7 +27,7 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 562,
+   "courses": 564,
    "gagnant": 108,
    "place": 261
   },
@@ -75,10 +75,10 @@
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
-   "courses": 20,
+   "courses": 22,
    "gagnant": 6,
    "place": 11,
-   "dans3": 10
+   "dans3": 11
   },
   "HAPPY VALLEY": {
    "pays": "HKG",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 17,
-   "gagnant": 1,
-   "place": 8,
-   "dans3": 6
+   "courses": 19,
+   "gagnant": 3,
+   "place": 10,
+   "dans3": 8
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -691,9 +691,9 @@
   },
   {
    "date": "2026-12-04",
-   "courses": 9,
-   "gagnant": 0,
-   "place": 2
+   "courses": 13,
+   "gagnant": 2,
+   "place": 4
   }
  ]
 }
