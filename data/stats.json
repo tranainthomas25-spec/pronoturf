@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1440,
+  "courses": 1446,
   "gagnant": 274,
-  "place": 668,
-  "dans3": 624
+  "place": 672,
+  "dans3": 627
  },
  "disciplines": {
   "Plat": {
-   "courses": 598,
+   "courses": 600,
    "gagnant": 107,
-   "place": 278
+   "place": 280
   },
   "Steeple-chase": {
    "courses": 61,
@@ -27,12 +27,12 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 594,
+   "courses": 597,
    "gagnant": 114,
-   "place": 269
+   "place": 271
   },
   "Trot monté": {
-   "courses": 90,
+   "courses": 91,
    "gagnant": 16,
    "place": 39
   }
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 162,
+   "courses": 164,
    "gagnant": 29,
-   "place": 76,
-   "dans3": 60
+   "place": 77,
+   "dans3": 61
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -215,10 +215,10 @@
   },
   "PORNICHET": {
    "pays": "FRA",
-   "courses": 17,
+   "courses": 19,
    "gagnant": 0,
-   "place": 9,
-   "dans3": 7
+   "place": 11,
+   "dans3": 8
   },
   "CHILE": {
    "pays": "CHL",
@@ -558,10 +558,10 @@
   },
   "CABOURG": {
    "pays": "FRA",
-   "courses": 6,
+   "courses": 8,
    "gagnant": 3,
-   "place": 4,
-   "dans3": 5
+   "place": 5,
+   "dans3": 6
   },
   "SANDOWN PARK": {
    "pays": "GBR",
@@ -718,9 +718,9 @@
   },
   {
    "date": "2026-12-05",
-   "courses": 36,
+   "courses": 42,
    "gagnant": 9,
-   "place": 16
+   "place": 20
   }
  ]
 }
