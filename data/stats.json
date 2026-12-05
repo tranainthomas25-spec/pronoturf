@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1404,
+  "courses": 1405,
   "gagnant": 265,
   "place": 652,
   "dans3": 608
  },
  "disciplines": {
   "Plat": {
-   "courses": 585,
+   "courses": 586,
    "gagnant": 104,
    "place": 271
   },
@@ -548,6 +548,13 @@
    "gagnant": 0,
    "place": 3,
    "dans3": 4
+  },
+  "CRAON": {
+   "pays": "FRA",
+   "courses": 1,
+   "gagnant": 0,
+   "place": 0,
+   "dans3": 0
   }
  },
  "jours": [
@@ -694,6 +701,12 @@
    "courses": 52,
    "gagnant": 6,
    "place": 13
+  },
+  {
+   "date": "2026-12-05",
+   "courses": 1,
+   "gagnant": 0,
+   "place": 0
   }
  ]
 }
