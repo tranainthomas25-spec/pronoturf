@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1457,
+  "courses": 1459,
   "gagnant": 275,
   "place": 676,
-  "dans3": 632
+  "dans3": 633
  },
  "disciplines": {
   "Plat": {
-   "courses": 610,
+   "courses": 612,
    "gagnant": 108,
    "place": 284
   },
@@ -222,10 +222,10 @@
   },
   "CHILE": {
    "pays": "CHL",
-   "courses": 25,
+   "courses": 27,
    "gagnant": 2,
    "place": 7,
-   "dans3": 5
+   "dans3": 6
   },
   "CAEN": {
    "pays": "FRA",
@@ -718,7 +718,7 @@
   },
   {
    "date": "2026-12-05",
-   "courses": 53,
+   "courses": 55,
    "gagnant": 10,
    "place": 24
   }
