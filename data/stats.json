@@ -1,40 +1,40 @@
 {
  "total": {
-  "courses": 1427,
-  "gagnant": 271,
-  "place": 663,
-  "dans3": 618
+  "courses": 1440,
+  "gagnant": 274,
+  "place": 668,
+  "dans3": 624
  },
  "disciplines": {
   "Plat": {
-   "courses": 596,
+   "courses": 598,
    "gagnant": 107,
    "place": 278
   },
   "Steeple-chase": {
-   "courses": 58,
-   "gagnant": 17,
-   "place": 35
+   "courses": 61,
+   "gagnant": 18,
+   "place": 36
   },
   "Haies": {
-   "courses": 88,
+   "courses": 89,
    "gagnant": 17,
    "place": 42
   },
   "Cross": {
-   "courses": 7,
+   "courses": 8,
    "gagnant": 2,
    "place": 4
   },
   "Trot attelé": {
-   "courses": 589,
-   "gagnant": 112,
-   "place": 266
+   "courses": 594,
+   "gagnant": 114,
+   "place": 269
   },
   "Trot monté": {
-   "courses": 89,
+   "courses": 90,
    "gagnant": 16,
-   "place": 38
+   "place": 39
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 159,
+   "courses": 162,
    "gagnant": 29,
-   "place": 75,
-   "dans3": 59
+   "place": 76,
+   "dans3": 60
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -138,7 +138,7 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 54,
+   "courses": 56,
    "gagnant": 7,
    "place": 24,
    "dans3": 19
@@ -551,24 +551,24 @@
   },
   "CRAON": {
    "pays": "FRA",
-   "courses": 7,
+   "courses": 9,
    "gagnant": 1,
    "place": 3,
-   "dans3": 2
+   "dans3": 3
   },
   "CABOURG": {
    "pays": "FRA",
-   "courses": 3,
-   "gagnant": 1,
-   "place": 1,
-   "dans3": 2
+   "courses": 6,
+   "gagnant": 3,
+   "place": 4,
+   "dans3": 5
   },
   "SANDOWN PARK": {
    "pays": "GBR",
-   "courses": 4,
-   "gagnant": 1,
-   "place": 1,
-   "dans3": 1
+   "courses": 7,
+   "gagnant": 2,
+   "place": 2,
+   "dans3": 2
   }
  },
  "jours": [
@@ -718,9 +718,9 @@
   },
   {
    "date": "2026-12-05",
-   "courses": 23,
-   "gagnant": 6,
-   "place": 11
+   "courses": 36,
+   "gagnant": 9,
+   "place": 16
   }
  ]
 }
