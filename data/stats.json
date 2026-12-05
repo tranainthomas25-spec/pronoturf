@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1407,
-  "gagnant": 265,
-  "place": 654,
-  "dans3": 608
+  "courses": 1410,
+  "gagnant": 266,
+  "place": 656,
+  "dans3": 610
  },
  "disciplines": {
   "Plat": {
-   "courses": 588,
-   "gagnant": 104,
-   "place": 273
+   "courses": 591,
+   "gagnant": 105,
+   "place": 275
   },
   "Steeple-chase": {
    "courses": 57,
@@ -138,10 +138,10 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 48,
-   "gagnant": 4,
-   "place": 19,
-   "dans3": 15
+   "courses": 50,
+   "gagnant": 5,
+   "place": 21,
+   "dans3": 16
   },
   "AMIENS": {
    "pays": "FRA",
@@ -551,10 +551,10 @@
   },
   "CRAON": {
    "pays": "FRA",
-   "courses": 3,
+   "courses": 4,
    "gagnant": 0,
    "place": 2,
-   "dans3": 0
+   "dans3": 1
   }
  },
  "jours": [
@@ -704,9 +704,9 @@
   },
   {
    "date": "2026-12-05",
-   "courses": 3,
-   "gagnant": 0,
-   "place": 2
+   "courses": 6,
+   "gagnant": 1,
+   "place": 4
   }
  ]
 }
