@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 1449,
+  "courses": 1453,
   "gagnant": 274,
   "place": 674,
-  "dans3": 627
+  "dans3": 629
  },
  "disciplines": {
   "Plat": {
-   "courses": 602,
+   "courses": 606,
    "gagnant": 107,
    "place": 282
   },
@@ -215,14 +215,14 @@
   },
   "PORNICHET": {
    "pays": "FRA",
-   "courses": 21,
+   "courses": 23,
    "gagnant": 0,
    "place": 13,
-   "dans3": 8
+   "dans3": 10
   },
   "CHILE": {
    "pays": "CHL",
-   "courses": 21,
+   "courses": 23,
    "gagnant": 2,
    "place": 6,
    "dans3": 4
@@ -718,7 +718,7 @@
   },
   {
    "date": "2026-12-05",
-   "courses": 45,
+   "courses": 49,
    "gagnant": 9,
    "place": 22
   }
