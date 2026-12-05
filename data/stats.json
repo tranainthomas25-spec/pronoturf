@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1446,
+  "courses": 1449,
   "gagnant": 274,
-  "place": 672,
+  "place": 674,
   "dans3": 627
  },
  "disciplines": {
   "Plat": {
-   "courses": 600,
+   "courses": 602,
    "gagnant": 107,
-   "place": 280
+   "place": 282
   },
   "Steeple-chase": {
    "courses": 61,
@@ -27,7 +27,7 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 597,
+   "courses": 598,
    "gagnant": 114,
    "place": 271
   },
@@ -124,7 +124,7 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 164,
+   "courses": 165,
    "gagnant": 29,
    "place": 77,
    "dans3": 61
@@ -215,9 +215,9 @@
   },
   "PORNICHET": {
    "pays": "FRA",
-   "courses": 19,
+   "courses": 21,
    "gagnant": 0,
-   "place": 11,
+   "place": 13,
    "dans3": 8
   },
   "CHILE": {
@@ -718,9 +718,9 @@
   },
   {
    "date": "2026-12-05",
-   "courses": 42,
+   "courses": 45,
    "gagnant": 9,
-   "place": 20
+   "place": 22
   }
  ]
 }
