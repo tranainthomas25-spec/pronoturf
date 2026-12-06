@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1461,
+  "courses": 1464,
   "gagnant": 275,
-  "place": 676,
+  "place": 677,
   "dans3": 633
  },
  "disciplines": {
   "Plat": {
-   "courses": 614,
+   "courses": 617,
    "gagnant": 108,
-   "place": 284
+   "place": 285
   },
   "Steeple-chase": {
    "courses": 61,
@@ -222,9 +222,9 @@
   },
   "CHILE": {
    "pays": "CHL",
-   "courses": 29,
+   "courses": 32,
    "gagnant": 2,
-   "place": 7,
+   "place": 8,
    "dans3": 6
   },
   "CAEN": {
@@ -718,9 +718,9 @@
   },
   {
    "date": "2026-12-05",
-   "courses": 57,
+   "courses": 60,
    "gagnant": 10,
-   "place": 24
+   "place": 25
   }
  ]
 }
