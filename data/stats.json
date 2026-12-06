@@ -1,40 +1,40 @@
 {
  "total": {
-  "courses": 1488,
-  "gagnant": 281,
-  "place": 690,
-  "dans3": 643
+  "courses": 1539,
+  "gagnant": 289,
+  "place": 710,
+  "dans3": 666
  },
  "disciplines": {
   "Plat": {
-   "courses": 624,
-   "gagnant": 109,
-   "place": 288
+   "courses": 641,
+   "gagnant": 111,
+   "place": 297
   },
   "Steeple-chase": {
-   "courses": 65,
+   "courses": 67,
    "gagnant": 19,
    "place": 40
   },
   "Haies": {
-   "courses": 95,
-   "gagnant": 19,
-   "place": 44
+   "courses": 97,
+   "gagnant": 20,
+   "place": 45
   },
   "Cross": {
-   "courses": 9,
-   "gagnant": 3,
-   "place": 5
+   "courses": 10,
+   "gagnant": 4,
+   "place": 6
   },
   "Trot attelé": {
-   "courses": 602,
-   "gagnant": 115,
-   "place": 272
+   "courses": 628,
+   "gagnant": 118,
+   "place": 280
   },
   "Trot monté": {
-   "courses": 93,
-   "gagnant": 16,
-   "place": 41
+   "courses": 96,
+   "gagnant": 17,
+   "place": 42
   }
  },
  "hippodromes": {
@@ -96,10 +96,10 @@
   },
   "SAN ISIDRO": {
    "pays": "ARG",
-   "courses": 33,
-   "gagnant": 12,
-   "place": 22,
-   "dans3": 21
+   "courses": 40,
+   "gagnant": 13,
+   "place": 25,
+   "dans3": 25
   },
   "LA CAPELLE": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 166,
-   "gagnant": 29,
-   "place": 77,
-   "dans3": 61
+   "courses": 174,
+   "gagnant": 31,
+   "place": 82,
+   "dans3": 64
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -208,10 +208,10 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 38,
-   "gagnant": 9,
-   "place": 19,
-   "dans3": 19
+   "courses": 42,
+   "gagnant": 10,
+   "place": 20,
+   "dans3": 21
   },
   "PORNICHET": {
    "pays": "FRA",
@@ -271,24 +271,24 @@
   },
   "LAVAL": {
    "pays": "FRA",
-   "courses": 9,
+   "courses": 17,
    "gagnant": 0,
-   "place": 4,
-   "dans3": 2
+   "place": 6,
+   "dans3": 4
   },
   "MONT DE MARSAN": {
    "pays": "FRA",
-   "courses": 14,
-   "gagnant": 3,
-   "place": 10,
-   "dans3": 6
+   "courses": 15,
+   "gagnant": 4,
+   "place": 11,
+   "dans3": 7
   },
   "MARONAS": {
    "pays": "URY",
-   "courses": 11,
+   "courses": 14,
    "gagnant": 2,
-   "place": 5,
-   "dans3": 4
+   "place": 7,
+   "dans3": 6
   },
   "CHARTRES": {
    "pays": "FRA",
@@ -313,10 +313,10 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 38,
-   "gagnant": 13,
-   "place": 25,
-   "dans3": 23
+   "courses": 45,
+   "gagnant": 14,
+   "place": 29,
+   "dans3": 27
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
@@ -327,10 +327,10 @@
   },
   "NANTES": {
    "pays": "FRA",
-   "courses": 24,
-   "gagnant": 5,
-   "place": 9,
-   "dans3": 10
+   "courses": 31,
+   "gagnant": 6,
+   "place": 10,
+   "dans3": 14
   },
   "SANTIAGO": {
    "pays": "CHL",
@@ -474,10 +474,10 @@
   },
   "VIRE": {
    "pays": "FRA",
-   "courses": 13,
-   "gagnant": 4,
-   "place": 5,
-   "dans3": 6
+   "courses": 19,
+   "gagnant": 5,
+   "place": 6,
+   "dans3": 7
   },
   "WOLVERHAMPTON": {
    "pays": "GBR",
@@ -731,9 +731,9 @@
   },
   {
    "date": "2026-12-06",
-   "courses": 24,
-   "gagnant": 6,
-   "place": 13
+   "courses": 75,
+   "gagnant": 14,
+   "place": 33
   }
  ]
 }
