@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1464,
+  "courses": 1466,
   "gagnant": 275,
-  "place": 677,
+  "place": 678,
   "dans3": 633
  },
  "disciplines": {
   "Plat": {
-   "courses": 617,
+   "courses": 619,
    "gagnant": 108,
-   "place": 285
+   "place": 286
   },
   "Steeple-chase": {
    "courses": 61,
@@ -194,7 +194,7 @@
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
-   "courses": 16,
+   "courses": 17,
    "gagnant": 2,
    "place": 9,
    "dans3": 7
@@ -569,6 +569,13 @@
    "gagnant": 2,
    "place": 2,
    "dans3": 2
+  },
+  "PINJARRA AUSTRALIE": {
+   "pays": "AUS",
+   "courses": 1,
+   "gagnant": 0,
+   "place": 1,
+   "dans3": 0
   }
  },
  "jours": [
@@ -721,6 +728,12 @@
    "courses": 60,
    "gagnant": 10,
    "place": 25
+  },
+  {
+   "date": "2026-12-06",
+   "courses": 2,
+   "gagnant": 0,
+   "place": 1
   }
  ]
 }
