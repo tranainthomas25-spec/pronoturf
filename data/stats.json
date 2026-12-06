@@ -1,20 +1,20 @@
 {
  "total": {
-  "courses": 1466,
-  "gagnant": 275,
-  "place": 678,
-  "dans3": 633
+  "courses": 1471,
+  "gagnant": 276,
+  "place": 681,
+  "dans3": 635
  },
  "disciplines": {
   "Plat": {
-   "courses": 619,
-   "gagnant": 108,
-   "place": 286
+   "courses": 623,
+   "gagnant": 109,
+   "place": 288
   },
   "Steeple-chase": {
-   "courses": 61,
+   "courses": 62,
    "gagnant": 18,
-   "place": 36
+   "place": 37
   },
   "Haies": {
    "courses": 89,
@@ -194,10 +194,10 @@
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
-   "courses": 17,
-   "gagnant": 2,
-   "place": 9,
-   "dans3": 7
+   "courses": 19,
+   "gagnant": 3,
+   "place": 10,
+   "dans3": 8
   },
   "BORELY": {
    "pays": "FRA",
@@ -278,10 +278,10 @@
   },
   "MONT DE MARSAN": {
    "pays": "FRA",
-   "courses": 8,
+   "courses": 9,
    "gagnant": 1,
-   "place": 6,
-   "dans3": 2
+   "place": 7,
+   "dans3": 3
   },
   "MARONAS": {
    "pays": "URY",
@@ -572,9 +572,9 @@
   },
   "PINJARRA AUSTRALIE": {
    "pays": "AUS",
-   "courses": 1,
+   "courses": 3,
    "gagnant": 0,
-   "place": 1,
+   "place": 2,
    "dans3": 0
   }
  },
@@ -731,9 +731,9 @@
   },
   {
    "date": "2026-12-06",
-   "courses": 2,
-   "gagnant": 0,
-   "place": 1
+   "courses": 7,
+   "gagnant": 1,
+   "place": 4
   }
  ]
 }
