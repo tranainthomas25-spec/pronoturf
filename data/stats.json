@@ -1,23 +1,23 @@
 {
  "total": {
-  "courses": 1471,
+  "courses": 1475,
   "gagnant": 276,
-  "place": 681,
-  "dans3": 635
+  "place": 683,
+  "dans3": 636
  },
  "disciplines": {
   "Plat": {
-   "courses": 623,
+   "courses": 624,
    "gagnant": 109,
    "place": 288
   },
   "Steeple-chase": {
-   "courses": 62,
+   "courses": 64,
    "gagnant": 18,
-   "place": 37
+   "place": 39
   },
   "Haies": {
-   "courses": 89,
+   "courses": 90,
    "gagnant": 17,
    "place": 42
   },
@@ -194,7 +194,7 @@
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
-   "courses": 19,
+   "courses": 20,
    "gagnant": 3,
    "place": 10,
    "dans3": 8
@@ -208,9 +208,9 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 33,
+   "courses": 34,
    "gagnant": 7,
-   "place": 16,
+   "place": 17,
    "dans3": 16
   },
   "PORNICHET": {
@@ -278,10 +278,10 @@
   },
   "MONT DE MARSAN": {
    "pays": "FRA",
-   "courses": 9,
+   "courses": 11,
    "gagnant": 1,
-   "place": 7,
-   "dans3": 3
+   "place": 8,
+   "dans3": 4
   },
   "MARONAS": {
    "pays": "URY",
@@ -731,9 +731,9 @@
   },
   {
    "date": "2026-12-06",
-   "courses": 7,
+   "courses": 11,
    "gagnant": 1,
-   "place": 4
+   "place": 6
   }
  ]
 }
