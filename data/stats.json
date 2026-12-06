@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 1475,
-  "gagnant": 276,
-  "place": 683,
-  "dans3": 636
+  "courses": 1480,
+  "gagnant": 278,
+  "place": 686,
+  "dans3": 639
  },
  "disciplines": {
   "Plat": {
@@ -12,14 +12,14 @@
    "place": 288
   },
   "Steeple-chase": {
-   "courses": 64,
-   "gagnant": 18,
-   "place": 39
+   "courses": 65,
+   "gagnant": 19,
+   "place": 40
   },
   "Haies": {
-   "courses": 90,
-   "gagnant": 17,
-   "place": 42
+   "courses": 92,
+   "gagnant": 18,
+   "place": 43
   },
   "Cross": {
    "courses": 8,
@@ -27,14 +27,14 @@
    "place": 4
   },
   "Trot attelé": {
-   "courses": 598,
+   "courses": 599,
    "gagnant": 114,
    "place": 271
   },
   "Trot monté": {
-   "courses": 91,
+   "courses": 92,
    "gagnant": 16,
-   "place": 39
+   "place": 40
   }
  },
  "hippodromes": {
@@ -208,10 +208,10 @@
   },
   "AUTEUIL": {
    "pays": "FRA",
-   "courses": 34,
-   "gagnant": 7,
-   "place": 17,
-   "dans3": 16
+   "courses": 36,
+   "gagnant": 9,
+   "place": 19,
+   "dans3": 18
   },
   "PORNICHET": {
    "pays": "FRA",
@@ -278,7 +278,7 @@
   },
   "MONT DE MARSAN": {
    "pays": "FRA",
-   "courses": 11,
+   "courses": 12,
    "gagnant": 1,
    "place": 8,
    "dans3": 4
@@ -327,7 +327,7 @@
   },
   "NANTES": {
    "pays": "FRA",
-   "courses": 23,
+   "courses": 24,
    "gagnant": 5,
    "place": 9,
    "dans3": 10
@@ -474,10 +474,10 @@
   },
   "VIRE": {
    "pays": "FRA",
-   "courses": 10,
+   "courses": 11,
    "gagnant": 3,
-   "place": 3,
-   "dans3": 4
+   "place": 4,
+   "dans3": 5
   },
   "WOLVERHAMPTON": {
    "pays": "GBR",
@@ -731,9 +731,9 @@
   },
   {
    "date": "2026-12-06",
-   "courses": 11,
-   "gagnant": 1,
-   "place": 6
+   "courses": 16,
+   "gagnant": 3,
+   "place": 9
   }
  ]
 }
