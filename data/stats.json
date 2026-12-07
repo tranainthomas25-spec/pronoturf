@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 1539,
-  "gagnant": 289,
-  "place": 710,
-  "dans3": 666
+  "courses": 1564,
+  "gagnant": 300,
+  "place": 728,
+  "dans3": 683
  },
  "disciplines": {
   "Plat": {
@@ -12,14 +12,14 @@
    "place": 297
   },
   "Steeple-chase": {
-   "courses": 67,
-   "gagnant": 19,
-   "place": 40
+   "courses": 69,
+   "gagnant": 20,
+   "place": 42
   },
   "Haies": {
-   "courses": 97,
-   "gagnant": 20,
-   "place": 45
+   "courses": 102,
+   "gagnant": 21,
+   "place": 48
   },
   "Cross": {
    "courses": 10,
@@ -27,14 +27,14 @@
    "place": 6
   },
   "Trot attelé": {
-   "courses": 628,
-   "gagnant": 118,
-   "place": 280
+   "courses": 645,
+   "gagnant": 126,
+   "place": 292
   },
   "Trot monté": {
-   "courses": 96,
-   "gagnant": 17,
-   "place": 42
+   "courses": 97,
+   "gagnant": 18,
+   "place": 43
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 174,
-   "gagnant": 31,
-   "place": 82,
-   "dans3": 64
+   "courses": 178,
+   "gagnant": 34,
+   "place": 85,
+   "dans3": 67
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -397,10 +397,10 @@
   },
   "LE BOUSCAT": {
    "pays": "FRA",
-   "courses": 8,
-   "gagnant": 4,
-   "place": 8,
-   "dans3": 4
+   "courses": 14,
+   "gagnant": 6,
+   "place": 12,
+   "dans3": 7
   },
   "SAINT GALMIER": {
    "pays": "FRA",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 7,
-   "gagnant": 3,
-   "place": 4,
-   "dans3": 4
+   "courses": 14,
+   "gagnant": 5,
+   "place": 9,
+   "dans3": 9
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -576,6 +576,13 @@
    "gagnant": 0,
    "place": 2,
    "dans3": 0
+  },
+  "KARLSHORST": {
+   "pays": "DEU",
+   "courses": 8,
+   "gagnant": 4,
+   "place": 6,
+   "dans3": 6
   }
  },
  "jours": [
@@ -734,6 +741,12 @@
    "courses": 75,
    "gagnant": 14,
    "place": 33
+  },
+  {
+   "date": "2026-12-07",
+   "courses": 25,
+   "gagnant": 11,
+   "place": 18
   }
  ]
 }
