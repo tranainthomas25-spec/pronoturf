@@ -1,40 +1,40 @@
 {
  "total": {
-  "courses": 1597,
-  "gagnant": 308,
-  "place": 746,
-  "dans3": 703
+  "courses": 1620,
+  "gagnant": 313,
+  "place": 755,
+  "dans3": 711
  },
  "disciplines": {
   "Plat": {
-   "courses": 652,
-   "gagnant": 115,
-   "place": 302
+   "courses": 661,
+   "gagnant": 117,
+   "place": 306
   },
   "Steeple-chase": {
-   "courses": 69,
-   "gagnant": 20,
-   "place": 42
+   "courses": 72,
+   "gagnant": 21,
+   "place": 43
   },
   "Haies": {
-   "courses": 102,
-   "gagnant": 21,
-   "place": 48
+   "courses": 106,
+   "gagnant": 22,
+   "place": 50
   },
   "Cross": {
-   "courses": 10,
+   "courses": 11,
    "gagnant": 4,
    "place": 6
   },
   "Trot attelé": {
-   "courses": 665,
-   "gagnant": 129,
-   "place": 303
+   "courses": 668,
+   "gagnant": 130,
+   "place": 304
   },
   "Trot monté": {
-   "courses": 99,
+   "courses": 102,
    "gagnant": 19,
-   "place": 45
+   "place": 46
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 182,
-   "gagnant": 35,
-   "place": 88,
-   "dans3": 68
+   "courses": 188,
+   "gagnant": 36,
+   "place": 90,
+   "dans3": 69
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -138,10 +138,10 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 56,
-   "gagnant": 7,
-   "place": 24,
-   "dans3": 19
+   "courses": 64,
+   "gagnant": 9,
+   "place": 27,
+   "dans3": 21
   },
   "AMIENS": {
    "pays": "FRA",
@@ -215,9 +215,9 @@
   },
   "PORNICHET": {
    "pays": "FRA",
-   "courses": 25,
+   "courses": 26,
    "gagnant": 1,
-   "place": 14,
+   "place": 15,
    "dans3": 12
   },
   "CHILE": {
@@ -390,10 +390,10 @@
   },
   "FONTAINEBLEAU": {
    "pays": "FRA",
-   "courses": 23,
-   "gagnant": 6,
-   "place": 11,
-   "dans3": 11
+   "courses": 31,
+   "gagnant": 8,
+   "place": 14,
+   "dans3": 16
   },
   "LE BOUSCAT": {
    "pays": "FRA",
@@ -747,6 +747,12 @@
    "courses": 58,
    "gagnant": 19,
    "place": 36
+  },
+  {
+   "date": "2026-12-08",
+   "courses": 23,
+   "gagnant": 5,
+   "place": 9
   }
  ]
 }
