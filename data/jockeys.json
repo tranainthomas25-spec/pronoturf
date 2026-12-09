@@ -2,24 +2,31 @@
  "galop": [
   {
    "nom": "PURTON Z.",
-   "n": 424,
-   "g": 20.0,
-   "p": 51.7,
-   "i": 216
+   "n": 434,
+   "g": 20.3,
+   "p": 51.6,
+   "i": 218
   },
   {
    "nom": "ALEJANDRO HERRERA OLIVARES JOAQUIN",
-   "n": 194,
-   "g": 27.8,
-   "p": 51.5,
-   "i": 207
+   "n": 201,
+   "g": 26.9,
+   "p": 49.8,
+   "i": 202
   },
   {
    "nom": "C.LEFEBVRE",
-   "n": 271,
-   "g": 24.4,
-   "p": 47.6,
-   "i": 184
+   "n": 276,
+   "g": 24.3,
+   "p": 47.1,
+   "i": 182
+  },
+  {
+   "nom": "O ISAIAS MAUREIRA SALINAS ALEJANDR",
+   "n": 80,
+   "g": 25.0,
+   "p": 53.8,
+   "i": 182
   },
   {
    "nom": "F.GUY",
@@ -30,38 +37,38 @@
   },
   {
    "nom": "M.BARZALONA",
-   "n": 392,
+   "n": 393,
    "g": 17.6,
-   "p": 46.9,
+   "p": 47.1,
    "i": 180
   },
   {
-   "nom": "O ISAIAS MAUREIRA SALINAS ALEJANDR",
-   "n": 79,
-   "g": 24.1,
-   "p": 53.2,
-   "i": 178
-  },
-  {
    "nom": "N MEDINA MEDINA JAIME FABIA",
-   "n": 86,
-   "g": 22.1,
-   "p": 48.8,
-   "i": 168
+   "n": 88,
+   "g": 23.9,
+   "p": 50.0,
+   "i": 176
   },
   {
    "nom": "WILLIAM PEREYRA",
-   "n": 44,
-   "g": 31.8,
-   "p": 52.3,
-   "i": 165
+   "n": 47,
+   "g": 31.9,
+   "p": 53.2,
+   "i": 169
+  },
+  {
+   "nom": "RO ULLOA PEREZ OSCAR ALEJAND",
+   "n": 42,
+   "g": 21.4,
+   "p": 66.7,
+   "i": 164
   },
   {
    "nom": "MOREIRA J.",
-   "n": 113,
-   "g": 18.6,
-   "p": 38.9,
-   "i": 163
+   "n": 117,
+   "g": 18.8,
+   "p": 38.5,
+   "i": 164
   },
   {
    "nom": "JOAQUIN ALEJANDRO HERRERA OLIVAR",
@@ -71,20 +78,6 @@
    "i": 158
   },
   {
-   "nom": "RO ULLOA PEREZ OSCAR ALEJAND",
-   "n": 41,
-   "g": 19.5,
-   "p": 65.9,
-   "i": 158
-  },
-  {
-   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
-   "n": 140,
-   "g": 16.4,
-   "p": 43.6,
-   "i": 155
-  },
-  {
    "nom": "C.SOUMILLON",
    "n": 278,
    "g": 14.4,
@@ -92,18 +85,25 @@
    "i": 155
   },
   {
-   "nom": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
-   "n": 79,
-   "g": 17.7,
-   "p": 46.8,
+   "nom": "A.ORANI",
+   "n": 546,
+   "g": 16.8,
+   "p": 41.0,
    "i": 153
   },
   {
-   "nom": "A.ORANI",
-   "n": 553,
-   "g": 16.6,
-   "p": 40.9,
-   "i": 152
+   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
+   "n": 136,
+   "g": 15.4,
+   "p": 43.4,
+   "i": 151
+  },
+  {
+   "nom": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
+   "n": 80,
+   "g": 17.5,
+   "p": 46.2,
+   "i": 151
   },
   {
    "nom": "O VEGA CHAMORRO ANGEL IRENK",
@@ -120,6 +120,13 @@
    "i": 150
   },
   {
+   "nom": "J.REVELEY",
+   "n": 217,
+   "g": 16.1,
+   "p": 41.0,
+   "i": 148
+  },
+  {
    "nom": "G.TROLLEY DE PREVAUX",
    "n": 155,
    "g": 14.8,
@@ -127,10 +134,10 @@
    "i": 148
   },
   {
-   "nom": "J.REVELEY",
-   "n": 217,
-   "g": 15.7,
-   "p": 41.0,
+   "nom": "L.ZULIANI",
+   "n": 179,
+   "g": 17.3,
+   "p": 41.3,
    "i": 147
   },
   {
@@ -148,13 +155,6 @@
    "i": 145
   },
   {
-   "nom": "L.BRECHET",
-   "n": 274,
-   "g": 17.2,
-   "p": 33.2,
-   "i": 144
-  },
-  {
    "nom": "TISON SOPHIE",
    "n": 40,
    "g": 20.0,
@@ -163,9 +163,16 @@
   },
   {
    "nom": "M.GUYON",
-   "n": 601,
+   "n": 602,
    "g": 12.0,
-   "p": 36.1,
+   "p": 36.0,
+   "i": 143
+  },
+  {
+   "nom": "L.BRECHET",
+   "n": 276,
+   "g": 17.0,
+   "p": 33.0,
    "i": 143
   },
   {
@@ -187,6 +194,13 @@
    "n": 91,
    "g": 20.9,
    "p": 40.7,
+   "i": 140
+  },
+  {
+   "nom": "OISIN MURPHY",
+   "n": 41,
+   "g": 17.1,
+   "p": 53.7,
    "i": 140
   },
   {
@@ -218,13 +232,6 @@
    "i": 138
   },
   {
-   "nom": "D ANDRES RODRIGUEZ SEPULVEDA GERAR",
-   "n": 155,
-   "g": 15.5,
-   "p": 34.8,
-   "i": 138
-  },
-  {
    "nom": "FRANCISCO JESUS LAVIGNA",
    "n": 50,
    "g": 20.0,
@@ -232,10 +239,10 @@
    "i": 137
   },
   {
-   "nom": "L.ZULIANI",
-   "n": 175,
-   "g": 15.4,
-   "p": 39.4,
+   "nom": "F.GILES",
+   "n": 187,
+   "g": 15.5,
+   "p": 38.5,
    "i": 137
   },
   {
@@ -253,11 +260,11 @@
    "i": 136
   },
   {
-   "nom": "F.GILES",
-   "n": 185,
-   "g": 15.1,
-   "p": 38.4,
-   "i": 136
+   "nom": "D ANDRES RODRIGUEZ SEPULVEDA GERAR",
+   "n": 161,
+   "g": 14.9,
+   "p": 34.8,
+   "i": 135
   },
   {
    "nom": "K.DUBOURG",
@@ -288,6 +295,13 @@
    "i": 134
   },
   {
+   "nom": "H.BESNIER",
+   "n": 401,
+   "g": 13.2,
+   "p": 40.1,
+   "i": 132
+  },
+  {
    "nom": "JB.EYQUEM",
    "n": 76,
    "g": 14.5,
@@ -295,38 +309,38 @@
    "i": 131
   },
   {
-   "nom": "H.BESNIER",
-   "n": 406,
-   "g": 13.1,
-   "p": 39.9,
+   "nom": "GERALD ANDRES RODRIGUEZ SEPULVED",
+   "n": 78,
+   "g": 14.1,
+   "p": 41.0,
    "i": 131
   },
   {
    "nom": "J.PHELIPPE",
-   "n": 183,
+   "n": 182,
    "g": 13.7,
-   "p": 35.0,
+   "p": 35.2,
    "i": 130
   },
   {
-   "nom": "A.ZULIANI",
-   "n": 317,
-   "g": 15.1,
-   "p": 36.0,
+   "nom": "KEVIN BANEGAS",
+   "n": 65,
+   "g": 18.5,
+   "p": 41.5,
+   "i": 130
+  },
+  {
+   "nom": "ATZENI A.",
+   "n": 376,
+   "g": 11.4,
+   "p": 30.1,
    "i": 129
   },
   {
    "nom": "BOWMAN H.",
-   "n": 306,
-   "g": 11.1,
-   "p": 31.7,
-   "i": 128
-  },
-  {
-   "nom": "ATZENI A.",
-   "n": 371,
-   "g": 11.3,
-   "p": 30.2,
+   "n": 313,
+   "g": 11.2,
+   "p": 31.3,
    "i": 128
   },
   {
@@ -334,20 +348,6 @@
    "n": 86,
    "g": 15.1,
    "p": 39.5,
-   "i": 128
-  },
-  {
-   "nom": "GERALD ANDRES RODRIGUEZ SEPULVED",
-   "n": 76,
-   "g": 13.2,
-   "p": 40.8,
-   "i": 128
-  },
-  {
-   "nom": "TORRES ARAYA JUAN PABLO",
-   "n": 50,
-   "g": 18.0,
-   "p": 42.0,
    "i": 128
   }
  ],
@@ -683,9 +683,9 @@
   },
   {
    "nom": "A. LAMY",
-   "n": 95,
-   "g": 11.6,
-   "p": 23.2,
+   "n": 94,
+   "g": 11.7,
+   "p": 23.4,
    "i": 114
   },
   {
@@ -703,5 +703,5 @@
    "i": 110
   }
  ],
- "maj": "2026-12-08"
+ "maj": "2026-12-09"
 }

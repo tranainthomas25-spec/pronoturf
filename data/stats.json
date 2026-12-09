@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1620,
-  "gagnant": 313,
-  "place": 755,
-  "dans3": 711
+  "courses": 1636,
+  "gagnant": 316,
+  "place": 762,
+  "dans3": 716
  },
  "disciplines": {
   "Plat": {
-   "courses": 661,
-   "gagnant": 117,
-   "place": 306
+   "courses": 668,
+   "gagnant": 119,
+   "place": 310
   },
   "Steeple-chase": {
    "courses": 72,
@@ -27,12 +27,12 @@
    "place": 6
   },
   "Trot attelé": {
-   "courses": 668,
-   "gagnant": 130,
-   "place": 304
+   "courses": 676,
+   "gagnant": 131,
+   "place": 307
   },
   "Trot monté": {
-   "courses": 102,
+   "courses": 103,
    "gagnant": 19,
    "place": 46
   }
@@ -124,9 +124,9 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 188,
+   "courses": 190,
    "gagnant": 36,
-   "place": 90,
+   "place": 91,
    "dans3": 69
   },
   "AVENCHES": {
@@ -215,10 +215,10 @@
   },
   "PORNICHET": {
    "pays": "FRA",
-   "courses": 26,
-   "gagnant": 1,
-   "place": 15,
-   "dans3": 12
+   "courses": 33,
+   "gagnant": 3,
+   "place": 19,
+   "dans3": 15
   },
   "CHILE": {
    "pays": "CHL",
@@ -313,10 +313,10 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 45,
-   "gagnant": 14,
-   "place": 29,
-   "dans3": 27
+   "courses": 52,
+   "gagnant": 15,
+   "place": 31,
+   "dans3": 29
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
@@ -750,9 +750,9 @@
   },
   {
    "date": "2026-12-08",
-   "courses": 23,
-   "gagnant": 5,
-   "place": 9
+   "courses": 39,
+   "gagnant": 8,
+   "place": 16
   }
  ]
 }
