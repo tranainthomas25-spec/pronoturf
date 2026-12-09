@@ -1,40 +1,40 @@
 {
  "total": {
-  "courses": 1636,
-  "gagnant": 316,
-  "place": 762,
-  "dans3": 716
+  "courses": 1670,
+  "gagnant": 324,
+  "place": 778,
+  "dans3": 732
  },
  "disciplines": {
   "Plat": {
-   "courses": 668,
-   "gagnant": 119,
-   "place": 310
+   "courses": 680,
+   "gagnant": 122,
+   "place": 317
   },
   "Steeple-chase": {
-   "courses": 72,
-   "gagnant": 21,
-   "place": 43
+   "courses": 74,
+   "gagnant": 22,
+   "place": 45
   },
   "Haies": {
-   "courses": 106,
-   "gagnant": 22,
-   "place": 50
+   "courses": 111,
+   "gagnant": 23,
+   "place": 52
   },
   "Cross": {
-   "courses": 11,
+   "courses": 12,
    "gagnant": 4,
    "place": 6
   },
   "Trot attelé": {
-   "courses": 676,
-   "gagnant": 131,
-   "place": 307
+   "courses": 687,
+   "gagnant": 133,
+   "place": 311
   },
   "Trot monté": {
-   "courses": 103,
-   "gagnant": 19,
-   "place": 46
+   "courses": 106,
+   "gagnant": 20,
+   "place": 47
   }
  },
  "hippodromes": {
@@ -61,10 +61,10 @@
   },
   "LYON LA SOIE": {
    "pays": "FRA",
-   "courses": 29,
+   "courses": 33,
    "gagnant": 5,
-   "place": 12,
-   "dans3": 15
+   "place": 13,
+   "dans3": 16
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
@@ -82,17 +82,17 @@
   },
   "HAPPY VALLEY": {
    "pays": "HKG",
-   "courses": 36,
-   "gagnant": 9,
-   "place": 20,
-   "dans3": 16
+   "courses": 45,
+   "gagnant": 11,
+   "place": 24,
+   "dans3": 22
   },
   "SOLVALLA": {
    "pays": "SWE",
-   "courses": 40,
-   "gagnant": 10,
-   "place": 21,
-   "dans3": 22
+   "courses": 42,
+   "gagnant": 11,
+   "place": 22,
+   "dans3": 23
   },
   "SAN ISIDRO": {
    "pays": "ARG",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 190,
-   "gagnant": 36,
-   "place": 91,
-   "dans3": 69
+   "courses": 198,
+   "gagnant": 38,
+   "place": 94,
+   "dans3": 72
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -369,17 +369,17 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 24,
-   "gagnant": 3,
-   "place": 11,
-   "dans3": 10
+   "courses": 32,
+   "gagnant": 5,
+   "place": 15,
+   "dans3": 14
   },
   "KEMPTON PARK": {
    "pays": "GBR",
-   "courses": 9,
-   "gagnant": 2,
-   "place": 4,
-   "dans3": 6
+   "courses": 12,
+   "gagnant": 3,
+   "place": 7,
+   "dans3": 7
   },
   "VALPARAISO": {
    "pays": "CHL",
@@ -751,6 +751,12 @@
   {
    "date": "2026-12-08",
    "courses": 39,
+   "gagnant": 8,
+   "place": 16
+  },
+  {
+   "date": "2026-12-09",
+   "courses": 34,
    "gagnant": 8,
    "place": 16
   }
