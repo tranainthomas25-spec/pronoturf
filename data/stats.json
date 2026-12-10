@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1697,
-  "gagnant": 334,
-  "place": 799,
-  "dans3": 749
+  "courses": 1701,
+  "gagnant": 338,
+  "place": 803,
+  "dans3": 753
  },
  "disciplines": {
   "Plat": {
-   "courses": 695,
-   "gagnant": 127,
-   "place": 329
+   "courses": 696,
+   "gagnant": 128,
+   "place": 330
   },
   "Steeple-chase": {
    "courses": 74,
@@ -17,9 +17,9 @@
    "place": 45
   },
   "Haies": {
-   "courses": 111,
-   "gagnant": 23,
-   "place": 52
+   "courses": 114,
+   "gagnant": 26,
+   "place": 55
   },
   "Cross": {
    "courses": 12,
@@ -138,10 +138,10 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 64,
-   "gagnant": 9,
-   "place": 27,
-   "dans3": 21
+   "courses": 65,
+   "gagnant": 10,
+   "place": 28,
+   "dans3": 22
   },
   "AMIENS": {
    "pays": "FRA",
@@ -583,6 +583,13 @@
    "gagnant": 4,
    "place": 6,
    "dans3": 6
+  },
+  "MOULINS": {
+   "pays": "FRA",
+   "courses": 3,
+   "gagnant": 3,
+   "place": 3,
+   "dans3": 3
   }
  },
  "jours": [
@@ -759,6 +766,12 @@
    "courses": 61,
    "gagnant": 18,
    "place": 37
+  },
+  {
+   "date": "2026-12-10",
+   "courses": 4,
+   "gagnant": 4,
+   "place": 4
   }
  ]
 }
