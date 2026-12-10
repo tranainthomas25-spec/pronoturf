@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1670,
-  "gagnant": 324,
-  "place": 778,
-  "dans3": 732
+  "courses": 1697,
+  "gagnant": 334,
+  "place": 799,
+  "dans3": 749
  },
  "disciplines": {
   "Plat": {
-   "courses": 680,
-   "gagnant": 122,
-   "place": 317
+   "courses": 695,
+   "gagnant": 127,
+   "place": 329
   },
   "Steeple-chase": {
    "courses": 74,
@@ -27,12 +27,12 @@
    "place": 6
   },
   "Trot attelé": {
-   "courses": 687,
-   "gagnant": 133,
-   "place": 311
+   "courses": 698,
+   "gagnant": 138,
+   "place": 320
   },
   "Trot monté": {
-   "courses": 106,
+   "courses": 107,
    "gagnant": 20,
    "place": 47
   }
@@ -61,10 +61,10 @@
   },
   "LYON LA SOIE": {
    "pays": "FRA",
-   "courses": 33,
-   "gagnant": 5,
-   "place": 13,
-   "dans3": 16
+   "courses": 37,
+   "gagnant": 6,
+   "place": 15,
+   "dans3": 18
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
@@ -89,17 +89,17 @@
   },
   "SOLVALLA": {
    "pays": "SWE",
-   "courses": 42,
-   "gagnant": 11,
-   "place": 22,
-   "dans3": 23
+   "courses": 50,
+   "gagnant": 15,
+   "place": 29,
+   "dans3": 28
   },
   "SAN ISIDRO": {
    "pays": "ARG",
-   "courses": 40,
-   "gagnant": 13,
-   "place": 25,
-   "dans3": 25
+   "courses": 45,
+   "gagnant": 14,
+   "place": 29,
+   "dans3": 28
   },
   "LA CAPELLE": {
    "pays": "FRA",
@@ -376,17 +376,17 @@
   },
   "KEMPTON PARK": {
    "pays": "GBR",
-   "courses": 12,
-   "gagnant": 3,
-   "place": 7,
-   "dans3": 7
+   "courses": 18,
+   "gagnant": 5,
+   "place": 11,
+   "dans3": 12
   },
   "VALPARAISO": {
    "pays": "CHL",
-   "courses": 31,
-   "gagnant": 5,
-   "place": 8,
-   "dans3": 10
+   "courses": 35,
+   "gagnant": 7,
+   "place": 12,
+   "dans3": 12
   },
   "FONTAINEBLEAU": {
    "pays": "FRA",
@@ -756,9 +756,9 @@
   },
   {
    "date": "2026-12-09",
-   "courses": 34,
-   "gagnant": 8,
-   "place": 16
+   "courses": 61,
+   "gagnant": 18,
+   "place": 37
   }
  ]
 }
