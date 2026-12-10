@@ -621,6 +621,84 @@ def classement_jockeys(ref):
     out["maj"] = iso(ref)
     jsave(os.path.join(DATA, "jockeys.json"), out, pretty=True)
 
+# ----------------------------------------------------------------- avis d'avant-course (Equidia + entraineur)
+# Pronostic de la redaction Equidia (page course) : on ne garde que la categorie de chaque numero.
+EQ_W = {"avis": 0.15, "base": 0.10, "belle": 0.04, "outsider": -0.02, "delaisse": -0.08}
+EQ_LABEL = {"avis": "« Notre avis » d'Equidia (son favori)", "base": "Base d'Equidia", "belle": "Belle chance pour Equidia",
+            "outsider": "Outsider pour Equidia", "delaisse": "Délaissé par Equidia"}
+AE_W = {"+": 0.05, "-": -0.06}
+EQ_REFRESH = 3 * 3600   # on retente au plus toutes les 3 h si le prono n'est pas encore publie
+
+
+def http_text(url, timeout=25):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (PronoTurf; usage personnel)", "Accept": "text/html"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read().decode("utf-8", "ignore")
+    except Exception:
+        return None
+
+
+def parse_equidia(page):
+    """Page course Equidia -> {"cat": {num: categorie}, "avis": num}, ou None si pas de prono."""
+    if not page or "Bases" not in page:
+        return None
+    import html as _html
+    t = re.sub(r"<!--.*?-->", " ", page, flags=re.S)
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", t, flags=re.S)
+    t = _html.unescape(re.sub(r"<[^>]+>", " ", t))
+    t = re.sub(r"\s+", " ", t)
+    cat = {}
+    for label, key in (("Bases", "base"), ("Belles chances", "belle"), ("Outsiders", "outsider"), ("D[ée]laiss[ée]s", "delaisse")):
+        m = re.search(label + r"\s*:\s*((?:\d+\s*(?:-\s*)?)*)", t)
+        if m:
+            for x in re.findall(r"\d+", m.group(1)):
+                cat.setdefault(int(x), key)
+    out = {"cat": cat, "avis": None, "avis_nom": None}
+    m = re.search(r"Notre avis\s*:\s*([^()]{2,60}?)\s*\((\d+)\)", t, flags=re.I)
+    if m:
+        out["avis"], out["avis_nom"] = int(m.group(2)), m.group(1).strip()
+    return out if (cat or out["avis"]) else None
+
+
+def fetch_equidia(d, r, n, old):
+    """Prono Equidia d'une course (reutilise celui deja recupere)."""
+    prev = (old or {}).get("eq")
+    if prev and prev.get("cat"):
+        return prev
+    if prev is not None and time.time() - prev.get("t", 0) < EQ_REFRESH:
+        return prev
+    res = parse_equidia(http_text(f"https://www.equidia.fr/courses/{iso(d)}/R{r}/C{n}")) or {}
+    res["t"] = int(time.time())
+    return res
+
+
+def equidia_ok(eq, partants):
+    """Verifie que la numerotation Equidia correspond bien a celle du PMU."""
+    if not eq or not eq.get("cat"):
+        return False
+    nums = {p.get("numPmu"): norm(p.get("nom")) for p in partants}
+    if eq.get("avis") and eq.get("avis_nom"):
+        return nums.get(eq["avis"]) == norm(eq["avis_nom"])
+    return len({int(k) for k in eq["cat"]} - set(nums)) <= 1
+
+
+def avis_factors(p, eq, eq_valid):
+    adj, fs, tags = 0.0, [], {}
+    if eq_valid:
+        num = p.get("numPmu")
+        key = "avis" if eq.get("avis") == num else eq["cat"].get(num, eq["cat"].get(str(num)))
+        if key:
+            adj += EQ_W[key]; tags["eq"] = key
+            fs.append({"k": "Equidia", "v": EQ_LABEL[key], "s": round(EQ_W[key], 3)})
+    ae = str(p.get("avisEntraineur") or "").upper()
+    sign = "+" if ("POS" in ae or "FAVOR" in ae) else "-" if ("NEG" in ae or "DEFAV" in ae) else None
+    if sign:
+        adj += AE_W[sign]; tags["ae"] = sign
+        fs.append({"k": "Entraîneur", "v": "Avis de l'entraîneur favorable" if sign == "+" else "Avis de l'entraîneur défavorable", "s": round(AE_W[sign], 3)})
+    return adj, fs, tags
+
+
 # ----------------------------------------------------------------- traitement d'un jour
 PAYS_EXCLUS = {"USA"}
 
@@ -651,6 +729,7 @@ def process_day(d, model):
             return job, None, None, old
         part = get(f"{BASE}/1/programme/{dkey(d)}/R{r}/C{n}/participants")
         perf = get(f"{BASE}/61/programme/{dkey(d)}/R{r}/C{n}/performances-detaillees/pretty")
+        c["_eq"] = fetch_equidia(d, r, n, old)
         return job, part, perf, old
 
     fetched = pmap(fetch_course, jobs)
@@ -725,6 +804,8 @@ def build_course(reu, c, part, pm, deep, vals, progs, model, arrivee, old, jst=N
     nonpartants = [p.get("numPmu") for p in (part or {}).get("participants", []) if p.get("statut") == "NON_PARTANT"]
     c["_date"] = c.get("_date") or (datetime.fromtimestamp(c["heureDepart"] / 1000, tz=PARIS).date() if c.get("heureDepart") else datetime.now(PARIS).date())
     race_min = min((p.get("handicapDistance") or c.get("distance") or 0) for p in partants) if (trot and partants) else None
+    eq = c.get("_eq") if c.get("_eq") is not None else (old or {}).get("eq")
+    eq_valid = equidia_ok(eq, partants)
     horses = []
     for p in partants:
         name = norm(p.get("nom"))
@@ -750,12 +831,15 @@ def build_course(reu, c, part, pm, deep, vals, progs, model, arrivee, old, jst=N
         adj, jf, jidx = jockey_factor(p.get("driver"), trot, jst or {})
         score += adj
         factors.append(jf)
+        adj2, afs, tags = avis_factors(p, eq or {}, eq_valid)
+        score += adj2
+        factors.extend(afs)
         horses.append({
             "n": p.get("numPmu"), "nom": p.get("nom"), "age": p.get("age"), "sexe": (p.get("sexe") or "")[:1],
             "jockey": p.get("driver"), "entr": p.get("entraineur"), "musique": p.get("musique"),
             "corde": p.get("placeCorde"), "kg": h.get("kg"), "valeur": h.get("valeur"),
             "dist": h["distance"] if trot else None, "oeill": p.get("oeilleres"), "def": p.get("deferre"),
-            "score": round(score, 4), "f": factors, "a": alerts, "ji": jidx,
+            "score": round(score, 4), "f": factors, "a": alerts, "ji": jidx, **tags,
             "casaque": p.get("urlCasaque"),
         })
     k = model.get("k", 5.0)
@@ -771,7 +855,7 @@ def build_course(reu, c, part, pm, deep, vals, progs, model, arrivee, old, jst=N
         "dist": c.get("distance"), "corde": c.get("corde"), "piste": c.get("typePiste"),
         "terrain": pen.get("intitule"), "cat": c.get("categorieParticularite"),
         "prix": c.get("montantPrix"), "partants": len(horses), "np": nonpartants,
-        "statut": c.get("statut"), "arrivee": arrivee, "chevaux": horses,
+        "statut": c.get("statut"), "arrivee": arrivee, "chevaux": horses, "eq": eq,
         # on garde le pronostic d'avant-course une fois figé (pour mesurer la réussite honnêtement)
         "fige": (old or {}).get("fige") or (bool(arrivee) and (old or {}).get("chevaux") and [x["n"] for x in old["chevaux"]][:5]) or None,
     }
