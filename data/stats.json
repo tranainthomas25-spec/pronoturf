@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 1739,
-  "gagnant": 344,
-  "place": 824,
-  "dans3": 771
+  "courses": 1783,
+  "gagnant": 355,
+  "place": 846,
+  "dans3": 797
  },
  "disciplines": {
   "Plat": {
-   "courses": 714,
-   "gagnant": 130,
-   "place": 337
+   "courses": 734,
+   "gagnant": 133,
+   "place": 344
   },
   "Steeple-chase": {
-   "courses": 76,
-   "gagnant": 23,
-   "place": 46
+   "courses": 79,
+   "gagnant": 24,
+   "place": 49
   },
   "Haies": {
-   "courses": 115,
+   "courses": 120,
    "gagnant": 26,
-   "place": 56
+   "place": 58
   },
   "Cross": {
    "courses": 13,
@@ -27,14 +27,14 @@
    "place": 7
   },
   "Trot attelé": {
-   "courses": 712,
-   "gagnant": 141,
-   "place": 330
+   "courses": 725,
+   "gagnant": 146,
+   "place": 338
   },
   "Trot monté": {
-   "courses": 109,
-   "gagnant": 20,
-   "place": 48
+   "courses": 112,
+   "gagnant": 22,
+   "place": 50
   }
  },
  "hippodromes": {
@@ -341,10 +341,10 @@
   },
   "PALERMO": {
    "pays": "ARG",
-   "courses": 15,
+   "courses": 17,
    "gagnant": 2,
    "place": 8,
-   "dans3": 6
+   "dans3": 7
   },
   "AGEN LA GARENNE": {
    "pays": "FRA",
@@ -355,10 +355,10 @@
   },
   "ANGERS": {
    "pays": "FRA",
-   "courses": 25,
-   "gagnant": 3,
-   "place": 11,
-   "dans3": 8
+   "courses": 33,
+   "gagnant": 7,
+   "place": 17,
+   "dans3": 14
   },
   "MAUQUENCHY": {
    "pays": "FRA",
@@ -411,10 +411,10 @@
   },
   "MEYDAN (E.A.U)": {
    "pays": "ARE",
-   "courses": 15,
-   "gagnant": 2,
-   "place": 8,
-   "dans3": 6
+   "courses": 25,
+   "gagnant": 4,
+   "place": 13,
+   "dans3": 13
   },
   "REIMS": {
    "pays": "FRA",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 48,
-   "gagnant": 8,
-   "place": 23,
-   "dans3": 20
+   "courses": 56,
+   "gagnant": 9,
+   "place": 25,
+   "dans3": 22
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 14,
-   "gagnant": 5,
-   "place": 9,
-   "dans3": 9
+   "courses": 22,
+   "gagnant": 6,
+   "place": 14,
+   "dans3": 12
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -558,10 +558,10 @@
   },
   "CABOURG": {
    "pays": "FRA",
-   "courses": 8,
-   "gagnant": 3,
-   "place": 5,
-   "dans3": 6
+   "courses": 16,
+   "gagnant": 6,
+   "place": 9,
+   "dans3": 13
   },
   "SANDOWN PARK": {
    "pays": "GBR",
@@ -772,6 +772,12 @@
    "courses": 42,
    "gagnant": 10,
    "place": 25
+  },
+  {
+   "date": "2026-12-11",
+   "courses": 44,
+   "gagnant": 11,
+   "place": 22
   }
  ]
 }
