@@ -9,17 +9,10 @@
   },
   {
    "nom": "ALEJANDRO HERRERA OLIVARES JOAQUIN",
-   "n": 198,
-   "g": 27.3,
+   "n": 196,
+   "g": 27.6,
    "p": 50.5,
    "i": 205
-  },
-  {
-   "nom": "C.LEFEBVRE",
-   "n": 277,
-   "g": 24.5,
-   "p": 48.0,
-   "i": 185
   },
   {
    "nom": "F.GUY",
@@ -29,6 +22,20 @@
    "i": 184
   },
   {
+   "nom": "M.BARZALONA",
+   "n": 416,
+   "g": 17.8,
+   "p": 48.3,
+   "i": 184
+  },
+  {
+   "nom": "C.LEFEBVRE",
+   "n": 275,
+   "g": 24.4,
+   "p": 47.6,
+   "i": 183
+  },
+  {
    "nom": "O ISAIAS MAUREIRA SALINAS ALEJANDR",
    "n": 80,
    "g": 25.0,
@@ -36,31 +43,31 @@
    "i": 182
   },
   {
-   "nom": "M.BARZALONA",
-   "n": 406,
-   "g": 17.5,
-   "p": 47.5,
-   "i": 181
-  },
-  {
    "nom": "N MEDINA MEDINA JAIME FABIA",
-   "n": 88,
-   "g": 23.9,
-   "p": 50.0,
-   "i": 176
+   "n": 87,
+   "g": 24.1,
+   "p": 50.6,
+   "i": 177
   },
   {
    "nom": "OISIN MURPHY",
-   "n": 63,
-   "g": 25.4,
-   "p": 55.6,
-   "i": 173
+   "n": 64,
+   "g": 25.0,
+   "p": 54.7,
+   "i": 172
   },
   {
    "nom": "WILLIAM PEREYRA",
-   "n": 58,
+   "n": 76,
    "g": 27.6,
-   "p": 50.0,
+   "p": 48.7,
+   "i": 165
+  },
+  {
+   "nom": "KEVIN BANEGAS",
+   "n": 116,
+   "g": 25.0,
+   "p": 49.1,
    "i": 163
   },
   {
@@ -78,6 +85,13 @@
    "i": 161
   },
   {
+   "nom": "C.SOUMILLON",
+   "n": 296,
+   "g": 14.9,
+   "p": 43.9,
+   "i": 158
+  },
+  {
    "nom": "JOAQUIN ALEJANDRO HERRERA OLIVAR",
    "n": 85,
    "g": 20.0,
@@ -92,18 +106,18 @@
    "i": 156
   },
   {
-   "nom": "C.SOUMILLON",
-   "n": 292,
-   "g": 14.4,
-   "p": 43.8,
-   "i": 155
+   "nom": "A.ORANI",
+   "n": 555,
+   "g": 16.9,
+   "p": 40.7,
+   "i": 153
   },
   {
-   "nom": "A.ORANI",
-   "n": 553,
-   "g": 17.0,
-   "p": 40.9,
-   "i": 153
+   "nom": "J.REVELEY",
+   "n": 219,
+   "g": 16.9,
+   "p": 41.1,
+   "i": 151
   },
   {
    "nom": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
@@ -120,32 +134,11 @@
    "i": 151
   },
   {
-   "nom": "J.REVELEY",
-   "n": 221,
-   "g": 16.7,
-   "p": 41.2,
-   "i": 150
-  },
-  {
-   "nom": "KEVIN BANEGAS",
-   "n": 99,
-   "g": 22.2,
-   "p": 45.5,
-   "i": 150
-  },
-  {
    "nom": "PC.BOUDOT",
    "n": 251,
    "g": 15.9,
    "p": 35.9,
    "i": 149
-  },
-  {
-   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
-   "n": 133,
-   "g": 15.0,
-   "p": 42.9,
-   "i": 148
   },
   {
    "nom": "RICHARD MULLEN",
@@ -169,6 +162,13 @@
    "i": 146
   },
   {
+   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
+   "n": 132,
+   "g": 14.4,
+   "p": 42.4,
+   "i": 145
+  },
+  {
    "nom": "SEBASTIAN EDUARDO GONZALEZ",
    "n": 46,
    "g": 19.6,
@@ -183,6 +183,13 @@
    "i": 145
   },
   {
+   "nom": "JOSE LUIZ DA SILVA",
+   "n": 58,
+   "g": 20.7,
+   "p": 43.1,
+   "i": 144
+  },
+  {
    "nom": "R. Sousa Ferreira",
    "n": 49,
    "g": 18.4,
@@ -190,11 +197,18 @@
    "i": 144
   },
   {
+   "nom": "M.GUYON",
+   "n": 644,
+   "g": 12.0,
+   "p": 36.6,
+   "i": 143
+  },
+  {
    "nom": "G.TROLLEY DE PREVAUX",
    "n": 165,
    "g": 13.9,
-   "p": 37.0,
-   "i": 142
+   "p": 37.6,
+   "i": 143
   },
   {
    "nom": "V.JANACEK",
@@ -211,11 +225,25 @@
    "i": 142
   },
   {
-   "nom": "M.GUYON",
-   "n": 631,
-   "g": 11.6,
-   "p": 35.8,
-   "i": 140
+   "nom": "GONZALO DAMIAN BORDA",
+   "n": 81,
+   "g": 22.2,
+   "p": 46.9,
+   "i": 142
+  },
+  {
+   "nom": "L.PLOMMEE",
+   "n": 196,
+   "g": 14.3,
+   "p": 30.6,
+   "i": 141
+  },
+  {
+   "nom": "JUAN CRUZ VILLAGRA",
+   "n": 63,
+   "g": 25.4,
+   "p": 41.3,
+   "i": 141
   },
   {
    "nom": "T.SPORLI",
@@ -225,18 +253,11 @@
    "i": 140
   },
   {
-   "nom": "JOSE LUIZ DA SILVA",
-   "n": 56,
-   "g": 19.6,
-   "p": 42.9,
+   "nom": "BRIAN RODRIGO ENRIQUE",
+   "n": 114,
+   "g": 18.4,
+   "p": 47.4,
    "i": 140
-  },
-  {
-   "nom": "L.PLOMMEE",
-   "n": 195,
-   "g": 13.8,
-   "p": 30.3,
-   "i": 139
   },
   {
    "nom": "PABLO RODRIGUEZ",
@@ -246,6 +267,13 @@
    "i": 139
   },
   {
+   "nom": "MARTIN JAVIER VALLE",
+   "n": 73,
+   "g": 19.2,
+   "p": 46.6,
+   "i": 138
+  },
+  {
    "nom": "MAXIME BEHOCARAY",
    "n": 45,
    "g": 22.2,
@@ -253,11 +281,11 @@
    "i": 137
   },
   {
-   "nom": "C. Demuro",
-   "n": 946,
-   "g": 11.9,
-   "p": 35.6,
-   "i": 136
+   "nom": "FRANCISCO JESUS LAVIGNA",
+   "n": 69,
+   "g": 20.3,
+   "p": 39.1,
+   "i": 137
   },
   {
    "nom": "BRAHAM PEREDA GUTIERREZ GERSON A",
@@ -274,20 +302,6 @@
    "i": 136
   },
   {
-   "nom": "FRANCISCO JESUS LAVIGNA",
-   "n": 63,
-   "g": 20.6,
-   "p": 38.1,
-   "i": 136
-  },
-  {
-   "nom": "RODRIGO DANIEL BASCUNAN",
-   "n": 58,
-   "g": 19.0,
-   "p": 44.8,
-   "i": 136
-  },
-  {
    "nom": "JB.EYQUEM",
    "n": 78,
    "g": 15.4,
@@ -295,24 +309,24 @@
    "i": 135
   },
   {
+   "nom": "C. Demuro",
+   "n": 951,
+   "g": 11.9,
+   "p": 35.6,
+   "i": 135
+  },
+  {
    "nom": "H.BESNIER",
-   "n": 406,
+   "n": 407,
    "g": 13.8,
-   "p": 40.6,
+   "p": 40.8,
    "i": 135
   },
   {
    "nom": "D ANDRES RODRIGUEZ SEPULVEDA GERAR",
-   "n": 161,
-   "g": 14.9,
-   "p": 34.8,
-   "i": 135
-  },
-  {
-   "nom": "JAMES DOYLE",
-   "n": 44,
-   "g": 18.2,
-   "p": 36.4,
+   "n": 160,
+   "g": 15.0,
+   "p": 35.0,
    "i": 135
   },
   {
@@ -334,20 +348,6 @@
    "n": 104,
    "g": 16.3,
    "p": 45.2,
-   "i": 133
-  },
-  {
-   "nom": "SILVESTRE DE SOUSA",
-   "n": 63,
-   "g": 15.9,
-   "p": 33.3,
-   "i": 133
-  },
-  {
-   "nom": "J.HONDIER",
-   "n": 44,
-   "g": 15.9,
-   "p": 43.2,
    "i": 133
   }
  ],
@@ -424,10 +424,10 @@
   },
   {
    "nom": "M. GRASSET",
-   "n": 106,
-   "g": 17.9,
-   "p": 45.3,
-   "i": 181
+   "n": 105,
+   "g": 18.1,
+   "p": 45.7,
+   "i": 182
   },
   {
    "nom": "A. BARRIER",
@@ -703,5 +703,5 @@
    "i": 120
   }
  ],
- "maj": "2026-12-11"
+ "maj": "2026-12-12"
 }

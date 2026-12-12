@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 1783,
-  "gagnant": 355,
-  "place": 846,
-  "dans3": 797
+  "courses": 1788,
+  "gagnant": 357,
+  "place": 849,
+  "dans3": 801
  },
  "disciplines": {
   "Plat": {
@@ -27,12 +27,12 @@
    "place": 7
   },
   "Trot attelé": {
-   "courses": 725,
-   "gagnant": 146,
-   "place": 338
+   "courses": 729,
+   "gagnant": 148,
+   "place": 341
   },
   "Trot monté": {
-   "courses": 112,
+   "courses": 113,
    "gagnant": 22,
    "place": 50
   }
@@ -173,10 +173,10 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 33,
-   "gagnant": 8,
-   "place": 16,
-   "dans3": 17
+   "courses": 35,
+   "gagnant": 9,
+   "place": 17,
+   "dans3": 19
   },
   "SAINT-CLOUD": {
    "pays": "FRA",
@@ -187,10 +187,10 @@
   },
   "WOLVEGA": {
    "pays": "NLD",
-   "courses": 35,
-   "gagnant": 10,
-   "place": 15,
-   "dans3": 20
+   "courses": 38,
+   "gagnant": 11,
+   "place": 17,
+   "dans3": 22
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
@@ -778,6 +778,12 @@
    "courses": 44,
    "gagnant": 11,
    "place": 22
+  },
+  {
+   "date": "2026-12-12",
+   "courses": 5,
+   "gagnant": 2,
+   "place": 3
   }
  ]
 }
