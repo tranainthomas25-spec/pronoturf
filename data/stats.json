@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 1788,
-  "gagnant": 357,
-  "place": 849,
-  "dans3": 801
+  "courses": 1839,
+  "gagnant": 369,
+  "place": 876,
+  "dans3": 831
  },
  "disciplines": {
   "Plat": {
-   "courses": 734,
-   "gagnant": 133,
-   "place": 344
+   "courses": 749,
+   "gagnant": 135,
+   "place": 349
   },
   "Steeple-chase": {
-   "courses": 79,
+   "courses": 83,
    "gagnant": 24,
-   "place": 49
+   "place": 51
   },
   "Haies": {
-   "courses": 120,
-   "gagnant": 26,
-   "place": 58
+   "courses": 123,
+   "gagnant": 27,
+   "place": 60
   },
   "Cross": {
    "courses": 13,
@@ -27,14 +27,14 @@
    "place": 7
   },
   "Trot attelé": {
-   "courses": 729,
-   "gagnant": 148,
-   "place": 341
+   "courses": 756,
+   "gagnant": 157,
+   "place": 358
   },
   "Trot monté": {
-   "courses": 113,
+   "courses": 115,
    "gagnant": 22,
-   "place": 50
+   "place": 51
   }
  },
  "hippodromes": {
@@ -96,10 +96,10 @@
   },
   "SAN ISIDRO": {
    "pays": "ARG",
-   "courses": 45,
-   "gagnant": 14,
-   "place": 29,
-   "dans3": 28
+   "courses": 52,
+   "gagnant": 15,
+   "place": 32,
+   "dans3": 32
   },
   "LA CAPELLE": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 206,
-   "gagnant": 39,
-   "place": 100,
-   "dans3": 75
+   "courses": 215,
+   "gagnant": 40,
+   "place": 105,
+   "dans3": 81
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -173,10 +173,10 @@
   },
   "LYON-PARILLY": {
    "pays": "FRA",
-   "courses": 35,
-   "gagnant": 9,
-   "place": 17,
-   "dans3": 19
+   "courses": 41,
+   "gagnant": 10,
+   "place": 20,
+   "dans3": 23
   },
   "SAINT-CLOUD": {
    "pays": "FRA",
@@ -187,10 +187,10 @@
   },
   "WOLVEGA": {
    "pays": "NLD",
-   "courses": 38,
-   "gagnant": 11,
-   "place": 17,
-   "dans3": 22
+   "courses": 44,
+   "gagnant": 16,
+   "place": 22,
+   "dans3": 28
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
@@ -243,10 +243,10 @@
   },
   "CHELTENHAM": {
    "pays": "GBR",
-   "courses": 13,
-   "gagnant": 0,
-   "place": 4,
-   "dans3": 6
+   "courses": 20,
+   "gagnant": 1,
+   "place": 8,
+   "dans3": 11
   },
   "ESKILSTUNA": {
    "pays": "SWE",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 56,
-   "gagnant": 9,
-   "place": 25,
-   "dans3": 22
+   "courses": 64,
+   "gagnant": 10,
+   "place": 27,
+   "dans3": 24
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 22,
-   "gagnant": 6,
-   "place": 14,
-   "dans3": 12
+   "courses": 30,
+   "gagnant": 8,
+   "place": 19,
+   "dans3": 15
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -781,9 +781,9 @@
   },
   {
    "date": "2026-12-12",
-   "courses": 5,
-   "gagnant": 2,
-   "place": 3
+   "courses": 56,
+   "gagnant": 14,
+   "place": 30
   }
  ]
 }
