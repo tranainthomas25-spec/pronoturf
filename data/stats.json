@@ -1,40 +1,40 @@
 {
  "total": {
-  "courses": 1839,
-  "gagnant": 369,
-  "place": 876,
-  "dans3": 831
+  "courses": 1916,
+  "gagnant": 386,
+  "place": 916,
+  "dans3": 868
  },
  "disciplines": {
   "Plat": {
-   "courses": 749,
-   "gagnant": 135,
-   "place": 349
+   "courses": 775,
+   "gagnant": 142,
+   "place": 359
   },
   "Steeple-chase": {
-   "courses": 83,
-   "gagnant": 24,
-   "place": 51
+   "courses": 87,
+   "gagnant": 25,
+   "place": 54
   },
   "Haies": {
-   "courses": 123,
-   "gagnant": 27,
-   "place": 60
+   "courses": 126,
+   "gagnant": 28,
+   "place": 63
   },
   "Cross": {
-   "courses": 13,
+   "courses": 14,
    "gagnant": 4,
-   "place": 7
+   "place": 8
   },
   "Trot attelé": {
-   "courses": 756,
-   "gagnant": 157,
-   "place": 358
+   "courses": 794,
+   "gagnant": 164,
+   "place": 379
   },
   "Trot monté": {
-   "courses": 115,
-   "gagnant": 22,
-   "place": 51
+   "courses": 120,
+   "gagnant": 23,
+   "place": 53
   }
  },
  "hippodromes": {
@@ -61,10 +61,10 @@
   },
   "LYON LA SOIE": {
    "pays": "FRA",
-   "courses": 37,
-   "gagnant": 6,
-   "place": 15,
-   "dans3": 18
+   "courses": 44,
+   "gagnant": 11,
+   "place": 21,
+   "dans3": 23
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 215,
-   "gagnant": 40,
-   "place": 105,
-   "dans3": 81
+   "courses": 224,
+   "gagnant": 44,
+   "place": 111,
+   "dans3": 88
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -194,10 +194,10 @@
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
-   "courses": 20,
-   "gagnant": 3,
-   "place": 10,
-   "dans3": 8
+   "courses": 27,
+   "gagnant": 4,
+   "place": 12,
+   "dans3": 11
   },
   "BORELY": {
    "pays": "FRA",
@@ -285,7 +285,7 @@
   },
   "MARONAS": {
    "pays": "URY",
-   "courses": 14,
+   "courses": 16,
    "gagnant": 2,
    "place": 7,
    "dans3": 6
@@ -299,10 +299,10 @@
   },
   "CHERBOURG": {
    "pays": "FRA",
-   "courses": 9,
-   "gagnant": 2,
-   "place": 4,
-   "dans3": 4
+   "courses": 18,
+   "gagnant": 4,
+   "place": 9,
+   "dans3": 9
   },
   "LE MANS": {
    "pays": "FRA",
@@ -362,17 +362,17 @@
   },
   "MAUQUENCHY": {
    "pays": "FRA",
-   "courses": 24,
+   "courses": 32,
    "gagnant": 1,
-   "place": 7,
-   "dans3": 13
+   "place": 10,
+   "dans3": 15
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 32,
-   "gagnant": 5,
-   "place": 15,
-   "dans3": 14
+   "courses": 40,
+   "gagnant": 7,
+   "place": 22,
+   "dans3": 21
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -467,10 +467,10 @@
   },
   "CORDEMAIS": {
    "pays": "FRA",
-   "courses": 8,
-   "gagnant": 1,
-   "place": 2,
-   "dans3": 3
+   "courses": 17,
+   "gagnant": 2,
+   "place": 9,
+   "dans3": 5
   },
   "VIRE": {
    "pays": "FRA",
@@ -516,9 +516,9 @@
   },
   "DORTMUND": {
    "pays": "DEU",
-   "courses": 6,
+   "courses": 12,
    "gagnant": 1,
-   "place": 2,
+   "place": 3,
    "dans3": 3
   },
   "MUNICH-DAGLFING": {
@@ -590,6 +590,20 @@
    "gagnant": 4,
    "place": 7,
    "dans3": 5
+  },
+  "GERALDTON AUSTRALIE": {
+   "pays": "AUS",
+   "courses": 4,
+   "gagnant": 1,
+   "place": 1,
+   "dans3": 2
+  },
+  "ARGENTAN": {
+   "pays": "FRA",
+   "courses": 8,
+   "gagnant": 1,
+   "place": 2,
+   "dans3": 4
   }
  },
  "jours": [
@@ -784,6 +798,12 @@
    "courses": 56,
    "gagnant": 14,
    "place": 30
+  },
+  {
+   "date": "2026-12-13",
+   "courses": 77,
+   "gagnant": 17,
+   "place": 40
   }
  ]
 }
