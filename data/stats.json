@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 1916,
-  "gagnant": 386,
-  "place": 916,
-  "dans3": 868
+  "courses": 1968,
+  "gagnant": 395,
+  "place": 937,
+  "dans3": 893
  },
  "disciplines": {
   "Plat": {
-   "courses": 775,
-   "gagnant": 142,
-   "place": 359
+   "courses": 795,
+   "gagnant": 145,
+   "place": 366
   },
   "Steeple-chase": {
    "courses": 87,
@@ -27,14 +27,14 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 794,
-   "gagnant": 164,
-   "place": 379
+   "courses": 823,
+   "gagnant": 169,
+   "place": 391
   },
   "Trot monté": {
-   "courses": 120,
-   "gagnant": 23,
-   "place": 53
+   "courses": 123,
+   "gagnant": 24,
+   "place": 55
   }
  },
  "hippodromes": {
@@ -138,10 +138,10 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 72,
-   "gagnant": 11,
-   "place": 30,
-   "dans3": 25
+   "courses": 81,
+   "gagnant": 13,
+   "place": 34,
+   "dans3": 31
   },
   "AMIENS": {
    "pays": "FRA",
@@ -306,10 +306,10 @@
   },
   "LE MANS": {
    "pays": "FRA",
-   "courses": 8,
-   "gagnant": 1,
-   "place": 2,
-   "dans3": 5
+   "courses": 16,
+   "gagnant": 3,
+   "place": 5,
+   "dans3": 9
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
@@ -320,31 +320,31 @@
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
-   "courses": 24,
-   "gagnant": 7,
-   "place": 10,
-   "dans3": 14
+   "courses": 32,
+   "gagnant": 9,
+   "place": 15,
+   "dans3": 17
   },
   "NANTES": {
    "pays": "FRA",
-   "courses": 31,
+   "courses": 39,
    "gagnant": 6,
-   "place": 10,
-   "dans3": 14
+   "place": 14,
+   "dans3": 16
   },
   "SANTIAGO": {
    "pays": "CHL",
-   "courses": 13,
+   "courses": 19,
    "gagnant": 3,
-   "place": 8,
-   "dans3": 5
+   "place": 9,
+   "dans3": 9
   },
   "PALERMO": {
    "pays": "ARG",
-   "courses": 17,
-   "gagnant": 2,
-   "place": 8,
-   "dans3": 7
+   "courses": 22,
+   "gagnant": 3,
+   "place": 10,
+   "dans3": 10
   },
   "AGEN LA GARENNE": {
    "pays": "FRA",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 30,
-   "gagnant": 8,
-   "place": 19,
-   "dans3": 15
+   "courses": 38,
+   "gagnant": 10,
+   "place": 21,
+   "dans3": 18
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -804,6 +804,12 @@
    "courses": 77,
    "gagnant": 17,
    "place": 40
+  },
+  {
+   "date": "2026-12-14",
+   "courses": 52,
+   "gagnant": 9,
+   "place": 21
   }
  ]
 }
