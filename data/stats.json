@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2039,
-  "gagnant": 404,
-  "place": 965,
-  "dans3": 923
+  "courses": 2078,
+  "gagnant": 409,
+  "place": 986,
+  "dans3": 943
  },
  "disciplines": {
   "Plat": {
-   "courses": 821,
-   "gagnant": 147,
-   "place": 379
+   "courses": 846,
+   "gagnant": 149,
+   "place": 392
   },
   "Steeple-chase": {
    "courses": 92,
@@ -27,14 +27,14 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 851,
-   "gagnant": 176,
-   "place": 401
+   "courses": 862,
+   "gagnant": 179,
+   "place": 408
   },
   "Trot monté": {
-   "courses": 127,
+   "courses": 130,
    "gagnant": 24,
-   "place": 56
+   "place": 57
   }
  },
  "hippodromes": {
@@ -89,17 +89,17 @@
   },
   "SOLVALLA": {
    "pays": "SWE",
-   "courses": 50,
-   "gagnant": 15,
-   "place": 29,
-   "dans3": 28
+   "courses": 60,
+   "gagnant": 17,
+   "place": 35,
+   "dans3": 32
   },
   "SAN ISIDRO": {
    "pays": "ARG",
-   "courses": 52,
+   "courses": 57,
    "gagnant": 15,
-   "place": 32,
-   "dans3": 32
+   "place": 34,
+   "dans3": 34
   },
   "LA CAPELLE": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 236,
-   "gagnant": 45,
-   "place": 113,
-   "dans3": 92
+   "courses": 240,
+   "gagnant": 46,
+   "place": 115,
+   "dans3": 95
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -215,10 +215,10 @@
   },
   "PORNICHET": {
    "pays": "FRA",
-   "courses": 34,
-   "gagnant": 3,
-   "place": 20,
-   "dans3": 15
+   "courses": 41,
+   "gagnant": 4,
+   "place": 24,
+   "dans3": 18
   },
   "CHILE": {
    "pays": "CHL",
@@ -376,17 +376,17 @@
   },
   "KEMPTON PARK": {
    "pays": "GBR",
-   "courses": 18,
-   "gagnant": 5,
-   "place": 11,
-   "dans3": 12
+   "courses": 27,
+   "gagnant": 6,
+   "place": 18,
+   "dans3": 18
   },
   "VALPARAISO": {
    "pays": "CHL",
-   "courses": 35,
+   "courses": 39,
    "gagnant": 7,
    "place": 12,
-   "dans3": 12
+   "dans3": 14
   },
   "FONTAINEBLEAU": {
    "pays": "FRA",
@@ -819,9 +819,9 @@
   },
   {
    "date": "2026-12-16",
-   "courses": 21,
-   "gagnant": 0,
-   "place": 7
+   "courses": 60,
+   "gagnant": 5,
+   "place": 28
   }
  ]
 }
