@@ -1,40 +1,40 @@
 {
  "total": {
-  "courses": 1968,
-  "gagnant": 395,
-  "place": 937,
-  "dans3": 893
+  "courses": 2018,
+  "gagnant": 404,
+  "place": 958,
+  "dans3": 916
  },
  "disciplines": {
   "Plat": {
-   "courses": 795,
-   "gagnant": 145,
-   "place": 366
+   "courses": 811,
+   "gagnant": 147,
+   "place": 375
   },
   "Steeple-chase": {
-   "courses": 87,
+   "courses": 89,
    "gagnant": 25,
-   "place": 54
+   "place": 55
   },
   "Haies": {
-   "courses": 126,
+   "courses": 129,
    "gagnant": 28,
-   "place": 63
+   "place": 64
   },
   "Cross": {
-   "courses": 14,
+   "courses": 15,
    "gagnant": 4,
    "place": 8
   },
   "Trot attelé": {
-   "courses": 823,
-   "gagnant": 169,
-   "place": 391
+   "courses": 848,
+   "gagnant": 176,
+   "place": 400
   },
   "Trot monté": {
-   "courses": 123,
+   "courses": 126,
    "gagnant": 24,
-   "place": 55
+   "place": 56
   }
  },
  "hippodromes": {
@@ -68,10 +68,10 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 55,
-   "gagnant": 15,
-   "place": 32,
-   "dans3": 28
+   "courses": 64,
+   "gagnant": 18,
+   "place": 37,
+   "dans3": 34
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 224,
-   "gagnant": 44,
-   "place": 111,
-   "dans3": 88
+   "courses": 232,
+   "gagnant": 45,
+   "place": 112,
+   "dans3": 91
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -152,17 +152,17 @@
   },
   "SON PARDO": {
    "pays": "ESP",
-   "courses": 11,
-   "gagnant": 3,
-   "place": 5,
-   "dans3": 5
+   "courses": 15,
+   "gagnant": 5,
+   "place": 7,
+   "dans3": 7
   },
   "CONCEPCION": {
    "pays": "CHL",
-   "courses": 33,
-   "gagnant": 6,
-   "place": 16,
-   "dans3": 12
+   "courses": 39,
+   "gagnant": 7,
+   "place": 21,
+   "dans3": 18
   },
   "CASABLANCA": {
    "pays": "MAR",
@@ -313,10 +313,10 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 52,
-   "gagnant": 15,
-   "place": 31,
-   "dans3": 29
+   "courses": 60,
+   "gagnant": 16,
+   "place": 35,
+   "dans3": 33
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
@@ -369,9 +369,9 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 40,
+   "courses": 48,
    "gagnant": 7,
-   "place": 22,
+   "place": 24,
    "dans3": 21
   },
   "KEMPTON PARK": {
@@ -397,10 +397,10 @@
   },
   "LE BOUSCAT": {
    "pays": "FRA",
-   "courses": 15,
-   "gagnant": 6,
-   "place": 13,
-   "dans3": 7
+   "courses": 22,
+   "gagnant": 7,
+   "place": 15,
+   "dans3": 9
   },
   "SAINT GALMIER": {
    "pays": "FRA",
@@ -808,6 +808,12 @@
   {
    "date": "2026-12-14",
    "courses": 52,
+   "gagnant": 9,
+   "place": 21
+  },
+  {
+   "date": "2026-12-15",
+   "courses": 50,
    "gagnant": 9,
    "place": 21
   }
