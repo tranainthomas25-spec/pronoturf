@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 2018,
+  "courses": 2039,
   "gagnant": 404,
-  "place": 958,
-  "dans3": 916
+  "place": 965,
+  "dans3": 923
  },
  "disciplines": {
   "Plat": {
-   "courses": 811,
+   "courses": 821,
    "gagnant": 147,
-   "place": 375
+   "place": 379
   },
   "Steeple-chase": {
-   "courses": 89,
+   "courses": 92,
    "gagnant": 25,
-   "place": 55
+   "place": 56
   },
   "Haies": {
-   "courses": 129,
+   "courses": 133,
    "gagnant": 28,
-   "place": 64
+   "place": 65
   },
   "Cross": {
    "courses": 15,
@@ -27,12 +27,12 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 848,
+   "courses": 851,
    "gagnant": 176,
-   "place": 400
+   "place": 401
   },
   "Trot monté": {
-   "courses": 126,
+   "courses": 127,
    "gagnant": 24,
    "place": 56
   }
@@ -82,10 +82,10 @@
   },
   "HAPPY VALLEY": {
    "pays": "HKG",
-   "courses": 45,
+   "courses": 54,
    "gagnant": 11,
-   "place": 24,
-   "dans3": 22
+   "place": 27,
+   "dans3": 24
   },
   "SOLVALLA": {
    "pays": "SWE",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 232,
+   "courses": 236,
    "gagnant": 45,
-   "place": 112,
-   "dans3": 91
+   "place": 113,
+   "dans3": 92
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -215,9 +215,9 @@
   },
   "PORNICHET": {
    "pays": "FRA",
-   "courses": 33,
+   "courses": 34,
    "gagnant": 3,
-   "place": 19,
+   "place": 20,
    "dans3": 15
   },
   "CHILE": {
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 38,
+   "courses": 45,
    "gagnant": 10,
-   "place": 21,
-   "dans3": 18
+   "place": 23,
+   "dans3": 22
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -816,6 +816,12 @@
    "courses": 50,
    "gagnant": 9,
    "place": 21
+  },
+  {
+   "date": "2026-12-16",
+   "courses": 21,
+   "gagnant": 0,
+   "place": 7
   }
  ]
 }
