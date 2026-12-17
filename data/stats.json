@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2105,
-  "gagnant": 412,
-  "place": 997,
-  "dans3": 954
+  "courses": 2118,
+  "gagnant": 413,
+  "place": 1008,
+  "dans3": 961
  },
  "disciplines": {
   "Plat": {
-   "courses": 858,
-   "gagnant": 149,
-   "place": 396
+   "courses": 871,
+   "gagnant": 150,
+   "place": 407
   },
   "Steeple-chase": {
    "courses": 92,
@@ -68,10 +68,10 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 64,
-   "gagnant": 18,
-   "place": 37,
-   "dans3": 34
+   "courses": 71,
+   "gagnant": 19,
+   "place": 44,
+   "dans3": 38
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 67,
+   "courses": 73,
    "gagnant": 10,
-   "place": 27,
-   "dans3": 26
+   "place": 31,
+   "dans3": 29
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -825,9 +825,9 @@
   },
   {
    "date": "2026-12-17",
-   "courses": 27,
-   "gagnant": 3,
-   "place": 11
+   "courses": 40,
+   "gagnant": 4,
+   "place": 22
   }
  ]
 }
