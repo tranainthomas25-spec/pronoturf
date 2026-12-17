@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 2078,
+  "courses": 2081,
   "gagnant": 409,
-  "place": 986,
-  "dans3": 943
+  "place": 987,
+  "dans3": 946
  },
  "disciplines": {
   "Plat": {
-   "courses": 846,
+   "courses": 847,
    "gagnant": 149,
    "place": 392
   },
@@ -27,9 +27,9 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 862,
+   "courses": 864,
    "gagnant": 179,
-   "place": 408
+   "place": 409
   },
   "Trot monté": {
    "courses": 130,
@@ -264,10 +264,10 @@
   },
   "BEAUMONT DE LOMAGNE": {
    "pays": "FRA",
-   "courses": 16,
+   "courses": 18,
    "gagnant": 3,
-   "place": 6,
-   "dans3": 7
+   "place": 7,
+   "dans3": 9
   },
   "LAVAL": {
    "pays": "FRA",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 48,
+   "courses": 49,
    "gagnant": 7,
    "place": 24,
-   "dans3": 21
+   "dans3": 22
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -822,6 +822,12 @@
    "courses": 60,
    "gagnant": 5,
    "place": 28
+  },
+  {
+   "date": "2026-12-17",
+   "courses": 3,
+   "gagnant": 0,
+   "place": 1
   }
  ]
 }
