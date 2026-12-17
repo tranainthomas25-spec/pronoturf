@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2081,
-  "gagnant": 409,
-  "place": 987,
-  "dans3": 946
+  "courses": 2105,
+  "gagnant": 412,
+  "place": 997,
+  "dans3": 954
  },
  "disciplines": {
   "Plat": {
-   "courses": 847,
+   "courses": 858,
    "gagnant": 149,
-   "place": 392
+   "place": 396
   },
   "Steeple-chase": {
    "courses": 92,
@@ -27,14 +27,14 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 864,
-   "gagnant": 179,
-   "place": 409
+   "courses": 875,
+   "gagnant": 182,
+   "place": 414
   },
   "Trot monté": {
-   "courses": 130,
+   "courses": 132,
    "gagnant": 24,
-   "place": 57
+   "place": 58
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 240,
-   "gagnant": 46,
-   "place": 115,
-   "dans3": 95
+   "courses": 248,
+   "gagnant": 48,
+   "place": 118,
+   "dans3": 98
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -264,10 +264,10 @@
   },
   "BEAUMONT DE LOMAGNE": {
    "pays": "FRA",
-   "courses": 18,
-   "gagnant": 3,
-   "place": 7,
-   "dans3": 9
+   "courses": 23,
+   "gagnant": 4,
+   "place": 10,
+   "dans3": 10
   },
   "LAVAL": {
    "pays": "FRA",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 49,
+   "courses": 57,
    "gagnant": 7,
-   "place": 24,
-   "dans3": 22
+   "place": 28,
+   "dans3": 24
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 64,
+   "courses": 67,
    "gagnant": 10,
    "place": 27,
-   "dans3": 24
+   "dans3": 26
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -825,9 +825,9 @@
   },
   {
    "date": "2026-12-17",
-   "courses": 3,
-   "gagnant": 0,
-   "place": 1
+   "courses": 27,
+   "gagnant": 3,
+   "place": 11
   }
  ]
 }
