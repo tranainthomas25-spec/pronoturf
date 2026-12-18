@@ -9,10 +9,10 @@
   },
   {
    "nom": "ALEJANDRO HERRERA OLIVARES JOAQUIN",
-   "n": 191,
-   "g": 27.2,
+   "n": 193,
+   "g": 27.5,
    "p": 51.3,
-   "i": 205
+   "i": 206
   },
   {
    "nom": "F.GUY",
@@ -23,37 +23,37 @@
   },
   {
    "nom": "M.BARZALONA",
-   "n": 449,
-   "g": 18.5,
-   "p": 48.3,
+   "n": 450,
+   "g": 18.4,
+   "p": 48.4,
    "i": 187
   },
   {
    "nom": "C.LEFEBVRE",
-   "n": 272,
-   "g": 23.9,
-   "p": 47.8,
+   "n": 273,
+   "g": 23.8,
+   "p": 47.6,
    "i": 181
   },
   {
    "nom": "O ISAIAS MAUREIRA SALINAS ALEJANDR",
-   "n": 83,
-   "g": 24.1,
-   "p": 54.2,
-   "i": 180
+   "n": 84,
+   "g": 23.8,
+   "p": 54.8,
+   "i": 181
   },
   {
    "nom": "OISIN MURPHY",
-   "n": 83,
-   "g": 24.1,
-   "p": 54.2,
-   "i": 177
+   "n": 84,
+   "g": 23.8,
+   "p": 54.8,
+   "i": 176
   },
   {
-   "nom": "RO ULLOA PEREZ OSCAR ALEJAND",
-   "n": 46,
-   "g": 23.9,
-   "p": 67.4,
+   "nom": "N MEDINA MEDINA JAIME FABIA",
+   "n": 98,
+   "g": 23.5,
+   "p": 49.0,
    "i": 175
   },
   {
@@ -64,18 +64,18 @@
    "i": 175
   },
   {
-   "nom": "N MEDINA MEDINA JAIME FABIA",
-   "n": 95,
-   "g": 23.2,
-   "p": 49.5,
-   "i": 174
-  },
-  {
    "nom": "Ryan Moore",
    "n": 40,
    "g": 32.5,
    "p": 57.5,
    "i": 173
+  },
+  {
+   "nom": "RO ULLOA PEREZ OSCAR ALEJAND",
+   "n": 48,
+   "g": 22.9,
+   "p": 66.7,
+   "i": 171
   },
   {
    "nom": "WILLIAM PEREYRA",
@@ -142,10 +142,10 @@
   },
   {
    "nom": "L.ZULIANI",
-   "n": 201,
-   "g": 17.9,
-   "p": 42.8,
-   "i": 152
+   "n": 202,
+   "g": 17.8,
+   "p": 43.1,
+   "i": 151
   },
   {
    "nom": "JAIME FABIAN MEDINA",
@@ -163,8 +163,8 @@
   },
   {
    "nom": "GUYON M.",
-   "n": 694,
-   "g": 12.7,
+   "n": 697,
+   "g": 12.8,
    "p": 37.9,
    "i": 150
   },
@@ -181,6 +181,13 @@
    "g": 13.4,
    "p": 42.5,
    "i": 149
+  },
+  {
+   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
+   "n": 140,
+   "g": 15.7,
+   "p": 41.4,
+   "i": 148
   },
   {
    "nom": "DEIVIDI GAIER",
@@ -204,20 +211,6 @@
    "i": 147
   },
   {
-   "nom": "HARRY SKELTON",
-   "n": 40,
-   "g": 27.5,
-   "p": 47.5,
-   "i": 147
-  },
-  {
-   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
-   "n": 133,
-   "g": 15.0,
-   "p": 40.6,
-   "i": 145
-  },
-  {
    "nom": "RICHARD MULLEN",
    "n": 53,
    "g": 20.8,
@@ -236,6 +229,13 @@
    "n": 79,
    "g": 20.3,
    "p": 38.0,
+   "i": 144
+  },
+  {
+   "nom": "HARRY SKELTON",
+   "n": 42,
+   "g": 26.2,
+   "p": 45.2,
    "i": 144
   },
   {
@@ -282,17 +282,10 @@
   },
   {
    "nom": "L.BRECHET",
-   "n": 308,
+   "n": 309,
    "g": 16.2,
-   "p": 33.4,
+   "p": 33.3,
    "i": 141
-  },
-  {
-   "nom": "G.TROLLEY DE PREVAUX",
-   "n": 169,
-   "g": 13.6,
-   "p": 36.7,
-   "i": 140
   },
   {
    "nom": "LEON WOLFF",
@@ -330,10 +323,24 @@
    "i": 138
   },
   {
+   "nom": "H.BESNIER",
+   "n": 433,
+   "g": 14.3,
+   "p": 41.1,
+   "i": 138
+  },
+  {
    "nom": "L.PLOMMEE",
    "n": 204,
    "g": 13.7,
    "p": 30.4,
+   "i": 138
+  },
+  {
+   "nom": "G.TROLLEY DE PREVAUX",
+   "n": 171,
+   "g": 13.5,
+   "p": 36.3,
    "i": 138
   },
   {
@@ -342,13 +349,6 @@
    "g": 19.0,
    "p": 40.5,
    "i": 138
-  },
-  {
-   "nom": "FEDERICO FABIAN PIRIZ",
-   "n": 63,
-   "g": 20.6,
-   "p": 38.1,
-   "i": 137
   }
  ],
  "trot": [

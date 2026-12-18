@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2146,
-  "gagnant": 417,
-  "place": 1023,
-  "dans3": 974
+  "courses": 2162,
+  "gagnant": 422,
+  "place": 1029,
+  "dans3": 983
  },
  "disciplines": {
   "Plat": {
-   "courses": 880,
-   "gagnant": 151,
-   "place": 412
+   "courses": 892,
+   "gagnant": 155,
+   "place": 417
   },
   "Steeple-chase": {
    "courses": 94,
@@ -27,12 +27,12 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 886,
-   "gagnant": 184,
-   "place": 421
+   "courses": 888,
+   "gagnant": 185,
+   "place": 422
   },
   "Trot monté": {
-   "courses": 133,
+   "courses": 135,
    "gagnant": 24,
    "place": 58
   }
@@ -334,10 +334,10 @@
   },
   "SANTIAGO": {
    "pays": "CHL",
-   "courses": 19,
-   "gagnant": 3,
-   "place": 9,
-   "dans3": 9
+   "courses": 23,
+   "gagnant": 5,
+   "place": 12,
+   "dans3": 11
   },
   "PALERMO": {
    "pays": "ARG",
@@ -411,10 +411,10 @@
   },
   "MEYDAN (E.A.U)": {
    "pays": "ARE",
-   "courses": 31,
-   "gagnant": 5,
-   "place": 17,
-   "dans3": 15
+   "courses": 34,
+   "gagnant": 6,
+   "place": 18,
+   "dans3": 16
   },
   "REIMS": {
    "pays": "FRA",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 76,
-   "gagnant": 10,
-   "place": 32,
-   "dans3": 31
+   "courses": 81,
+   "gagnant": 11,
+   "place": 33,
+   "dans3": 34
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -558,10 +558,10 @@
   },
   "CABOURG": {
    "pays": "FRA",
-   "courses": 20,
-   "gagnant": 8,
-   "place": 11,
-   "dans3": 16
+   "courses": 24,
+   "gagnant": 9,
+   "place": 12,
+   "dans3": 19
   },
   "SANDOWN PARK": {
    "pays": "GBR",
@@ -838,9 +838,9 @@
   },
   {
    "date": "2026-12-18",
-   "courses": 28,
-   "gagnant": 4,
-   "place": 15
+   "courses": 44,
+   "gagnant": 9,
+   "place": 21
   }
  ]
 }
