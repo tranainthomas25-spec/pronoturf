@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 2118,
-  "gagnant": 413,
-  "place": 1008,
-  "dans3": 961
+  "courses": 2146,
+  "gagnant": 417,
+  "place": 1023,
+  "dans3": 974
  },
  "disciplines": {
   "Plat": {
-   "courses": 871,
-   "gagnant": 150,
-   "place": 407
+   "courses": 880,
+   "gagnant": 151,
+   "place": 412
   },
   "Steeple-chase": {
-   "courses": 92,
-   "gagnant": 25,
-   "place": 56
+   "courses": 94,
+   "gagnant": 26,
+   "place": 57
   },
   "Haies": {
-   "courses": 133,
+   "courses": 138,
    "gagnant": 28,
-   "place": 65
+   "place": 67
   },
   "Cross": {
    "courses": 15,
@@ -27,12 +27,12 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 875,
-   "gagnant": 182,
-   "place": 414
+   "courses": 886,
+   "gagnant": 184,
+   "place": 421
   },
   "Trot monté": {
-   "courses": 132,
+   "courses": 133,
    "gagnant": 24,
    "place": 58
   }
@@ -411,10 +411,10 @@
   },
   "MEYDAN (E.A.U)": {
    "pays": "ARE",
-   "courses": 25,
-   "gagnant": 4,
-   "place": 13,
-   "dans3": 13
+   "courses": 31,
+   "gagnant": 5,
+   "place": 17,
+   "dans3": 15
   },
   "REIMS": {
    "pays": "FRA",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 73,
+   "courses": 76,
    "gagnant": 10,
-   "place": 31,
-   "dans3": 29
+   "place": 32,
+   "dans3": 31
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 45,
-   "gagnant": 10,
-   "place": 23,
-   "dans3": 22
+   "courses": 52,
+   "gagnant": 11,
+   "place": 26,
+   "dans3": 24
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -558,10 +558,10 @@
   },
   "CABOURG": {
    "pays": "FRA",
-   "courses": 16,
-   "gagnant": 6,
-   "place": 9,
-   "dans3": 13
+   "courses": 20,
+   "gagnant": 8,
+   "place": 11,
+   "dans3": 16
   },
   "SANDOWN PARK": {
    "pays": "GBR",
@@ -603,6 +603,13 @@
    "courses": 8,
    "gagnant": 1,
    "place": 2,
+   "dans3": 4
+  },
+  "MESLAY DU MAINE": {
+   "pays": "FRA",
+   "courses": 8,
+   "gagnant": 0,
+   "place": 5,
    "dans3": 4
   }
  },
@@ -828,6 +835,12 @@
    "courses": 40,
    "gagnant": 4,
    "place": 22
+  },
+  {
+   "date": "2026-12-18",
+   "courses": 28,
+   "gagnant": 4,
+   "place": 15
   }
  ]
 }
