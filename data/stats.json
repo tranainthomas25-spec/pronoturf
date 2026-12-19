@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 2165,
-  "gagnant": 422,
-  "place": 1029,
-  "dans3": 985
+  "courses": 2166,
+  "gagnant": 423,
+  "place": 1030,
+  "dans3": 986
  },
  "disciplines": {
   "Plat": {
@@ -27,9 +27,9 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 888,
-   "gagnant": 185,
-   "place": 422
+   "courses": 889,
+   "gagnant": 186,
+   "place": 423
   },
   "Trot monté": {
    "courses": 135,
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 52,
-   "gagnant": 11,
-   "place": 26,
-   "dans3": 24
+   "courses": 53,
+   "gagnant": 12,
+   "place": 27,
+   "dans3": 25
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -841,6 +841,12 @@
    "courses": 47,
    "gagnant": 9,
    "place": 21
+  },
+  {
+   "date": "2026-12-19",
+   "courses": 1,
+   "gagnant": 1,
+   "place": 1
   }
  ]
 }
