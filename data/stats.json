@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 2162,
+  "courses": 2165,
   "gagnant": 422,
   "place": 1029,
-  "dans3": 983
+  "dans3": 985
  },
  "disciplines": {
   "Plat": {
-   "courses": 892,
+   "courses": 895,
    "gagnant": 155,
    "place": 417
   },
@@ -334,10 +334,10 @@
   },
   "SANTIAGO": {
    "pays": "CHL",
-   "courses": 23,
+   "courses": 26,
    "gagnant": 5,
    "place": 12,
-   "dans3": 11
+   "dans3": 13
   },
   "PALERMO": {
    "pays": "ARG",
@@ -838,7 +838,7 @@
   },
   {
    "date": "2026-12-18",
-   "courses": 44,
+   "courses": 47,
    "gagnant": 9,
    "place": 21
   }
