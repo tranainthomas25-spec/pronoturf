@@ -1,40 +1,40 @@
 {
  "total": {
-  "courses": 2166,
-  "gagnant": 423,
-  "place": 1030,
-  "dans3": 986
+  "courses": 2197,
+  "gagnant": 429,
+  "place": 1046,
+  "dans3": 1005
  },
  "disciplines": {
   "Plat": {
-   "courses": 895,
+   "courses": 896,
    "gagnant": 155,
    "place": 417
   },
   "Steeple-chase": {
-   "courses": 94,
-   "gagnant": 26,
-   "place": 57
+   "courses": 99,
+   "gagnant": 27,
+   "place": 59
   },
   "Haies": {
-   "courses": 138,
-   "gagnant": 28,
-   "place": 67
+   "courses": 145,
+   "gagnant": 30,
+   "place": 69
   },
   "Cross": {
-   "courses": 15,
+   "courses": 16,
    "gagnant": 4,
    "place": 8
   },
   "Trot attelé": {
-   "courses": 889,
-   "gagnant": 186,
-   "place": 423
+   "courses": 903,
+   "gagnant": 189,
+   "place": 433
   },
   "Trot monté": {
-   "courses": 135,
+   "courses": 138,
    "gagnant": 24,
-   "place": 58
+   "place": 60
   }
  },
  "hippodromes": {
@@ -61,7 +61,7 @@
   },
   "LYON LA SOIE": {
    "pays": "FRA",
-   "courses": 44,
+   "courses": 45,
    "gagnant": 11,
    "place": 21,
    "dans3": 23
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 248,
-   "gagnant": 48,
-   "place": 118,
-   "dans3": 98
+   "courses": 253,
+   "gagnant": 49,
+   "place": 122,
+   "dans3": 100
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -320,10 +320,10 @@
   },
   "LE CROISE LAROCHE": {
    "pays": "FRA",
-   "courses": 32,
-   "gagnant": 9,
-   "place": 15,
-   "dans3": 17
+   "courses": 37,
+   "gagnant": 10,
+   "place": 19,
+   "dans3": 20
   },
   "NANTES": {
    "pays": "FRA",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 57,
-   "gagnant": 7,
-   "place": 28,
-   "dans3": 24
+   "courses": 65,
+   "gagnant": 8,
+   "place": 30,
+   "dans3": 29
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 53,
-   "gagnant": 12,
-   "place": 27,
-   "dans3": 25
+   "courses": 60,
+   "gagnant": 13,
+   "place": 31,
+   "dans3": 30
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -610,6 +610,13 @@
    "courses": 8,
    "gagnant": 0,
    "place": 5,
+   "dans3": 4
+  },
+  "ASCOT": {
+   "pays": "GBR",
+   "courses": 5,
+   "gagnant": 2,
+   "place": 2,
    "dans3": 4
   }
  },
@@ -844,9 +851,9 @@
   },
   {
    "date": "2026-12-19",
-   "courses": 1,
-   "gagnant": 1,
-   "place": 1
+   "courses": 32,
+   "gagnant": 7,
+   "place": 17
   }
  ]
 }
