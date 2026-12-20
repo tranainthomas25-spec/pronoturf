@@ -9,10 +9,17 @@
   },
   {
    "nom": "ALEJANDRO HERRERA OLIVARES JOAQUIN",
-   "n": 188,
-   "g": 27.1,
-   "p": 50.5,
-   "i": 204
+   "n": 194,
+   "g": 26.3,
+   "p": 49.5,
+   "i": 199
+  },
+  {
+   "nom": "BARZALONA M.",
+   "n": 462,
+   "g": 18.4,
+   "p": 48.7,
+   "i": 187
   },
   {
    "nom": "F.GUY",
@@ -22,11 +29,11 @@
    "i": 187
   },
   {
-   "nom": "BARZALONA M.",
-   "n": 458,
-   "g": 18.3,
-   "p": 48.5,
-   "i": 186
+   "nom": "N MEDINA MEDINA JAIME FABIA",
+   "n": 98,
+   "g": 25.5,
+   "p": 51.0,
+   "i": 183
   },
   {
    "nom": "C.LEFEBVRE",
@@ -43,13 +50,6 @@
    "i": 181
   },
   {
-   "nom": "N MEDINA MEDINA JAIME FABIA",
-   "n": 94,
-   "g": 24.5,
-   "p": 50.0,
-   "i": 177
-  },
-  {
    "nom": "OISIN MURPHY",
    "n": 84,
    "g": 23.8,
@@ -64,11 +64,11 @@
    "i": 172
   },
   {
-   "nom": "RO ULLOA PEREZ OSCAR ALEJAND",
-   "n": 48,
-   "g": 22.9,
-   "p": 66.7,
-   "i": 171
+   "nom": "WILLIAM PEREYRA",
+   "n": 87,
+   "g": 27.6,
+   "p": 49.4,
+   "i": 167
   },
   {
    "nom": "Ryan Moore",
@@ -78,18 +78,18 @@
    "i": 167
   },
   {
+   "nom": "RO ULLOA PEREZ OSCAR ALEJAND",
+   "n": 53,
+   "g": 20.8,
+   "p": 64.2,
+   "i": 166
+  },
+  {
    "nom": "WILLIAM BUICK",
    "n": 52,
    "g": 26.9,
    "p": 50.0,
    "i": 163
-  },
-  {
-   "nom": "WILLIAM PEREYRA",
-   "n": 83,
-   "g": 26.5,
-   "p": 48.2,
-   "i": 162
   },
   {
    "nom": "MOREIRA J.",
@@ -99,18 +99,11 @@
    "i": 158
   },
   {
-   "nom": "IVAN MONASTEROLO",
-   "n": 45,
-   "g": 28.9,
-   "p": 53.3,
-   "i": 156
-  },
-  {
    "nom": "A.ORANI",
-   "n": 602,
-   "g": 17.3,
-   "p": 41.7,
-   "i": 155
+   "n": 610,
+   "g": 17.4,
+   "p": 41.8,
+   "i": 156
   },
   {
    "nom": "T.SPORLI",
@@ -135,17 +128,10 @@
   },
   {
    "nom": "GUYON M.",
-   "n": 715,
-   "g": 13.0,
+   "n": 719,
+   "g": 12.9,
    "p": 38.2,
-   "i": 152
-  },
-  {
-   "nom": "KEVIN BANEGAS",
-   "n": 114,
-   "g": 22.8,
-   "p": 46.5,
-   "i": 152
+   "i": 151
   },
   {
    "nom": "L.ZULIANI",
@@ -162,10 +148,24 @@
    "i": 151
   },
   {
+   "nom": "IVAN MONASTEROLO",
+   "n": 48,
+   "g": 27.1,
+   "p": 50.0,
+   "i": 150
+  },
+  {
    "nom": "J.REVELEY",
    "n": 222,
    "g": 17.1,
    "p": 40.5,
+   "i": 149
+  },
+  {
+   "nom": "KEVIN BANEGAS",
+   "n": 117,
+   "g": 22.2,
+   "p": 45.3,
    "i": 149
   },
   {
@@ -183,24 +183,24 @@
    "i": 149
   },
   {
-   "nom": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
-   "n": 100,
-   "g": 16.0,
-   "p": 45.0,
-   "i": 148
-  },
-  {
    "nom": "PC.BOUDOT",
-   "n": 279,
-   "g": 15.4,
-   "p": 36.6,
-   "i": 148
+   "n": 281,
+   "g": 15.7,
+   "p": 36.7,
+   "i": 149
   },
   {
    "nom": "C.SOUMILLON",
-   "n": 323,
-   "g": 13.0,
-   "p": 42.7,
+   "n": 327,
+   "g": 13.1,
+   "p": 42.8,
+   "i": 148
+  },
+  {
+   "nom": "NICOLAS ALEJANDRO RAMIREZ MUNOZ",
+   "n": 101,
+   "g": 15.8,
+   "p": 44.6,
    "i": 147
   },
   {
@@ -211,18 +211,18 @@
    "i": 146
   },
   {
+   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
+   "n": 140,
+   "g": 15.7,
+   "p": 40.7,
+   "i": 145
+  },
+  {
    "nom": "HECTOR FABIAN LAZO",
    "n": 91,
    "g": 17.6,
    "p": 46.2,
    "i": 145
-  },
-  {
-   "nom": "N EDUARDO GONZALEZ BARRIGA SEBASTIA",
-   "n": 136,
-   "g": 15.4,
-   "p": 40.4,
-   "i": 144
   },
   {
    "nom": "RICHARD MULLEN",
@@ -267,17 +267,17 @@
    "i": 143
   },
   {
-   "nom": "L.BRECHET",
-   "n": 310,
-   "g": 16.5,
-   "p": 33.5,
-   "i": 143
+   "nom": "H.BESNIER",
+   "n": 449,
+   "g": 14.9,
+   "p": 42.5,
+   "i": 142
   },
   {
-   "nom": "H.BESNIER",
-   "n": 448,
-   "g": 15.0,
-   "p": 42.4,
+   "nom": "L.BRECHET",
+   "n": 311,
+   "g": 16.4,
+   "p": 33.4,
    "i": 142
   },
   {
@@ -295,13 +295,6 @@
    "i": 141
   },
   {
-   "nom": "BRIAN RODRIGO ENRIQUE",
-   "n": 126,
-   "g": 18.3,
-   "p": 46.0,
-   "i": 140
-  },
-  {
    "nom": "YUEN H.Y.",
    "n": 104,
    "g": 16.3,
@@ -316,10 +309,17 @@
    "i": 140
   },
   {
-   "nom": "GONZALO DAMIAN BORDA",
-   "n": 85,
-   "g": 21.2,
-   "p": 47.1,
+   "nom": "BRIAN RODRIGO ENRIQUE",
+   "n": 127,
+   "g": 18.1,
+   "p": 45.7,
+   "i": 139
+  },
+  {
+   "nom": "ADRIAN MAXIMILIANO GIANNETTI",
+   "n": 43,
+   "g": 20.9,
+   "p": 53.5,
    "i": 139
   },
   {
