@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2234,
-  "gagnant": 441,
-  "place": 1070,
-  "dans3": 1030
+  "courses": 2254,
+  "gagnant": 445,
+  "place": 1077,
+  "dans3": 1039
  },
  "disciplines": {
   "Plat": {
-   "courses": 918,
-   "gagnant": 159,
-   "place": 429
+   "courses": 924,
+   "gagnant": 161,
+   "place": 432
   },
   "Steeple-chase": {
    "courses": 99,
@@ -27,14 +27,14 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 917,
-   "gagnant": 197,
-   "place": 445
+   "courses": 927,
+   "gagnant": 198,
+   "place": 448
   },
   "Trot monté": {
-   "courses": 138,
-   "gagnant": 24,
-   "place": 60
+   "courses": 142,
+   "gagnant": 25,
+   "place": 61
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 257,
-   "gagnant": 51,
-   "place": 125,
-   "dans3": 104
+   "courses": 263,
+   "gagnant": 52,
+   "place": 127,
+   "dans3": 107
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -313,7 +313,7 @@
   },
   "PONT DE VIVAUX": {
    "pays": "FRA",
-   "courses": 60,
+   "courses": 61,
    "gagnant": 16,
    "place": 35,
    "dans3": 33
@@ -516,10 +516,10 @@
   },
   "DORTMUND": {
    "pays": "DEU",
-   "courses": 13,
-   "gagnant": 1,
-   "place": 4,
-   "dans3": 4
+   "courses": 18,
+   "gagnant": 3,
+   "place": 7,
+   "dans3": 7
   },
   "MUNICH-DAGLFING": {
    "pays": "DEU",
@@ -618,6 +618,13 @@
    "gagnant": 2,
    "place": 2,
    "dans3": 4
+  },
+  "PONTCHATEAU": {
+   "pays": "FRA",
+   "courses": 8,
+   "gagnant": 1,
+   "place": 2,
+   "dans3": 3
   }
  },
  "jours": [
@@ -857,9 +864,9 @@
   },
   {
    "date": "2026-12-20",
-   "courses": 8,
-   "gagnant": 2,
-   "place": 5
+   "courses": 28,
+   "gagnant": 6,
+   "place": 12
   }
  ]
 }
