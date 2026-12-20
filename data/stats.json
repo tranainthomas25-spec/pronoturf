@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2226,
-  "gagnant": 439,
-  "place": 1065,
-  "dans3": 1026
+  "courses": 2234,
+  "gagnant": 441,
+  "place": 1070,
+  "dans3": 1030
  },
  "disciplines": {
   "Plat": {
-   "courses": 910,
-   "gagnant": 157,
-   "place": 424
+   "courses": 918,
+   "gagnant": 159,
+   "place": 429
   },
   "Steeple-chase": {
    "courses": 99,
@@ -194,10 +194,10 @@
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
-   "courses": 27,
-   "gagnant": 4,
-   "place": 12,
-   "dans3": 11
+   "courses": 31,
+   "gagnant": 6,
+   "place": 14,
+   "dans3": 13
   },
   "BORELY": {
    "pays": "FRA",
@@ -453,10 +453,10 @@
   },
   "BUNBURY AUSTRALIE": {
    "pays": "AUS",
-   "courses": 8,
+   "courses": 11,
    "gagnant": 1,
-   "place": 2,
-   "dans3": 2
+   "place": 4,
+   "dans3": 3
   },
   "SALON DE PROVENCE": {
    "pays": "FRA",
@@ -516,10 +516,10 @@
   },
   "DORTMUND": {
    "pays": "DEU",
-   "courses": 12,
+   "courses": 13,
    "gagnant": 1,
-   "place": 3,
-   "dans3": 3
+   "place": 4,
+   "dans3": 4
   },
   "MUNICH-DAGLFING": {
    "pays": "DEU",
@@ -854,6 +854,12 @@
    "courses": 61,
    "gagnant": 17,
    "place": 36
+  },
+  {
+   "date": "2026-12-20",
+   "courses": 8,
+   "gagnant": 2,
+   "place": 5
   }
  ]
 }
