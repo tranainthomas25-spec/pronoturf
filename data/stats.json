@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2281,
-  "gagnant": 447,
-  "place": 1090,
-  "dans3": 1051
+  "courses": 2286,
+  "gagnant": 450,
+  "place": 1094,
+  "dans3": 1055
  },
  "disciplines": {
   "Plat": {
-   "courses": 948,
-   "gagnant": 163,
-   "place": 443
+   "courses": 951,
+   "gagnant": 165,
+   "place": 446
   },
   "Steeple-chase": {
    "courses": 99,
@@ -27,9 +27,9 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 929,
-   "gagnant": 198,
-   "place": 449
+   "courses": 931,
+   "gagnant": 199,
+   "place": 450
   },
   "Trot monté": {
    "courses": 143,
@@ -166,10 +166,10 @@
   },
   "CASABLANCA": {
    "pays": "MAR",
-   "courses": 14,
-   "gagnant": 2,
-   "place": 5,
-   "dans3": 3
+   "courses": 17,
+   "gagnant": 4,
+   "place": 8,
+   "dans3": 6
   },
   "LYON-PARILLY": {
    "pays": "FRA",
@@ -600,10 +600,10 @@
   },
   "ARGENTAN": {
    "pays": "FRA",
-   "courses": 8,
-   "gagnant": 1,
-   "place": 2,
-   "dans3": 4
+   "courses": 10,
+   "gagnant": 2,
+   "place": 3,
+   "dans3": 5
   },
   "MESLAY DU MAINE": {
    "pays": "FRA",
@@ -867,6 +867,12 @@
    "courses": 55,
    "gagnant": 8,
    "place": 25
+  },
+  {
+   "date": "2026-12-21",
+   "courses": 5,
+   "gagnant": 3,
+   "place": 4
   }
  ]
 }
