@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2286,
-  "gagnant": 450,
-  "place": 1094,
-  "dans3": 1055
+  "courses": 2320,
+  "gagnant": 458,
+  "place": 1109,
+  "dans3": 1073
  },
  "disciplines": {
   "Plat": {
-   "courses": 951,
-   "gagnant": 165,
-   "place": 446
+   "courses": 971,
+   "gagnant": 169,
+   "place": 453
   },
   "Steeple-chase": {
    "courses": 99,
@@ -27,14 +27,14 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 931,
-   "gagnant": 199,
-   "place": 450
+   "courses": 943,
+   "gagnant": 202,
+   "place": 457
   },
   "Trot monté": {
-   "courses": 143,
-   "gagnant": 25,
-   "place": 62
+   "courses": 145,
+   "gagnant": 26,
+   "place": 63
   }
  },
  "hippodromes": {
@@ -166,9 +166,9 @@
   },
   "CASABLANCA": {
    "pays": "MAR",
-   "courses": 17,
+   "courses": 19,
    "gagnant": 4,
-   "place": 8,
+   "place": 9,
    "dans3": 6
   },
   "LYON-PARILLY": {
@@ -334,17 +334,17 @@
   },
   "SANTIAGO": {
    "pays": "CHL",
-   "courses": 26,
-   "gagnant": 5,
-   "place": 12,
-   "dans3": 13
+   "courses": 33,
+   "gagnant": 6,
+   "place": 13,
+   "dans3": 16
   },
   "PALERMO": {
    "pays": "ARG",
-   "courses": 22,
+   "courses": 24,
    "gagnant": 3,
-   "place": 10,
-   "dans3": 10
+   "place": 11,
+   "dans3": 11
   },
   "AGEN LA GARENNE": {
    "pays": "FRA",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 81,
-   "gagnant": 11,
-   "place": 33,
-   "dans3": 34
+   "courses": 90,
+   "gagnant": 14,
+   "place": 37,
+   "dans3": 38
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 60,
-   "gagnant": 13,
-   "place": 31,
-   "dans3": 30
+   "courses": 68,
+   "gagnant": 16,
+   "place": 37,
+   "dans3": 37
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -600,10 +600,10 @@
   },
   "ARGENTAN": {
    "pays": "FRA",
-   "courses": 10,
-   "gagnant": 2,
-   "place": 3,
-   "dans3": 5
+   "courses": 16,
+   "gagnant": 3,
+   "place": 5,
+   "dans3": 8
   },
   "MESLAY DU MAINE": {
    "pays": "FRA",
@@ -870,9 +870,9 @@
   },
   {
    "date": "2026-12-21",
-   "courses": 5,
-   "gagnant": 3,
-   "place": 4
+   "courses": 39,
+   "gagnant": 11,
+   "place": 19
   }
  ]
 }
