@@ -1,13 +1,13 @@
 {
  "total": {
-  "courses": 2370,
+  "courses": 2373,
   "gagnant": 471,
-  "place": 1134,
+  "place": 1135,
   "dans3": 1106
  },
  "disciplines": {
   "Plat": {
-   "courses": 1000,
+   "courses": 1002,
    "gagnant": 173,
    "place": 467
   },
@@ -27,9 +27,9 @@
    "place": 8
   },
   "Trot attelé": {
-   "courses": 962,
+   "courses": 963,
    "gagnant": 210,
-   "place": 467
+   "place": 468
   },
   "Trot monté": {
    "courses": 147,
@@ -82,7 +82,7 @@
   },
   "HAPPY VALLEY": {
    "pays": "HKG",
-   "courses": 54,
+   "courses": 56,
    "gagnant": 11,
    "place": 27,
    "dans3": 24
@@ -397,9 +397,9 @@
   },
   "LE BOUSCAT": {
    "pays": "FRA",
-   "courses": 22,
+   "courses": 23,
    "gagnant": 7,
-   "place": 15,
+   "place": 16,
    "dans3": 9
   },
   "SAINT GALMIER": {
@@ -879,6 +879,12 @@
    "courses": 43,
    "gagnant": 12,
    "place": 21
+  },
+  {
+   "date": "2026-12-23",
+   "courses": 3,
+   "gagnant": 0,
+   "place": 1
   }
  ]
 }
