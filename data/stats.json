@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 2421,
-  "gagnant": 485,
-  "place": 1164,
-  "dans3": 1132
+  "courses": 2449,
+  "gagnant": 493,
+  "place": 1179,
+  "dans3": 1150
  },
  "disciplines": {
   "Plat": {
@@ -12,29 +12,29 @@
    "place": 479
   },
   "Steeple-chase": {
-   "courses": 100,
+   "courses": 103,
    "gagnant": 27,
-   "place": 60
+   "place": 61
   },
   "Haies": {
-   "courses": 146,
-   "gagnant": 30,
-   "place": 69
+   "courses": 149,
+   "gagnant": 31,
+   "place": 71
   },
   "Cross": {
-   "courses": 16,
-   "gagnant": 4,
-   "place": 8
+   "courses": 17,
+   "gagnant": 5,
+   "place": 9
   },
   "Trot attelé": {
-   "courses": 986,
-   "gagnant": 217,
-   "place": 484
+   "courses": 1005,
+   "gagnant": 222,
+   "place": 494
   },
   "Trot monté": {
-   "courses": 150,
-   "gagnant": 27,
-   "place": 64
+   "courses": 152,
+   "gagnant": 28,
+   "place": 65
   }
  },
  "hippodromes": {
@@ -68,10 +68,10 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 79,
-   "gagnant": 20,
-   "place": 46,
-   "dans3": 44
+   "courses": 87,
+   "gagnant": 23,
+   "place": 51,
+   "dans3": 52
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 275,
-   "gagnant": 56,
-   "place": 134,
-   "dans3": 115
+   "courses": 283,
+   "gagnant": 58,
+   "place": 138,
+   "dans3": 118
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -152,10 +152,10 @@
   },
   "SON PARDO": {
    "pays": "ESP",
-   "courses": 20,
-   "gagnant": 9,
-   "place": 11,
-   "dans3": 11
+   "courses": 25,
+   "gagnant": 10,
+   "place": 13,
+   "dans3": 14
   },
   "CONCEPCION": {
    "pays": "CHL",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 74,
-   "gagnant": 10,
-   "place": 37,
-   "dans3": 34
+   "courses": 81,
+   "gagnant": 12,
+   "place": 41,
+   "dans3": 38
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -888,9 +888,9 @@
   },
   {
    "date": "2026-12-24",
-   "courses": 2,
-   "gagnant": 0,
-   "place": 1
+   "courses": 30,
+   "gagnant": 8,
+   "place": 16
   }
  ]
 }
