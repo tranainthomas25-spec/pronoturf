@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 2449,
+  "courses": 2450,
   "gagnant": 493,
-  "place": 1179,
-  "dans3": 1150
+  "place": 1180,
+  "dans3": 1151
  },
  "disciplines": {
   "Plat": {
@@ -12,9 +12,9 @@
    "place": 479
   },
   "Steeple-chase": {
-   "courses": 103,
+   "courses": 104,
    "gagnant": 27,
-   "place": 61
+   "place": 62
   },
   "Haies": {
    "courses": 149,
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 68,
+   "courses": 69,
    "gagnant": 16,
-   "place": 37,
-   "dans3": 37
+   "place": 38,
+   "dans3": 38
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -891,6 +891,12 @@
    "courses": 30,
    "gagnant": 8,
    "place": 16
+  },
+  {
+   "date": "2026-12-25",
+   "courses": 1,
+   "gagnant": 0,
+   "place": 1
   }
  ]
 }
