@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 2450,
-  "gagnant": 493,
-  "place": 1180,
-  "dans3": 1151
+  "courses": 2477,
+  "gagnant": 499,
+  "place": 1195,
+  "dans3": 1172
  },
  "disciplines": {
   "Plat": {
@@ -12,12 +12,12 @@
    "place": 479
   },
   "Steeple-chase": {
-   "courses": 104,
+   "courses": 107,
    "gagnant": 27,
-   "place": 62
+   "place": 64
   },
   "Haies": {
-   "courses": 149,
+   "courses": 152,
    "gagnant": 31,
    "place": 71
   },
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1005,
-   "gagnant": 222,
-   "place": 494
+   "courses": 1023,
+   "gagnant": 227,
+   "place": 506
   },
   "Trot monté": {
-   "courses": 152,
-   "gagnant": 28,
-   "place": 65
+   "courses": 155,
+   "gagnant": 29,
+   "place": 66
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 283,
-   "gagnant": 58,
-   "place": 138,
-   "dans3": 118
+   "courses": 291,
+   "gagnant": 59,
+   "place": 142,
+   "dans3": 124
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -187,10 +187,10 @@
   },
   "WOLVEGA": {
    "pays": "NLD",
-   "courses": 44,
-   "gagnant": 16,
-   "place": 22,
-   "dans3": 28
+   "courses": 51,
+   "gagnant": 19,
+   "place": 26,
+   "dans3": 34
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
@@ -523,17 +523,17 @@
   },
   "MUNICH-DAGLFING": {
    "pays": "DEU",
-   "courses": 17,
-   "gagnant": 7,
-   "place": 12,
-   "dans3": 12
+   "courses": 23,
+   "gagnant": 9,
+   "place": 17,
+   "dans3": 18
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 69,
+   "courses": 75,
    "gagnant": 16,
-   "place": 38,
-   "dans3": 38
+   "place": 40,
+   "dans3": 41
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -894,9 +894,9 @@
   },
   {
    "date": "2026-12-25",
-   "courses": 1,
-   "gagnant": 0,
-   "place": 1
+   "courses": 28,
+   "gagnant": 6,
+   "place": 16
   }
  ]
 }
