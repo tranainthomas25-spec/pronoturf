@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 2483,
-  "gagnant": 501,
-  "place": 1199,
-  "dans3": 1175
+  "courses": 2509,
+  "gagnant": 507,
+  "place": 1210,
+  "dans3": 1190
  },
  "disciplines": {
   "Plat": {
-   "courses": 1027,
-   "gagnant": 180,
-   "place": 481
+   "courses": 1037,
+   "gagnant": 181,
+   "place": 485
   },
   "Steeple-chase": {
-   "courses": 107,
-   "gagnant": 27,
-   "place": 64
+   "courses": 110,
+   "gagnant": 28,
+   "place": 66
   },
   "Haies": {
-   "courses": 152,
-   "gagnant": 31,
-   "place": 71
+   "courses": 155,
+   "gagnant": 33,
+   "place": 74
   },
   "Cross": {
    "courses": 17,
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1025,
-   "gagnant": 229,
-   "place": 508
+   "courses": 1032,
+   "gagnant": 230,
+   "place": 509
   },
   "Trot monté": {
-   "courses": 155,
-   "gagnant": 29,
-   "place": 66
+   "courses": 158,
+   "gagnant": 30,
+   "place": 67
   }
  },
  "hippodromes": {
@@ -117,17 +117,17 @@
   },
   "GRAIGNES": {
    "pays": "FRA",
-   "courses": 41,
+   "courses": 43,
    "gagnant": 6,
    "place": 17,
    "dans3": 18
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 291,
-   "gagnant": 59,
-   "place": 142,
-   "dans3": 124
+   "courses": 299,
+   "gagnant": 61,
+   "place": 144,
+   "dans3": 127
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -138,10 +138,10 @@
   },
   "CHANTILLY": {
    "pays": "FRA",
-   "courses": 81,
-   "gagnant": 13,
-   "place": 34,
-   "dans3": 31
+   "courses": 89,
+   "gagnant": 14,
+   "place": 38,
+   "dans3": 37
   },
   "AMIENS": {
    "pays": "FRA",
@@ -376,10 +376,10 @@
   },
   "KEMPTON PARK": {
    "pays": "GBR",
-   "courses": 27,
-   "gagnant": 6,
-   "place": 18,
-   "dans3": 18
+   "courses": 33,
+   "gagnant": 9,
+   "place": 23,
+   "dans3": 23
   },
   "VALPARAISO": {
    "pays": "CHL",
@@ -628,10 +628,10 @@
   },
   "MULHEIM": {
    "pays": "DEU",
-   "courses": 4,
+   "courses": 6,
    "gagnant": 0,
    "place": 2,
-   "dans3": 1
+   "dans3": 2
   }
  },
  "jours": [
@@ -907,9 +907,9 @@
   },
   {
    "date": "2026-12-26",
-   "courses": 4,
-   "gagnant": 0,
-   "place": 2
+   "courses": 30,
+   "gagnant": 6,
+   "place": 13
   }
  ]
 }
