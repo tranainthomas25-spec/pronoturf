@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2509,
-  "gagnant": 507,
-  "place": 1210,
-  "dans3": 1190
+  "courses": 2522,
+  "gagnant": 508,
+  "place": 1217,
+  "dans3": 1195
  },
  "disciplines": {
   "Plat": {
-   "courses": 1037,
-   "gagnant": 181,
-   "place": 485
+   "courses": 1043,
+   "gagnant": 182,
+   "place": 488
   },
   "Steeple-chase": {
    "courses": 110,
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1032,
+   "courses": 1037,
    "gagnant": 230,
-   "place": 509
+   "place": 512
   },
   "Trot monté": {
-   "courses": 158,
+   "courses": 160,
    "gagnant": 30,
-   "place": 67
+   "place": 68
   }
  },
  "hippodromes": {
@@ -96,10 +96,10 @@
   },
   "SAN ISIDRO": {
    "pays": "ARG",
-   "courses": 72,
-   "gagnant": 18,
-   "place": 44,
-   "dans3": 43
+   "courses": 78,
+   "gagnant": 19,
+   "place": 47,
+   "dans3": 46
   },
   "LA CAPELLE": {
    "pays": "FRA",
@@ -117,14 +117,14 @@
   },
   "GRAIGNES": {
    "pays": "FRA",
-   "courses": 43,
+   "courses": 49,
    "gagnant": 6,
-   "place": 17,
-   "dans3": 18
+   "place": 21,
+   "dans3": 20
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 299,
+   "courses": 300,
    "gagnant": 61,
    "place": 144,
    "dans3": 127
@@ -907,9 +907,9 @@
   },
   {
    "date": "2026-12-26",
-   "courses": 30,
-   "gagnant": 6,
-   "place": 13
+   "courses": 43,
+   "gagnant": 7,
+   "place": 20
   }
  ]
 }
