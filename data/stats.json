@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2536,
-  "gagnant": 512,
-  "place": 1226,
-  "dans3": 1201
+  "courses": 2559,
+  "gagnant": 519,
+  "place": 1238,
+  "dans3": 1213
  },
  "disciplines": {
   "Plat": {
-   "courses": 1054,
-   "gagnant": 185,
-   "place": 495
+   "courses": 1061,
+   "gagnant": 187,
+   "place": 499
   },
   "Steeple-chase": {
    "courses": 110,
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1040,
-   "gagnant": 231,
-   "place": 514
+   "courses": 1053,
+   "gagnant": 234,
+   "place": 520
   },
   "Trot monté": {
-   "courses": 160,
-   "gagnant": 30,
-   "place": 68
+   "courses": 163,
+   "gagnant": 32,
+   "place": 70
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 300,
-   "gagnant": 61,
-   "place": 144,
-   "dans3": 127
+   "courses": 309,
+   "gagnant": 65,
+   "place": 148,
+   "dans3": 133
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -257,10 +257,10 @@
   },
   "KRIEAU (VIENNE)": {
    "pays": "AUT",
-   "courses": 8,
+   "courses": 11,
    "gagnant": 4,
-   "place": 6,
-   "dans3": 6
+   "place": 7,
+   "dans3": 7
   },
   "BEAUMONT DE LOMAGNE": {
    "pays": "FRA",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 82,
-   "gagnant": 12,
-   "place": 42,
-   "dans3": 38
+   "courses": 89,
+   "gagnant": 14,
+   "place": 46,
+   "dans3": 42
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 75,
-   "gagnant": 16,
-   "place": 40,
-   "dans3": 41
+   "courses": 79,
+   "gagnant": 17,
+   "place": 43,
+   "dans3": 42
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -920,9 +920,9 @@
   },
   {
    "date": "2026-12-27",
-   "courses": 10,
-   "gagnant": 3,
-   "place": 6
+   "courses": 33,
+   "gagnant": 10,
+   "place": 18
   }
  ]
 }
