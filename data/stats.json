@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2522,
-  "gagnant": 508,
-  "place": 1217,
-  "dans3": 1195
+  "courses": 2526,
+  "gagnant": 509,
+  "place": 1220,
+  "dans3": 1196
  },
  "disciplines": {
   "Plat": {
-   "courses": 1043,
-   "gagnant": 182,
-   "place": 488
+   "courses": 1047,
+   "gagnant": 183,
+   "place": 491
   },
   "Steeple-chase": {
    "courses": 110,
@@ -96,10 +96,10 @@
   },
   "SAN ISIDRO": {
    "pays": "ARG",
-   "courses": 78,
-   "gagnant": 19,
-   "place": 47,
-   "dans3": 46
+   "courses": 82,
+   "gagnant": 20,
+   "place": 50,
+   "dans3": 47
   },
   "LA CAPELLE": {
    "pays": "FRA",
@@ -907,9 +907,9 @@
   },
   {
    "date": "2026-12-26",
-   "courses": 43,
-   "gagnant": 7,
-   "place": 20
+   "courses": 47,
+   "gagnant": 8,
+   "place": 23
   }
  ]
 }
