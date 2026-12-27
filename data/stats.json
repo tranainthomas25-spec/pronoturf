@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2559,
-  "gagnant": 519,
-  "place": 1238,
-  "dans3": 1213
+  "courses": 2572,
+  "gagnant": 521,
+  "place": 1243,
+  "dans3": 1219
  },
  "disciplines": {
   "Plat": {
-   "courses": 1061,
-   "gagnant": 187,
-   "place": 499
+   "courses": 1070,
+   "gagnant": 189,
+   "place": 503
   },
   "Steeple-chase": {
    "courses": 110,
@@ -27,9 +27,9 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1053,
+   "courses": 1057,
    "gagnant": 234,
-   "place": 520
+   "place": 521
   },
   "Trot monté": {
    "courses": 163,
@@ -285,10 +285,10 @@
   },
   "MARONAS": {
    "pays": "URY",
-   "courses": 23,
-   "gagnant": 2,
-   "place": 8,
-   "dans3": 10
+   "courses": 32,
+   "gagnant": 4,
+   "place": 12,
+   "dans3": 15
   },
   "CHARTRES": {
    "pays": "FRA",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 79,
+   "courses": 83,
    "gagnant": 17,
-   "place": 43,
-   "dans3": 42
+   "place": 44,
+   "dans3": 43
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -920,9 +920,9 @@
   },
   {
    "date": "2026-12-27",
-   "courses": 33,
-   "gagnant": 10,
-   "place": 18
+   "courses": 46,
+   "gagnant": 12,
+   "place": 23
   }
  ]
 }
