@@ -1,25 +1,25 @@
 {
  "total": {
-  "courses": 2617,
-  "gagnant": 531,
-  "place": 1270,
-  "dans3": 1244
+  "courses": 2627,
+  "gagnant": 533,
+  "place": 1274,
+  "dans3": 1248
  },
  "disciplines": {
   "Plat": {
-   "courses": 1090,
-   "gagnant": 194,
-   "place": 514
+   "courses": 1093,
+   "gagnant": 195,
+   "place": 515
   },
   "Steeple-chase": {
-   "courses": 112,
-   "gagnant": 28,
-   "place": 67
+   "courses": 113,
+   "gagnant": 29,
+   "place": 68
   },
   "Haies": {
-   "courses": 161,
+   "courses": 163,
    "gagnant": 33,
-   "place": 77
+   "place": 78
   },
   "Cross": {
    "courses": 18,
@@ -27,9 +27,9 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1072,
+   "courses": 1076,
    "gagnant": 238,
-   "place": 532
+   "place": 533
   },
   "Trot monté": {
    "courses": 164,
@@ -82,10 +82,10 @@
   },
   "HAPPY VALLEY": {
    "pays": "HKG",
-   "courses": 63,
-   "gagnant": 16,
-   "place": 33,
-   "dans3": 30
+   "courses": 66,
+   "gagnant": 17,
+   "place": 34,
+   "dans3": 32
   },
   "SOLVALLA": {
    "pays": "SWE",
@@ -152,10 +152,10 @@
   },
   "SON PARDO": {
    "pays": "ESP",
-   "courses": 25,
+   "courses": 29,
    "gagnant": 10,
-   "place": 13,
-   "dans3": 14
+   "place": 14,
+   "dans3": 15
   },
   "CONCEPCION": {
    "pays": "CHL",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 83,
-   "gagnant": 17,
-   "place": 44,
-   "dans3": 43
+   "courses": 86,
+   "gagnant": 18,
+   "place": 46,
+   "dans3": 44
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -929,6 +929,12 @@
    "courses": 45,
    "gagnant": 10,
    "place": 27
+  },
+  {
+   "date": "2026-12-29",
+   "courses": 10,
+   "gagnant": 2,
+   "place": 4
   }
  ]
 }
