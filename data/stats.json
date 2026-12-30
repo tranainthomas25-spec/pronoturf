@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2663,
-  "gagnant": 544,
-  "place": 1292,
-  "dans3": 1272
+  "courses": 2668,
+  "gagnant": 546,
+  "place": 1295,
+  "dans3": 1275
  },
  "disciplines": {
   "Plat": {
-   "courses": 1110,
-   "gagnant": 201,
-   "place": 524
+   "courses": 1113,
+   "gagnant": 202,
+   "place": 526
   },
   "Steeple-chase": {
    "courses": 114,
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1088,
+   "courses": 1089,
    "gagnant": 242,
    "place": 539
   },
   "Trot monté": {
-   "courses": 167,
-   "gagnant": 34,
-   "place": 73
+   "courses": 168,
+   "gagnant": 35,
+   "place": 74
   }
  },
  "hippodromes": {
@@ -68,10 +68,10 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 93,
-   "gagnant": 25,
-   "place": 54,
-   "dans3": 56
+   "courses": 95,
+   "gagnant": 26,
+   "place": 55,
+   "dans3": 57
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
@@ -159,10 +159,10 @@
   },
   "CONCEPCION": {
    "pays": "CHL",
-   "courses": 48,
-   "gagnant": 8,
-   "place": 25,
-   "dans3": 21
+   "courses": 51,
+   "gagnant": 9,
+   "place": 27,
+   "dans3": 23
   },
   "CASABLANCA": {
    "pays": "MAR",
@@ -932,9 +932,9 @@
   },
   {
    "date": "2026-12-29",
-   "courses": 46,
-   "gagnant": 13,
-   "place": 22
+   "courses": 51,
+   "gagnant": 15,
+   "place": 25
   }
  ]
 }
