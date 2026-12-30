@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2674,
-  "gagnant": 548,
-  "place": 1298,
-  "dans3": 1279
+  "courses": 2709,
+  "gagnant": 553,
+  "place": 1314,
+  "dans3": 1296
  },
  "disciplines": {
   "Plat": {
-   "courses": 1116,
-   "gagnant": 203,
-   "place": 527
+   "courses": 1127,
+   "gagnant": 205,
+   "place": 533
   },
   "Steeple-chase": {
    "courses": 114,
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1092,
-   "gagnant": 243,
-   "place": 541
+   "courses": 1112,
+   "gagnant": 246,
+   "place": 550
   },
   "Trot monté": {
-   "courses": 168,
+   "courses": 172,
    "gagnant": 35,
-   "place": 74
+   "place": 75
   }
  },
  "hippodromes": {
@@ -68,10 +68,10 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 98,
-   "gagnant": 27,
-   "place": 56,
-   "dans3": 59
+   "courses": 101,
+   "gagnant": 28,
+   "place": 58,
+   "dans3": 61
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 317,
-   "gagnant": 68,
-   "place": 152,
-   "dans3": 139
+   "courses": 325,
+   "gagnant": 69,
+   "place": 155,
+   "dans3": 142
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 107,
-   "gagnant": 17,
-   "place": 43,
-   "dans3": 44
+   "courses": 115,
+   "gagnant": 18,
+   "place": 47,
+   "dans3": 48
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 90,
+   "courses": 97,
    "gagnant": 18,
-   "place": 47,
-   "dans3": 47
+   "place": 48,
+   "dans3": 48
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -621,10 +621,10 @@
   },
   "PONTCHATEAU": {
    "pays": "FRA",
-   "courses": 11,
-   "gagnant": 2,
-   "place": 4,
-   "dans3": 5
+   "courses": 15,
+   "gagnant": 3,
+   "place": 6,
+   "dans3": 7
   },
   "MULHEIM": {
    "pays": "DEU",
@@ -639,6 +639,13 @@
    "gagnant": 1,
    "place": 1,
    "dans3": 1
+  },
+  "BJERKE": {
+   "pays": "NOR",
+   "courses": 5,
+   "gagnant": 1,
+   "place": 4,
+   "dans3": 5
   }
  },
  "jours": [
@@ -938,9 +945,9 @@
   },
   {
    "date": "2026-12-30",
-   "courses": 6,
-   "gagnant": 2,
-   "place": 3
+   "courses": 41,
+   "gagnant": 7,
+   "place": 19
   }
  ]
 }
