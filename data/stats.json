@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 2721,
-  "gagnant": 555,
-  "place": 1320,
-  "dans3": 1303
+  "courses": 2746,
+  "gagnant": 567,
+  "place": 1338,
+  "dans3": 1322
  },
  "disciplines": {
   "Plat": {
@@ -12,14 +12,14 @@
    "place": 536
   },
   "Steeple-chase": {
-   "courses": 114,
-   "gagnant": 29,
-   "place": 69
+   "courses": 115,
+   "gagnant": 30,
+   "place": 70
   },
   "Haies": {
-   "courses": 166,
-   "gagnant": 33,
-   "place": 78
+   "courses": 171,
+   "gagnant": 35,
+   "place": 81
   },
   "Cross": {
    "courses": 18,
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1118,
-   "gagnant": 247,
-   "place": 552
+   "courses": 1136,
+   "gagnant": 256,
+   "place": 565
   },
   "Trot monté": {
-   "courses": 173,
+   "courses": 174,
    "gagnant": 35,
-   "place": 76
+   "place": 77
   }
  },
  "hippodromes": {
@@ -68,10 +68,10 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 101,
-   "gagnant": 28,
-   "place": 58,
-   "dans3": 61
+   "courses": 108,
+   "gagnant": 32,
+   "place": 63,
+   "dans3": 66
   },
   "SAINT BRIEUC": {
    "pays": "FRA",
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 327,
-   "gagnant": 69,
-   "place": 156,
-   "dans3": 142
+   "courses": 334,
+   "gagnant": 71,
+   "place": 161,
+   "dans3": 148
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -187,10 +187,10 @@
   },
   "WOLVEGA": {
    "pays": "NLD",
-   "courses": 52,
-   "gagnant": 20,
-   "place": 27,
-   "dans3": 35
+   "courses": 57,
+   "gagnant": 23,
+   "place": 31,
+   "dans3": 39
   },
   "SHA TIN (HONG KONG)": {
    "pays": "HKG",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 97,
-   "gagnant": 18,
-   "place": 48,
-   "dans3": 48
+   "courses": 103,
+   "gagnant": 21,
+   "place": 52,
+   "dans3": 52
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -951,9 +951,9 @@
   },
   {
    "date": "2026-12-31",
-   "courses": 2,
-   "gagnant": 0,
-   "place": 1
+   "courses": 27,
+   "gagnant": 12,
+   "place": 19
   }
  ]
 }
