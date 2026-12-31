@@ -1,8 +1,8 @@
 {
  "total": {
-  "courses": 2719,
+  "courses": 2721,
   "gagnant": 555,
-  "place": 1319,
+  "place": 1320,
   "dans3": 1303
  },
  "disciplines": {
@@ -27,14 +27,14 @@
    "place": 9
   },
   "Trot attelé": {
-   "courses": 1117,
+   "courses": 1118,
    "gagnant": 247,
    "place": 552
   },
   "Trot monté": {
-   "courses": 172,
+   "courses": 173,
    "gagnant": 35,
-   "place": 75
+   "place": 76
   }
  },
  "hippodromes": {
@@ -124,9 +124,9 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 325,
+   "courses": 327,
    "gagnant": 69,
-   "place": 155,
+   "place": 156,
    "dans3": 142
   },
   "AVENCHES": {
@@ -948,6 +948,12 @@
    "courses": 51,
    "gagnant": 9,
    "place": 24
+  },
+  {
+   "date": "2026-12-31",
+   "courses": 2,
+   "gagnant": 0,
+   "place": 1
   }
  ]
 }
