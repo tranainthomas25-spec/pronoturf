@@ -1,20 +1,20 @@
 {
  "total": {
-  "courses": 2746,
-  "gagnant": 567,
-  "place": 1338,
-  "dans3": 1322
+  "courses": 2753,
+  "gagnant": 572,
+  "place": 1345,
+  "dans3": 1329
  },
  "disciplines": {
   "Plat": {
-   "courses": 1132,
-   "gagnant": 206,
-   "place": 536
+   "courses": 1133,
+   "gagnant": 207,
+   "place": 537
   },
   "Steeple-chase": {
-   "courses": 115,
-   "gagnant": 30,
-   "place": 70
+   "courses": 117,
+   "gagnant": 32,
+   "place": 72
   },
   "Haies": {
    "courses": 171,
@@ -22,19 +22,19 @@
    "place": 81
   },
   "Cross": {
-   "courses": 18,
+   "courses": 19,
    "gagnant": 5,
-   "place": 9
+   "place": 10
   },
   "Trot attelé": {
-   "courses": 1136,
+   "courses": 1137,
    "gagnant": 256,
-   "place": 565
+   "place": 566
   },
   "Trot monté": {
-   "courses": 174,
-   "gagnant": 35,
-   "place": 77
+   "courses": 176,
+   "gagnant": 37,
+   "place": 79
   }
  },
  "hippodromes": {
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 334,
-   "gagnant": 71,
-   "place": 161,
-   "dans3": 148
+   "courses": 337,
+   "gagnant": 73,
+   "place": 164,
+   "dans3": 151
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -369,10 +369,10 @@
   },
   "PAU": {
    "pays": "FRA",
-   "courses": 98,
-   "gagnant": 14,
-   "place": 50,
-   "dans3": 45
+   "courses": 101,
+   "gagnant": 16,
+   "place": 53,
+   "dans3": 48
   },
   "KEMPTON PARK": {
    "pays": "GBR",
@@ -411,10 +411,10 @@
   },
   "MEYDAN (E.A.U)": {
    "pays": "ARE",
-   "courses": 34,
-   "gagnant": 6,
-   "place": 18,
-   "dans3": 16
+   "courses": 35,
+   "gagnant": 7,
+   "place": 19,
+   "dans3": 17
   },
   "REIMS": {
    "pays": "FRA",
@@ -954,6 +954,12 @@
    "courses": 27,
    "gagnant": 12,
    "place": 19
+  },
+  {
+   "date": "2027-01-01",
+   "courses": 7,
+   "gagnant": 5,
+   "place": 7
   }
  ]
 }
