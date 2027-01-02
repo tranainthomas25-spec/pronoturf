@@ -1,15 +1,15 @@
 {
  "total": {
-  "courses": 2787,
-  "gagnant": 580,
-  "place": 1366,
-  "dans3": 1348
+  "courses": 2818,
+  "gagnant": 587,
+  "place": 1380,
+  "dans3": 1365
  },
  "disciplines": {
   "Plat": {
-   "courses": 1141,
-   "gagnant": 212,
-   "place": 544
+   "courses": 1147,
+   "gagnant": 213,
+   "place": 546
   },
   "Steeple-chase": {
    "courses": 118,
@@ -27,14 +27,14 @@
    "place": 10
   },
   "Trot attelé": {
-   "courses": 1156,
-   "gagnant": 259,
-   "place": 577
+   "courses": 1178,
+   "gagnant": 264,
+   "place": 587
   },
   "Trot monté": {
-   "courses": 178,
-   "gagnant": 37,
-   "place": 80
+   "courses": 181,
+   "gagnant": 38,
+   "place": 82
   }
  },
  "hippodromes": {
@@ -68,7 +68,7 @@
   },
   "MONS (GHLIN)": {
    "pays": "BEL",
-   "courses": 108,
+   "courses": 109,
    "gagnant": 32,
    "place": 63,
    "dans3": 66
@@ -124,10 +124,10 @@
   },
   "VINCENNES": {
    "pays": "FRA",
-   "courses": 342,
-   "gagnant": 73,
-   "place": 166,
-   "dans3": 154
+   "courses": 351,
+   "gagnant": 75,
+   "place": 171,
+   "dans3": 160
   },
   "AVENCHES": {
    "pays": "CHE",
@@ -152,10 +152,10 @@
   },
   "SON PARDO": {
    "pays": "ESP",
-   "courses": 33,
-   "gagnant": 11,
-   "place": 16,
-   "dans3": 19
+   "courses": 36,
+   "gagnant": 12,
+   "place": 18,
+   "dans3": 22
   },
   "CONCEPCION": {
    "pays": "CHL",
@@ -425,10 +425,10 @@
   },
   "DEAUVILLE": {
    "pays": "FRA",
-   "courses": 115,
-   "gagnant": 18,
-   "place": 47,
-   "dans3": 48
+   "courses": 121,
+   "gagnant": 19,
+   "place": 49,
+   "dans3": 51
   },
   "HAYDOCK": {
    "pays": "GBR",
@@ -467,10 +467,10 @@
   },
   "CORDEMAIS": {
    "pays": "FRA",
-   "courses": 20,
-   "gagnant": 2,
-   "place": 11,
-   "dans3": 5
+   "courses": 25,
+   "gagnant": 4,
+   "place": 13,
+   "dans3": 7
   },
   "VIRE": {
    "pays": "FRA",
@@ -530,10 +530,10 @@
   },
   "CAGNES/MER": {
    "pays": "FRA",
-   "courses": 103,
-   "gagnant": 21,
-   "place": 52,
-   "dans3": 52
+   "courses": 110,
+   "gagnant": 22,
+   "place": 55,
+   "dans3": 55
   },
   "GELSENKIRCHEN": {
    "pays": "DEU",
@@ -963,9 +963,9 @@
   },
   {
    "date": "2027-01-02",
-   "courses": 6,
-   "gagnant": 1,
-   "place": 3
+   "courses": 37,
+   "gagnant": 8,
+   "place": 17
   }
  ]
 }
