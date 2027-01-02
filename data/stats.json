@@ -1,9 +1,9 @@
 {
  "total": {
-  "courses": 2781,
-  "gagnant": 579,
-  "place": 1363,
-  "dans3": 1345
+  "courses": 2787,
+  "gagnant": 580,
+  "place": 1366,
+  "dans3": 1348
  },
  "disciplines": {
   "Plat": {
@@ -27,14 +27,14 @@
    "place": 10
   },
   "Trot attelé": {
-   "courses": 1152,
-   "gagnant": 258,
-   "place": 575
+   "courses": 1156,
+   "gagnant": 259,
+   "place": 577
   },
   "Trot monté": {
-   "courses": 176,
+   "courses": 178,
    "gagnant": 37,
-   "place": 79
+   "place": 80
   }
  },
  "hippodromes": {
@@ -152,10 +152,10 @@
   },
   "SON PARDO": {
    "pays": "ESP",
-   "courses": 30,
-   "gagnant": 10,
-   "place": 15,
-   "dans3": 16
+   "courses": 33,
+   "gagnant": 11,
+   "place": 16,
+   "dans3": 19
   },
   "CONCEPCION": {
    "pays": "CHL",
@@ -467,9 +467,9 @@
   },
   "CORDEMAIS": {
    "pays": "FRA",
-   "courses": 17,
+   "courses": 20,
    "gagnant": 2,
-   "place": 9,
+   "place": 11,
    "dans3": 5
   },
   "VIRE": {
@@ -960,6 +960,12 @@
    "courses": 35,
    "gagnant": 12,
    "place": 25
+  },
+  {
+   "date": "2027-01-02",
+   "courses": 6,
+   "gagnant": 1,
+   "place": 3
   }
  ]
 }
